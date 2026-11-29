@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T12:11:26+00:00",
- "revalidated_out": 571,
+ "generated_at": "2026-11-29T12:26:04+00:00",
+ "revalidated_out": 574,
  "window_hours": 24.0,
  "names": [
   {
@@ -2202,7 +2202,8 @@
       "alias_where": "none",
       "confidence": 0.4,
       "also_routes": [
-       "googlenews:\"airBaltic\""
+       "googlenews:\"airBaltic\"",
+       "googlenews:(\"airBaltic\")"
       ],
       "alert_categories": [],
       "alert_candidate": false,
@@ -2863,7 +2864,9 @@
       "alias": "Air France-KLM",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"1-2-3.tv\" OR \"ACS Dobfar\" OR \"Adyen\" OR \"Aedifica\" OR \"Air France-KLM\" OR \"Alten\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -3305,7 +3308,8 @@
       "confidence": 1.0,
       "also_routes": [
        "googlenews:(\"LEG Immobilien\" OR \"Lufthansa\" OR \"Marley Spoon\" OR \"MEDIAN Kliniken\" OR \"Motel One\" OR \"Nexi\")",
-       "googlenews:(\"1-2-3.tv\" OR \"Arla Foods\" OR \"Aroundtown\" OR \"Aurelius\" OR \"Birkenstock\" OR \"Bosch\")"
+       "googlenews:(\"1-2-3.tv\" OR \"Arla Foods\" OR \"Aroundtown\" OR \"Aurelius\" OR \"Birkenstock\" OR \"Bosch\")",
+       "googlenews:\"LEG Immobilien\""
       ],
       "alert_categories": [],
       "alert_candidate": false,
@@ -3863,7 +3867,9 @@
        "alias": "Asda",
        "alias_where": "title",
        "confidence": 1.0,
-       "also_routes": [],
+       "also_routes": [
+        "googlenews:(\"Arcaplanet\" OR \"Arla Foods\" OR \"Aroundtown\" OR \"Asda\" OR \"Ashtead\" OR \"Aspen Pharmacare\")"
+       ],
        "alert_categories": [],
        "alert_candidate": false,
        "status": "candidate",
@@ -5658,7 +5664,9 @@
       "alias": "Booking",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"Booking\" OR \"Disney Parks\" OR \"Enterprise\" OR \"Expedia\" OR \"GSK\" OR \"Nike\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -9396,14 +9404,58 @@
     "CN:en",
     "GB:en"
    ],
-   "candidates": [],
-   "candidate_count": 0,
+   "candidates": [
+    {
+     "cluster_id": 165719,
+     "primary": {
+      "id": 232428,
+      "title": "全国首例！卫健委发文，生物制造原料获批！华熙生物、澳优、川宁生物等迎利好！",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84XzdxM3liNFpoRlBmV3VWUzFzZGxxY1FPMlZrMnRxZDhzMmpDSWs3U29XTERVM3FDOVBra3YzNFdnbnZVWU5hdUt6QlZFd1pka0hlQXcyUTlhUDlPTUdKWVZ1bE9GWUY4Y0s1TzRJR1hlZ0ZXb0otcQ",
+      "raw_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84XzdxM3liNFpoRlBmV3VWUzFzZGxxY1FPMlZrMnRxZDhzMmpDSWs3U29XTERVM3FDOVBra3YzNFdnbnZVWU5hdUt6QlZFd1pka0hlQXcyUTlhUDlPTUdKWVZ1bE9GWUY4Y0s1TzRJR1hlZ0ZXb0otcQ?oc=5",
+      "source": "新浪财经",
+      "domain": "finance.sina.com.cn",
+      "country": "CN",
+      "lang": "zh",
+      "published_at": "2026-11-29T10:00:00+00:00",
+      "first_seen_at": "2026-11-29T12:16:16+00:00",
+      "route": "googlenews",
+      "query": "\"川宁生物\"",
+      "tier_hint": null,
+      "summary": "全国首例！卫健委发文，生物制造原料获批！华熙生物、澳优、川宁生物等迎利好！ 新浪财经",
+      "alias": "川宁生物",
+      "alias_where": "title",
+      "confidence": 1.0,
+      "also_routes": [],
+      "alert_categories": [],
+      "alert_candidate": false,
+      "status": "candidate",
+      "screen_reason": "",
+      "url_unresolved": true
+     },
+     "also": [],
+     "sources": 1,
+     "alert_candidate": false,
+     "alert_categories": [],
+     "max_confidence": 1.0,
+     "aliases": [
+      "川宁生物"
+     ],
+     "languages": [
+      "zh"
+     ],
+     "countries": [
+      "CN"
+     ],
+     "latest": "2026-11-29T10:00:00+00:00"
+    }
+   ],
+   "candidate_count": 1,
    "kept_from_screen": 0,
    "watch": false,
    "focus": "comp",
    "comps": [],
-   "mentions_in_window": 0,
-   "unresolved_urls": 0,
+   "mentions_in_window": 1,
+   "unresolved_urls": 1,
    "screened": {
     "count": 0,
     "by_reason": {},
@@ -9667,14 +9719,42 @@
       "alias": "CMA CGM",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "rss:https://container-news.com/feed/"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
       "screen_reason": "",
       "url_unresolved": false
      },
-     "also": [],
+     "also": [
+      {
+       "id": 232433,
+       "title": "CMA CGM restores Karachi call on EPIC service",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pdmwzQVp5RVAwa3BUQnJhQ2loRi1WSFJjTmhDdk5EdVJENzF2MmUtb216Zm1BS2JiTjk3MVBhbDI0QU5CSVFoNEo4a2ZCUFZMOElFbGVQUUVTRXdkVzg3MFdBQ2FOZGdNa0pvWHZpSy1lMnZNOU1VM2xKanZhQQ",
+       "raw_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pdmwzQVp5RVAwa3BUQnJhQ2loRi1WSFJjTmhDdk5EdVJENzF2MmUtb216Zm1BS2JiTjk3MVBhbDI0QU5CSVFoNEo4a2ZCUFZMOElFbGVQUUVTRXdkVzg3MFdBQ2FOZGdNa0pvWHZpSy1lMnZNOU1VM2xKanZhQQ?oc=5",
+       "source": "Container News",
+       "domain": "container-news.com",
+       "country": "US",
+       "lang": "en",
+       "published_at": "2026-11-29T12:00:53+00:00",
+       "first_seen_at": "2026-11-29T12:16:16+00:00",
+       "route": "googlenews",
+       "query": "(\"Avis Budget\" OR \"CMA CGM\" OR \"Elior\" OR \"Flora Food\" OR \"Design Holding\" OR \"Golden Goose\")",
+       "tier_hint": null,
+       "summary": "CMA CGM restores Karachi call on EPIC service Container News",
+       "alias": "CMA CGM",
+       "alias_where": "title",
+       "confidence": 1.0,
+       "also_routes": [],
+       "alert_categories": [],
+       "alert_candidate": false,
+       "status": "candidate",
+       "screen_reason": "",
+       "url_unresolved": true
+      }
+     ],
      "sources": 1,
      "alert_candidate": false,
      "alert_categories": [],
@@ -9686,7 +9766,8 @@
       "en"
      ],
      "countries": [
-      "GB"
+      "GB",
+      "US"
      ],
      "latest": "2026-11-29T12:00:53+00:00"
     },
@@ -9740,7 +9821,8 @@
        "confidence": 1.0,
        "also_routes": [
         "googlenews:(\"Ceconomy\" OR \"Centrient\" OR \"Cerba\" OR \"Cheplapharm\" OR \"CMA CGM\" OR \"NABM\")",
-        "googlenews:\"CMA CGM\""
+        "googlenews:\"CMA CGM\"",
+        "googlenews:(\"Avis Budget\" OR \"CMA CGM\" OR \"Elior\" OR \"Flora Food\" OR \"Design Holding\" OR \"Golden Goose\")"
        ],
        "alert_categories": [],
        "alert_candidate": false,
@@ -10035,12 +10117,12 @@
     "cosco",
     "sector_container_freight"
    ],
-   "mentions_in_window": 76,
+   "mentions_in_window": 78,
    "unresolved_urls": 2,
    "screened": {
-    "count": 67,
+    "count": 68,
     "by_reason": {
-     "revalidated": 67
+     "revalidated": 68
     },
     "items": [
      {
@@ -10061,7 +10143,9 @@
       "alias": "(query)",
       "alias_where": "none",
       "confidence": 0.4,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"Avis Budget\" OR \"CMA CGM\" OR \"Elior\" OR \"Flora Food\" OR \"Design Holding\" OR \"Golden Goose\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -10198,6 +10282,31 @@
       "also_routes": [
        "googlenews:(\"Arrow Global\" OR \"Axactor\" OR \"B2 Impact\" OR \"Ceconomy\" OR \"Cerba\" OR \"CMA CGM\")"
       ],
+      "alert_categories": [],
+      "alert_candidate": false,
+      "status": "candidate",
+      "screen_reason": "revalidated: no longer matches the current config",
+      "url_unresolved": true
+     },
+     {
+      "id": 232426,
+      "title": "UAE Team Emirates – XRG, Tadej Pogačar su Seixas: “Ha un futuro, è la stella luminosa del ciclismo”",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWEppQTlKY2Nfa3FlOEFGMXZ5N0l5SWQ4WWtiWEhYQ3J6Z19fUHVYYXdCdENLNVNWeFBhYXdSb1JNbmh4YTBqUDdRZS0tWEpIdndvWlg0NWxfRU04YkV3QzRYZlBPcGxpbjBqdGd6UUZTc2NPZDA5WkpUcFY1bzdUVnhYY3hZcFlnNG5ZWktjNEx5Skw4N1RQcW1QZmYwUFBFU292dTNxUnRoNkFxLUJiWFc4XzhyQkZjdktyUzlDTVBtSFJVYThuanA0eWg5Uks4VV8wZ2hFYjJOR0pJc3c",
+      "raw_link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWEppQTlKY2Nfa3FlOEFGMXZ5N0l5SWQ4WWtiWEhYQ3J6Z19fUHVYYXdCdENLNVNWeFBhYXdSb1JNbmh4YTBqUDdRZS0tWEpIdndvWlg0NWxfRU04YkV3QzRYZlBPcGxpbjBqdGd6UUZTc2NPZDA5WkpUcFY1bzdUVnhYY3hZcFlnNG5ZWktjNEx5Skw4N1RQcW1QZmYwUFBFU292dTNxUnRoNkFxLUJiWFc4XzhyQkZjdktyUzlDTVBtSFJVYThuanA0eWg5Uks4VV8wZ2hFYjJOR0pJc3c?oc=5",
+      "source": "| CyclingPro.Net",
+      "domain": "cyclingpro.net",
+      "country": "IT",
+      "lang": "it",
+      "published_at": "2026-11-29T09:59:00+00:00",
+      "first_seen_at": "2026-11-29T12:16:16+00:00",
+      "route": "googlenews",
+      "query": "\"CMA CGM\"",
+      "tier_hint": null,
+      "summary": "UAE Team Emirates – XRG, Tadej Pogačar su Seixas: “Ha un futuro, è la stella luminosa del ciclismo” | CyclingPro.Net",
+      "alias": "(query)",
+      "alias_where": "none",
+      "confidence": 0.4,
+      "also_routes": [],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -10360,7 +10469,8 @@
       "alias_where": "none",
       "confidence": 0.4,
       "also_routes": [
-       "googlenews:(\"Arrow Global\" OR \"Axactor\" OR \"B2 Impact\" OR \"Ceconomy\" OR \"Cerba\" OR \"CMA CGM\")"
+       "googlenews:(\"Arrow Global\" OR \"Axactor\" OR \"B2 Impact\" OR \"Ceconomy\" OR \"Cerba\" OR \"CMA CGM\")",
+       "googlenews:\"CMA CGM\""
       ],
       "alert_categories": [],
       "alert_candidate": false,
@@ -10695,34 +10805,6 @@
       "confidence": 0.4,
       "also_routes": [
        "googlenews:\"CEVA Logistics\""
-      ],
-      "alert_categories": [],
-      "alert_candidate": false,
-      "status": "candidate",
-      "screen_reason": "revalidated: no longer matches the current config",
-      "url_unresolved": true
-     },
-     {
-      "id": 232299,
-      "title": "Route: Le top 10 des coureurs les mieux payés... sans Seixas et Del Toro",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYXQ2UzBueDJrRi02Nlg3bTdVRUJVX3dKZVVlM051TWJSOWlvand2dFluR3lWRF9YZFF4SXpGSlgzdkJnTkRRV2FhRGM2ZFFLcV92VXdnRVV5OERHbjQ4eHl6eDlxWEFsM01rQWRYc3J4a2g3aEZHbTBHYWROd0QwLUpmVW1WcmlRbEVpQkVDUkpKX1hYcEY3eWdrOVNGUHcweWE2bEoxbW5mbXRfZmUwYVRHbjZJQmlD0gFcQVVfeXFMTnlxOVNORW93WVBCRE5zMnBDeHRmdWREUmZUaU03dHlxR3laazZOYU1iV2lLZVczQk5kVmdScUxTRlEtdzhZN2RJTm9Ea1gxZ1JaMF91R0thelJnZFk",
-      "raw_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYXQ2UzBueDJrRi02Nlg3bTdVRUJVX3dKZVVlM051TWJSOWlvand2dFluR3lWRF9YZFF4SXpGSlgzdkJnTkRRV2FhRGM2ZFFLcV92VXdnRVV5OERHbjQ4eHl6eDlxWEFsM01rQWRYc3J4a2g3aEZHbTBHYWROd0QwLUpmVW1WcmlRbEVpQkVDUkpKX1hYcEY3eWdrOVNGUHcweWE2bEoxbW5mbXRfZmUwYVRHbjZJQmlD0gFcQVVfeXFMTnlxOVNORW93WVBCRE5zMnBDeHRmdWREUmZUaU03dHlxR3laazZOYU1iV2lLZVczQk5kVmdScUxTRlEtdzhZN2RJTm9Ea1gxZ1JaMF91R0thelJnZFk?oc=5",
-      "source": "Cyclism'Actu",
-      "domain": "cyclismactu.net",
-      "country": "FR",
-      "lang": "fr",
-      "published_at": "2026-11-28T18:48:00+00:00",
-      "first_seen_at": "2026-11-29T10:16:16+00:00",
-      "route": "googlenews",
-      "query": "\"CMA CGM\"",
-      "tier_hint": null,
-      "summary": "Route: Le top 10 des coureurs les mieux payés... sans Seixas et Del Toro Cyclism'Actu",
-      "alias": "(query)",
-      "alias_where": "none",
-      "confidence": 0.4,
-      "also_routes": [
-       "googlenews:\"CMA CGM\"",
-       "googlenews:(\"Groupe Bertrand\" OR \"Biogroup\" OR \"Cerba\" OR \"CMA CGM\" OR \"NABM\" OR \"Elior\")"
       ],
       "alert_categories": [],
       "alert_candidate": false,
@@ -11778,7 +11860,9 @@
       "alias": "Danone",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"Crocs\" OR \"CSL Behring\" OR \"CSPC Pharmaceutical\" OR \"Currys\" OR \"Danone\" OR \"David Lloyd\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -12144,7 +12228,9 @@
       "alias": "Disney Parks",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"Booking\" OR \"Disney Parks\" OR \"Enterprise\" OR \"Expedia\" OR \"GSK\" OR \"Nike\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -12188,7 +12274,8 @@
       "alias_where": "title",
       "confidence": 1.0,
       "also_routes": [
-       "googlenews:(\"Amazon\" OR \"Booking\" OR \"Disney Parks\" OR \"Enterprise\" OR \"Expedia\" OR \"Nike\")"
+       "googlenews:(\"Amazon\" OR \"Booking\" OR \"Disney Parks\" OR \"Enterprise\" OR \"Expedia\" OR \"Nike\")",
+       "googlenews:(\"Booking\" OR \"Disney Parks\" OR \"Enterprise\" OR \"Expedia\" OR \"GSK\" OR \"Nike\")"
       ],
       "alert_categories": [],
       "alert_candidate": false,
@@ -12828,14 +12915,58 @@
    "markets": [
     "GB:en"
    ],
-   "candidates": [],
-   "candidate_count": 0,
+   "candidates": [
+    {
+     "cluster_id": 165721,
+     "primary": {
+      "id": 232431,
+      "title": "Red-Stitched Leather Footwear: Dr. Martens And Slipknot Release A Four-Shoe Collaboration…",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yOGZzVTZudjY3M2F6MzFBdnhpR3I5Rl9TQ3pSTG1UcXVjVXlwOUplZzJKZGNNei1xOGNZcGpnNGNnRm92YXNaUXRkRV9ESFRLLWtVS2taOXdsZVMwMDJPbkZ4TXplcURSak9JZEZTaWZWQQ",
+      "raw_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yOGZzVTZudjY3M2F6MzFBdnhpR3I5Rl9TQ3pSTG1UcXVjVXlwOUplZzJKZGNNei1xOGNZcGpnNGNnRm92YXNaUXRkRV9ESFRLLWtVS2taOXdsZVMwMDJPbkZ4TXplcURSak9JZEZTaWZWQQ?oc=5",
+      "source": "Trend Hunter",
+      "domain": "trendhunter.com",
+      "country": "GB",
+      "lang": "en",
+      "published_at": "2026-11-29T10:03:38+00:00",
+      "first_seen_at": "2026-11-29T12:16:16+00:00",
+      "route": "googlenews",
+      "query": "(\"Deckers\" OR \"De'Longhi\" OR \"DER Touristik\" OR \"Dojo\" OR \"Domino's Pizza\" OR \"Dr. Martens\")",
+      "tier_hint": null,
+      "summary": "Red-Stitched Leather Footwear: Dr. Martens And Slipknot Release A Four-Shoe Collaboration… Trend Hunter",
+      "alias": "Dr. Martens",
+      "alias_where": "title",
+      "confidence": 1.0,
+      "also_routes": [],
+      "alert_categories": [],
+      "alert_candidate": false,
+      "status": "candidate",
+      "screen_reason": "",
+      "url_unresolved": true
+     },
+     "also": [],
+     "sources": 1,
+     "alert_candidate": false,
+     "alert_categories": [],
+     "max_confidence": 1.0,
+     "aliases": [
+      "Dr. Martens"
+     ],
+     "languages": [
+      "en"
+     ],
+     "countries": [
+      "GB"
+     ],
+     "latest": "2026-11-29T10:03:38+00:00"
+    }
+   ],
+   "candidate_count": 1,
    "kept_from_screen": 0,
    "watch": false,
    "focus": "",
    "comps": [],
-   "mentions_in_window": 0,
-   "unresolved_urls": 0,
+   "mentions_in_window": 1,
+   "unresolved_urls": 1,
    "screened": {
     "count": 0,
     "by_reason": {},
@@ -12946,7 +13077,9 @@
       "alias": "Dyson",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"Dr. Reddy's\" OR \"Dyson\" OR \"easyHotel\" OR \"easyJet holidays\" OR \"EG Group\" OR \"Encore Capital\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -12989,7 +13122,9 @@
       "alias": "Dyson",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"Dr. Reddy's\" OR \"Dyson\" OR \"easyHotel\" OR \"easyJet holidays\" OR \"EG Group\" OR \"Encore Capital\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -13032,7 +13167,9 @@
       "alias": "Dyson",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"Dr. Reddy's\" OR \"Dyson\" OR \"easyHotel\" OR \"easyJet holidays\" OR \"EG Group\" OR \"Encore Capital\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -14250,7 +14387,9 @@
       "alias": "Dyson",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"Dr. Reddy's\" OR \"Dyson\" OR \"easyHotel\" OR \"easyJet holidays\" OR \"EG Group\" OR \"Encore Capital\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "screened",
@@ -16192,15 +16331,40 @@
     "steelcase",
     "natuzzi"
    ],
-   "mentions_in_window": 2,
+   "mentions_in_window": 3,
    "unresolved_urls": 0,
    "screened": {
-    "count": 2,
+    "count": 3,
     "by_reason": {
-     "republished": 1,
-     "revalidated": 1
+     "revalidated": 2,
+     "republished": 1
     },
     "items": [
+     {
+      "id": 232429,
+      "title": "If You Love Decorating Your Home As Much As I Do, You’re Gonna Wanna See These 36 Decor Items",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUjAxZXRGd016bDExc0k4WG5pYzktTVVEUUNJSGZuVnZDWXlSb1dFR3RITEZKWVV0NGdaa0I0U1AwNXJhX09sdmZRRHNacXlvSGRTM3ZUSVM2Y3hrRHU5aVlNS00yVWNTbEdydlVmY1BxV0ZmY1VOaWRxMFkycDQyTjBkVFFrZ3dO",
+      "raw_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUjAxZXRGd016bDExc0k4WG5pYzktTVVEUUNJSGZuVnZDWXlSb1dFR3RITEZKWVV0NGdaa0I0U1AwNXJhX09sdmZRRHNacXlvSGRTM3ZUSVM2Y3hrRHU5aVlNS00yVWNTbEdydlVmY1BxV0ZmY1VOaWRxMFkycDQyTjBkVFFrZ3dO?oc=5",
+      "source": "BuzzFeed",
+      "domain": "buzzfeed.com",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-11-29T11:16:01+00:00",
+      "first_seen_at": "2026-11-29T12:16:16+00:00",
+      "route": "googlenews",
+      "query": "\"Design Holding\"",
+      "tier_hint": null,
+      "summary": "If You Love Decorating Your Home As Much As I Do, You’re Gonna Wanna See These 36 Decor Items BuzzFeed",
+      "alias": "(query)",
+      "alias_where": "none",
+      "confidence": 0.4,
+      "also_routes": [],
+      "alert_categories": [],
+      "alert_candidate": false,
+      "status": "candidate",
+      "screen_reason": "revalidated: no longer matches the current config",
+      "url_unresolved": true
+     },
      {
       "id": 232042,
       "title": "38 Travel Products To Pick Up NOW So You Aren’t In A Pinch Two Days Before Your Departure",
@@ -16454,7 +16618,8 @@
       "confidence": 0.4,
       "also_routes": [
        "googlenews:\"Fressnapf\"",
-       "googlenews:(\"Fressnapf\" OR \"Froneri\" OR \"Grifols\" OR \"Grünenthal\" OR \"Hapag-Lloyd\" OR \"Heimstaden\")"
+       "googlenews:(\"Fressnapf\" OR \"Froneri\" OR \"Grifols\" OR \"Grünenthal\" OR \"Hapag-Lloyd\" OR \"Heimstaden\")",
+       "googlenews:(\"Boels\" OR \"Ceconomy\" OR \"Fressnapf\" OR \"Intrum\" OR \"Südzucker\" OR \"Takko\")"
       ],
       "alert_categories": [],
       "alert_candidate": false,
@@ -19048,7 +19213,9 @@
       "alias": "Ingenico",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"Hoist Finance\" OR \"Hornbach\" OR \"ibis budget\" OR \"Iceland Foods\" OR \"IMCD\" OR \"Ingenico\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -19460,7 +19627,9 @@
       "alias": "(query)",
       "alias_where": "none",
       "confidence": 0.4,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"doValue\" OR \"Intrum\" OR \"Metlen\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -22050,7 +22219,9 @@
       "alias": "Lufthansa",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"Lufthansa\" OR \"Lupin\" OR \"Lyfius\" OR \"Maersk\" OR \"Maisons du Monde\" OR \"Maje\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -24666,12 +24837,12 @@
     "compagniedesalpes",
     "parquesreunidos"
    ],
-   "mentions_in_window": 6,
+   "mentions_in_window": 7,
    "unresolved_urls": 2,
    "screened": {
-    "count": 4,
+    "count": 5,
     "by_reason": {
-     "revalidated": 4
+     "revalidated": 5
     },
     "items": [
      {
@@ -24695,6 +24866,31 @@
       "also_routes": [
        "googlenews:\"Merlin Entertainments\""
       ],
+      "alert_categories": [],
+      "alert_candidate": false,
+      "status": "candidate",
+      "screen_reason": "revalidated: no longer matches the current config",
+      "url_unresolved": true
+     },
+     {
+      "id": 232427,
+      "title": "Compagnie des Alpes: Zahlen am 1. Dezember 2026",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMEc5cnp6ZkJnLUhIQVBQNmJzNFlReXZRQzdIaWV6OVVGOHNwai1maE9FYUlPZmJTS2luanVieUJ3TDIxTWlxRnZpbXVNN2kyOWcxbzRkT1pwRTNJc19DVHN5MTFxTXZmN19DRXFmdFd3SDVKUmhfemt0TGNZTDJuMHBlLVE",
+      "raw_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMEc5cnp6ZkJnLUhIQVBQNmJzNFlReXZRQzdIaWV6OVVGOHNwai1maE9FYUlPZmJTS2luanVieUJ3TDIxTWlxRnZpbXVNN2kyOWcxbzRkT1pwRTNJc19DVHN5MTFxTXZmN19DRXFmdFd3SDVKUmhfemt0TGNZTDJuMHBlLVE?oc=5",
+      "source": "Freizeitparkinfos",
+      "domain": "freizeitparkinfos.de",
+      "country": "DE",
+      "lang": "de",
+      "published_at": "2026-11-29T06:57:40+00:00",
+      "first_seen_at": "2026-11-29T12:16:16+00:00",
+      "route": "googlenews",
+      "query": "\"Merlin Entertainments\"",
+      "tier_hint": null,
+      "summary": "Compagnie des Alpes: Zahlen am 1. Dezember 2026 Freizeitparkinfos",
+      "alias": "(query)",
+      "alias_where": "none",
+      "confidence": 0.4,
+      "also_routes": [],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -25254,15 +25450,58 @@
       "GR"
      ],
      "latest": "2026-11-27T19:03:02+00:00"
+    },
+    {
+     "cluster_id": 161232,
+     "primary": {
+      "id": 232430,
+      "title": "METLEN PLC (ΚΟ): PDMR transaction notification",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUUhEZXVaTHVkRlM4dXlYZEtWR1hUNE1Hb2RRd0p2MWMtR2QzZ2hhVFNrUEh6LUdBZENSUnp3YlJVZWs4X2pJOUVtVi1INm41Y25aVklGZkgxVFQtSHZTeHU3SjRyNV9NNTI5ckFNaTl5cnVvR3o4WHd6NE5yRFlqbTYtN2JqQTUyS1hMWTZUUkpUaHQza0EycVNhNHEyWERERjI4TmNuZ1ZNcjlWSE5nU2lUNlhlcHBzczA0WEVtVm12Q1lSb0I4RVFCQ2lrcnU0aXpsR2FGbDVFN0N1dWNj0gHfAUFVX3lxTE1RSERldVpMdWRGUzh1eVhkS1ZHWFQ0TUdvZFF3SnYxYy1HZDNnaGFUU2tQSHotR0FkQ1JSendiUlVlazhfakk5RW1WLUg2bjVjblpWSUZmSDFUVC1IdlN4dTdKNHI1X001MjlyQU1pOXlydW9HejhYd3o0TnJEWWptNi03YmpBNTJLWExZNlRSSlRodDNrQTJxU2E0cTJYRERGMjhOY25nVk1yOVZITmdTaVQ2WGVwcHNzMDRYRW1WbXZDWVJvQjhFUUJDaWtydTRpemxHYUZsNUU3Q3V1Y2M",
+      "raw_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUUhEZXVaTHVkRlM4dXlYZEtWR1hUNE1Hb2RRd0p2MWMtR2QzZ2hhVFNrUEh6LUdBZENSUnp3YlJVZWs4X2pJOUVtVi1INm41Y25aVklGZkgxVFQtSHZTeHU3SjRyNV9NNTI5ckFNaTl5cnVvR3o4WHd6NE5yRFlqbTYtN2JqQTUyS1hMWTZUUkpUaHQza0EycVNhNHEyWERERjI4TmNuZ1ZNcjlWSE5nU2lUNlhlcHBzczA0WEVtVm12Q1lSb0I4RVFCQ2lrcnU0aXpsR2FGbDVFN0N1dWNj0gHfAUFVX3lxTE1RSERldVpMdWRGUzh1eVhkS1ZHWFQ0TUdvZFF3SnYxYy1HZDNnaGFUU2tQSHotR0FkQ1JSendiUlVlazhfakk5RW1WLUg2bjVjblpWSUZmSDFUVC1IdlN4dTdKNHI1X001MjlyQU1pOXlydW9HejhYd3o0TnJEWWptNi03YmpBNTJLWExZNlRSSlRodDNrQTJxU2E0cTJYRERGMjhOY25nVk1yOVZITmdTaVQ2WGVwcHNzMDRYRW1WbXZDWVJvQjhFUUJDaWtydTRpemxHYUZsNUU3Q3V1Y2M?oc=5",
+      "source": "Euro2day",
+      "domain": "euro2day.gr",
+      "country": "GR",
+      "lang": "el",
+      "published_at": "2026-11-26T13:14:02+00:00",
+      "first_seen_at": "2026-11-29T12:16:16+00:00",
+      "route": "googlenews",
+      "query": "\"Metlen\" site:euro2day.gr",
+      "tier_hint": null,
+      "summary": "METLEN PLC (ΚΟ): PDMR transaction notification Euro2day",
+      "alias": "Metlen",
+      "alias_where": "title",
+      "confidence": 1.0,
+      "also_routes": [],
+      "alert_categories": [],
+      "alert_candidate": false,
+      "status": "candidate",
+      "screen_reason": "",
+      "url_unresolved": true
+     },
+     "also": [],
+     "sources": 1,
+     "alert_candidate": false,
+     "alert_categories": [],
+     "max_confidence": 1.0,
+     "aliases": [
+      "Metlen"
+     ],
+     "languages": [
+      "el"
+     ],
+     "countries": [
+      "GR"
+     ],
+     "latest": "2026-11-26T13:14:02+00:00"
     }
    ],
-   "candidate_count": 7,
+   "candidate_count": 8,
    "kept_from_screen": 0,
    "watch": false,
    "focus": "name",
    "comps": [],
-   "mentions_in_window": 31,
-   "unresolved_urls": 5,
+   "mentions_in_window": 32,
+   "unresolved_urls": 6,
    "screened": {
     "count": 19,
     "by_reason": {
@@ -25314,7 +25553,8 @@
       "alias_where": "none",
       "confidence": 0.4,
       "also_routes": [
-       "googlenews:\"Metlen\""
+       "googlenews:\"Metlen\"",
+       "googlenews:(\"doValue\" OR \"Intrum\" OR \"Metlen\")"
       ],
       "alert_categories": [],
       "alert_candidate": false,
@@ -25340,7 +25580,9 @@
       "alias": "(query)",
       "alias_where": "none",
       "confidence": 0.4,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:\"Metlen\" site:euro2day.gr"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -25449,7 +25691,8 @@
       "alias_where": "none",
       "confidence": 0.4,
       "also_routes": [
-       "googlenews:\"Metlen\""
+       "googlenews:\"Metlen\"",
+       "googlenews:(\"doValue\" OR \"Intrum\" OR \"Metlen\")"
       ],
       "alert_categories": [],
       "alert_candidate": false,
@@ -25692,7 +25935,9 @@
       "alias": "(query)",
       "alias_where": "none",
       "confidence": 0.4,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:\"Metlen\" site:euro2day.gr"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -25767,7 +26012,9 @@
       "alias": "(query)",
       "alias_where": "none",
       "confidence": 0.4,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:\"Metlen\" site:euro2day.gr"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -31337,7 +31584,9 @@
       "alias": "The Restaurant",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"The Restaurant\" OR \"Rheavendors\" OR \"Ribera Salud\" OR \"Robert Half\" OR \"Rosa's Thai\" OR \"Royal Caribbean\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -37869,7 +38118,9 @@
       "alias_where": "title",
       "confidence": 1.0,
       "also_routes": [
-       "googlenews:(\"Planet Fitness\" OR \"Quest Diagnostics\" OR \"QVC\" OR \"rag & bone\" OR \"Robert Half\" OR \"Royal Caribbean\")"
+       "googlenews:(\"Planet Fitness\" OR \"Quest Diagnostics\" OR \"QVC\" OR \"rag & bone\" OR \"Robert Half\" OR \"Royal Caribbean\")",
+       "googlenews:\"Skechers\"",
+       "googlenews:(\"Medical Properties Trust\" OR \"PRA Group\" OR \"Skechers\" OR \"Teva\" OR \"Magnum Ice Cream Company\" OR \"Wagamama\")"
       ],
       "alert_categories": [],
       "alert_candidate": false,
@@ -38448,7 +38699,8 @@
       "alias_where": "title",
       "confidence": 1.0,
       "also_routes": [
-       "googlenews:\"SSP\""
+       "googlenews:\"SSP\"",
+       "googlenews:(\"Sixt\" OR \"Sodexo\" OR \"Sonic Healthcare\" OR \"Sonnenklar TV\" OR \"SSP\" OR \"Steelcase\")"
       ],
       "alert_categories": [],
       "alert_candidate": false,
@@ -38492,7 +38744,9 @@
       "alias": "SSP",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"Sixt\" OR \"Sodexo\" OR \"Sonic Healthcare\" OR \"Sonnenklar TV\" OR \"SSP\" OR \"Steelcase\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -38611,7 +38865,8 @@
       "alias_where": "title",
       "confidence": 1.0,
       "also_routes": [
-       "googlenews:\"SSP\""
+       "googlenews:\"SSP\"",
+       "googlenews:(\"Sixt\" OR \"Sodexo\" OR \"Sonic Healthcare\" OR \"Sonnenklar TV\" OR \"SSP\" OR \"Steelcase\")"
       ],
       "alert_categories": [],
       "alert_candidate": false,
@@ -38702,7 +38957,8 @@
       "alias_where": "title",
       "confidence": 1.0,
       "also_routes": [
-       "googlenews:\"SSP\""
+       "googlenews:\"SSP\"",
+       "googlenews:(\"Sixt\" OR \"Sodexo\" OR \"Sonic Healthcare\" OR \"Sonnenklar TV\" OR \"SSP\" OR \"Steelcase\")"
       ],
       "alert_categories": [],
       "alert_candidate": false,
@@ -41074,7 +41330,9 @@
       "alias": "Tesco",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:(\"Takeda\" OR \"Taylor Wimpey\" OR \"Tesco\" OR \"Teya\" OR \"Thermoplan\" OR \"Third Space\")"
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -41281,7 +41539,9 @@
        "alias": "Tesco",
        "alias_where": "title",
        "confidence": 1.0,
-       "also_routes": [],
+       "also_routes": [
+        "googlenews:(\"Takeda\" OR \"Taylor Wimpey\" OR \"Tesco\" OR \"Teya\" OR \"Thermoplan\" OR \"Third Space\")"
+       ],
        "alert_categories": [],
        "alert_candidate": false,
        "status": "candidate",
@@ -41753,16 +42013,41 @@
    "watch": false,
    "focus": "",
    "comps": [],
-   "mentions_in_window": 24,
+   "mentions_in_window": 25,
    "unresolved_urls": 15,
    "screened": {
-    "count": 4,
+    "count": 5,
     "by_reason": {
+     "churn": 2,
      "republished": 2,
-     "churn": 1,
      "noise_domain": 1
     },
     "items": [
+     {
+      "id": 232432,
+      "title": "Tesco stock: Business-services chief to leave after nine years",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLUEwRHNraFdQZUJ1cm1SbEhCb3hRMlVhVVZXbS04QXp4T1N5MW9hQ0RVVExZQVhreTE3aUhqTFZkZms0QXdSY01ucFlBNFU3ZThvdVFtU1JRNElXcnB4MENJa1lkQXVlRTVUQVdoQjlGWXc2dlZFMTZRYUY5SFdJNnJNQW9sQ1Q0MHN4VTJ5VFVvMTUyRTE2Tml4TjNabFBsTDNEYnlCdk5jRXdkQk0wNzBZWDVlWDZiVXhYaG9SRHNIZw",
+      "raw_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLUEwRHNraFdQZUJ1cm1SbEhCb3hRMlVhVVZXbS04QXp4T1N5MW9hQ0RVVExZQVhreTE3aUhqTFZkZms0QXdSY01ucFlBNFU3ZThvdVFtU1JRNElXcnB4MENJa1lkQXVlRTVUQVdoQjlGWXc2dlZFMTZRYUY5SFdJNnJNQW9sQ1Q0MHN4VTJ5VFVvMTUyRTE2Tml4TjNabFBsTDNEYnlCdk5jRXdkQk0wNzBZWDVlWDZiVXhYaG9SRHNIZw?oc=5",
+      "source": "ad-hoc-news.de",
+      "domain": "ad-hoc-news.de",
+      "country": "GB",
+      "lang": "en",
+      "published_at": "2026-11-29T12:10:49+00:00",
+      "first_seen_at": "2026-11-29T12:16:16+00:00",
+      "route": "googlenews",
+      "query": "(\"Takeda\" OR \"Taylor Wimpey\" OR \"Tesco\" OR \"Teya\" OR \"Thermoplan\" OR \"Third Space\")",
+      "tier_hint": null,
+      "summary": "Tesco stock: Business-services chief to leave after nine years ad-hoc-news.de",
+      "alias": "Tesco",
+      "alias_where": "title",
+      "confidence": 1.0,
+      "also_routes": [],
+      "alert_categories": [],
+      "alert_candidate": false,
+      "status": "screened",
+      "screen_reason": "churn:ad-hoc-news.de",
+      "url_unresolved": true
+     },
      {
       "id": 231870,
       "title": "Tesco Winter Food Collection set to boost stocks of essential food items to support communities across UK",
@@ -41875,6 +42160,31 @@
     ]
    },
    "churn": [
+    {
+     "id": 232432,
+     "title": "Tesco stock: Business-services chief to leave after nine years",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLUEwRHNraFdQZUJ1cm1SbEhCb3hRMlVhVVZXbS04QXp4T1N5MW9hQ0RVVExZQVhreTE3aUhqTFZkZms0QXdSY01ucFlBNFU3ZThvdVFtU1JRNElXcnB4MENJa1lkQXVlRTVUQVdoQjlGWXc2dlZFMTZRYUY5SFdJNnJNQW9sQ1Q0MHN4VTJ5VFVvMTUyRTE2Tml4TjNabFBsTDNEYnlCdk5jRXdkQk0wNzBZWDVlWDZiVXhYaG9SRHNIZw",
+     "raw_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLUEwRHNraFdQZUJ1cm1SbEhCb3hRMlVhVVZXbS04QXp4T1N5MW9hQ0RVVExZQVhreTE3aUhqTFZkZms0QXdSY01ucFlBNFU3ZThvdVFtU1JRNElXcnB4MENJa1lkQXVlRTVUQVdoQjlGWXc2dlZFMTZRYUY5SFdJNnJNQW9sQ1Q0MHN4VTJ5VFVvMTUyRTE2Tml4TjNabFBsTDNEYnlCdk5jRXdkQk0wNzBZWDVlWDZiVXhYaG9SRHNIZw?oc=5",
+     "source": "ad-hoc-news.de",
+     "domain": "ad-hoc-news.de",
+     "country": "GB",
+     "lang": "en",
+     "published_at": "2026-11-29T12:10:49+00:00",
+     "first_seen_at": "2026-11-29T12:16:16+00:00",
+     "route": "googlenews",
+     "query": "(\"Takeda\" OR \"Taylor Wimpey\" OR \"Tesco\" OR \"Teya\" OR \"Thermoplan\" OR \"Third Space\")",
+     "tier_hint": null,
+     "summary": "Tesco stock: Business-services chief to leave after nine years ad-hoc-news.de",
+     "alias": "Tesco",
+     "alias_where": "title",
+     "confidence": 1.0,
+     "also_routes": [],
+     "alert_categories": [],
+     "alert_candidate": false,
+     "status": "screened",
+     "screen_reason": "churn:ad-hoc-news.de",
+     "url_unresolved": true
+    },
     {
      "id": 231879,
      "title": "Ahold Delhaize stock advances Tesco deal with EUR1.1bn bridge",
@@ -42005,7 +42315,8 @@
       "also_routes": [
        "googlenews:\"Teva Pharmaceutical\"",
        "googlenews:\"Teva\"",
-       "googlenews:(\"Südzucker\" OR \"SYNLAB\" OR \"Takko\" OR \"Tereos\" OR \"Teva\" OR \"Thom Group\")"
+       "googlenews:(\"Südzucker\" OR \"SYNLAB\" OR \"Takko\" OR \"Tereos\" OR \"Teva\" OR \"Thom Group\")",
+       "googlenews:(\"Medical Properties Trust\" OR \"PRA Group\" OR \"Skechers\" OR \"Teva\" OR \"Magnum Ice Cream Company\" OR \"Wagamama\")"
       ],
       "alert_categories": [],
       "alert_candidate": false,
@@ -42851,7 +43162,8 @@
       "alias_where": "title",
       "confidence": 1.0,
       "also_routes": [
-       "googlenews:\"Mein Schiff\""
+       "googlenews:\"Mein Schiff\"",
+       "googlenews:\"TUI Cruises\""
       ],
       "alert_categories": [
        "price_move"
@@ -42899,7 +43211,9 @@
       "alias": "Mein Schiff",
       "alias_where": "title",
       "confidence": 1.0,
-      "also_routes": [],
+      "also_routes": [
+       "googlenews:\"Mein Schiff\""
+      ],
       "alert_categories": [],
       "alert_candidate": false,
       "status": "candidate",
@@ -48389,7 +48703,8 @@
       "alias_where": "none",
       "confidence": 0.4,
       "also_routes": [
-       "googlenews:(\"Südzucker\" OR \"SYNLAB\" OR \"TUI\" OR \"Worldline\")"
+       "googlenews:(\"Südzucker\" OR \"SYNLAB\" OR \"TUI\" OR \"Worldline\")",
+       "googlenews:\"Worldline\""
       ],
       "alert_categories": [],
       "alert_candidate": false,
@@ -51087,7 +51402,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:\"Mein Schiff\""
+     "googlenews:\"Mein Schiff\"",
+     "googlenews:\"TUI Cruises\""
     ],
     "alert_categories": [
      "price_move"
@@ -51353,8 +51669,8 @@
   }
  ],
  "source_health": {
-  "sources": 1284,
-  "failing": 236,
+  "sources": 1274,
+  "failing": 215,
   "starved_24h": 331,
   "starved_24h_detail": [
    {
@@ -51388,7 +51704,7 @@
    {
     "route": "googlenews",
     "source": "\"Axactor\" [fi-FI]",
-    "runs": 11,
+    "runs": 12,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 99 a run)"
    },
@@ -51458,7 +51774,7 @@
    {
     "route": "googlenews",
     "source": "\"Boels\" [da-DK]",
-    "runs": 11,
+    "runs": 12,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 99 a run)"
    },
@@ -51563,7 +51879,7 @@
    {
     "route": "googlenews",
     "source": "\"Ceconomy\" [es-ES]",
-    "runs": 11,
+    "runs": 12,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 99 a run)"
    },
@@ -51661,7 +51977,7 @@
    {
     "route": "googlenews",
     "source": "\"DEMIRE\" site:greenstreetnews.com [de-DE]",
-    "runs": 4,
+    "runs": 5,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 80 a run)"
    },
@@ -51696,7 +52012,7 @@
    {
     "route": "googlenews",
     "source": "\"Fressnapf\" [en-IE]",
-    "runs": 11,
+    "runs": 12,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 99 a run)"
    },
@@ -51717,14 +52033,14 @@
    {
     "route": "googlenews",
     "source": "\"G City Europe\" [en-GB]",
-    "runs": 8,
+    "runs": 9,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 80 a run)"
    },
    {
     "route": "googlenews",
     "source": "\"Golden Goose\" [fr-FR]",
-    "runs": 11,
+    "runs": 12,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 99 a run)"
    },
@@ -51745,7 +52061,7 @@
    {
     "route": "googlenews",
     "source": "\"Grunenthal\" [de-DE]",
-    "runs": 16,
+    "runs": 17,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 90 a run)"
    },
@@ -52494,7 +52810,7 @@
    {
     "route": "googlenews",
     "source": "\"Kiloutou\" [it-IT]",
-    "runs": 11,
+    "runs": 12,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 99 a run)"
    },
@@ -52508,7 +52824,7 @@
    {
     "route": "googlenews",
     "source": "\"Lowell\" [fi-FI]",
-    "runs": 11,
+    "runs": 12,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 99 a run)"
    },
@@ -52550,7 +52866,7 @@
    {
     "route": "googlenews",
     "source": "\"Loxam\" [pt-BR]",
-    "runs": 11,
+    "runs": 12,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 99 a run)"
    },
@@ -52690,14 +53006,14 @@
    {
     "route": "googlenews",
     "source": "\"Ramirent\" [en-IE]",
-    "runs": 33,
+    "runs": 34,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 99 a run)"
    },
    {
     "route": "googlenews",
     "source": "\"Ramirent\" [fr-FR]",
-    "runs": 33,
+    "runs": 34,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 99 a run)"
    },
@@ -52732,7 +53048,7 @@
    {
     "route": "googlenews",
     "source": "\"Samhällsbyggnadsbolaget\" [nb-NO]",
-    "runs": 11,
+    "runs": 12,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 99 a run)"
    },
@@ -52753,7 +53069,7 @@
    {
     "route": "googlenews",
     "source": "\"Südzucker\" [nl-BE]",
-    "runs": 11,
+    "runs": 12,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 99 a run)"
    },
@@ -52865,7 +53181,7 @@
    {
     "route": "googlenews",
     "source": "\"antibiotic shortage\" [en-GB]",
-    "runs": 8,
+    "runs": 9,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 80 a run)"
    },
@@ -52970,7 +53286,7 @@
    {
     "route": "googlenews",
     "source": "(\"CSPC Pharmaceutical\" OR \"The United Laboratories\") [zh-HK]",
-    "runs": 22,
+    "runs": 23,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 99 a run)"
    },
@@ -52998,9 +53314,9 @@
    {
     "route": "googlenews",
     "source": "(\"Europcar\" OR \"iQera\" OR \"Isabel Marant\" OR \"Kiloutou\" OR \"Loxam\" OR \"Mobilux\") site:cnil.fr [en-FR]",
-    "runs": 2,
+    "runs": 3,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 189 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -53089,9 +53405,9 @@
    {
     "route": "googlenews",
     "source": "(\"Heimstaden\" OR \"Intrum\" OR \"Samhällsbyggnadsbolaget\") site:konsumentverket.se [en-SE]",
-    "runs": 2,
+    "runs": 3,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 189 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -53103,9 +53419,9 @@
    {
     "route": "googlenews",
     "source": "(\"House of HR\" OR \"Manuchar\") site:fsma.be [en-BE]",
-    "runs": 2,
+    "runs": 3,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 189 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -53229,448 +53545,448 @@
    {
     "route": "page",
     "source": "https://corporate.magnumicecream.com/en/investors.html",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://corporate.magnumicecream.com/en/investors.html"
    },
    {
     "route": "page",
     "source": "https://encorecapital.gcs-web.com/press-releases",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://encorecapital.gcs-web.com/press-releases"
    },
    {
     "route": "page",
     "source": "https://investors.fiserv.com/news-events/news-releases",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://investors.fiserv.com/news-events/news-releases"
    },
    {
     "route": "page",
     "source": "https://ir.avisbudgetgroup.com/press-releases",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://ir.avisbudgetgroup.com/press-releases"
    },
    {
     "route": "page",
     "source": "https://mr-bricolage.com/actualites/",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://mr-bricolage.com/actualites/"
    },
    {
     "route": "page",
     "source": "https://www.airfranceklm.com/en/newsroom/press-release",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.airfranceklm.com/en/newsroom/press-release"
    },
    {
     "route": "page",
     "source": "https://www.alten.com/fr/newsroom/",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.alten.com/fr/newsroom/"
    },
    {
     "route": "page",
     "source": "https://www.ameli.fr/laboratoire-d-analyses-medicales/actualites",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.ameli.fr/laboratoire-d-analyses-medicales/actualites"
    },
    {
     "route": "page",
     "source": "https://www.ashtead-group.com/newsroom/news/",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 404 for https://www.ashtead-group.com/newsroom/news/"
    },
    {
     "route": "page",
     "source": "https://www.assurance-maladie.ameli.fr/presse",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.assurance-maladie.ameli.fr/presse"
    },
    {
     "route": "page",
     "source": "https://www.assurance-maladie.ameli.fr/presse/liste-communiques-presse",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.assurance-maladie.ameli.fr/presse/liste-communiques-presse"
    },
    {
     "route": "page",
     "source": "https://www.bayer.com/media/en-us/",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.bayer.com/media/en-us/"
    },
    {
     "route": "page",
     "source": "https://www.cma-cgm.com/latest-news",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.cma-cgm.com/latest-news"
    },
    {
     "route": "page",
     "source": "https://www.flosbebitaliagroup.com/clp-press-release.html",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 404 for https://www.flosbebitaliagroup.com/clp-press-release.html"
    },
    {
     "route": "page",
     "source": "https://www.hapag-lloyd.com/en/company/ir/financial-news/financial-news.html",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.hapag-lloyd.com/en/company/ir/financial-news/financial-news.html"
    },
    {
     "route": "page",
     "source": "https://www.keepmoat.com/corporate/investors",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.keepmoat.com/corporate/investors"
    },
    {
     "route": "page",
     "source": "https://www.maersk.com/news",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "The read operation timed out"
    },
    {
     "route": "page",
     "source": "https://www.msc.com/en/newsroom",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.msc.com/en/newsroom"
    },
    {
     "route": "page",
     "source": "https://www.quironsalud.com/es/comunicacion/actualidad",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.quironsalud.com/es/comunicacion/actualidad"
    },
    {
     "route": "page",
     "source": "https://www.sonichealthcare.com/about-sonic/news/",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.sonichealthcare.com/about-sonic/news/"
    },
    {
     "route": "page",
     "source": "https://www.thomascook.com/press-enquiries",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.thomascook.com/press-enquiries"
    },
    {
     "route": "page",
     "source": "https://www.unilever.com/news/press-and-media/",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.unilever.com/news/press-and-media/"
    },
    {
     "route": "page",
     "source": "https://www.whitbread.co.uk/media/press-releases",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.whitbread.co.uk/media/press-releases"
    },
    {
     "route": "page",
     "source": "https://www.williamslea.com/news-events/",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.williamslea.com/news-events/"
    },
    {
     "route": "rss",
     "source": "Affärsvärlden (SE)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 42 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Avis Budget Group RSS",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://ir.avisbudgetgroup.com/rss/news-releases.xml?items=15"
    },
    {
     "route": "rss",
     "source": "Berlingske Business (DK)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Business Post (IE)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 31 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Börsen-Zeitung (DE)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "CMA CGM RSS",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.cma-cgm.com/news/feed"
    },
    {
     "route": "rss",
     "source": "Calcalist (IL)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "CreditNews (IT)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 30 candidates tried)"
    },
    {
     "route": "rss",
     "source": "De Tijd (BE)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (homepage unreachable; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Delano (LU)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "El Economista Empresas (ES)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.eleconomista.es/rss/rss-empresas.php"
    },
    {
     "route": "rss",
     "source": "Endpoints News (US)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://endpoints.news/feed/"
    },
    {
     "route": "rss",
     "source": "FinansWatch (DK)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 39 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Finansavisen (NO)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (homepage unreachable; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Finanz und Wirtschaft (CH)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Finanz-Szene (DE)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 30 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Handelszeitung (CH)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 30 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Hospodárske noviny (SK)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://hnonline.sk/feed"
    },
    {
     "route": "rss",
     "source": "Imerisia (GR)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (homepage unreachable; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "InBusinessNews (CY)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Kapital (NO)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (homepage unreachable; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Kauppalehti (FI)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (homepage unreachable; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Konsument.at (VKI) (AT)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "L'Echo (BE)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (homepage unreachable; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "L'Usine Nouvelle (FR)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://www.usinenouvelle.com/arc/outboundfeeds/rss/"
    },
    {
     "route": "rss",
     "source": "Les Echos (FR)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "HTTP 403 for https://services.lesechos.fr/rss/les-echos-finance-marches.xml"
    },
    {
     "route": "rss",
     "source": "Milano Finanza (IT)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Nettavisen Økonomi (NO)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 30 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Paperjam (LU)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Prawo.pl (PL)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 31 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Stockwatch Cyprus (CY)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Tages-Anzeiger Wirtschaft (CH)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Taloussanomat (FI)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 72 candidates tried)"
    },
    {
     "route": "rss",
     "source": "The Times Business (GB)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (homepage unreachable; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "TheMarker (IL)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 30 candidates tried)"
    },
    {
     "route": "rss",
     "source": "This is Money (GB)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (homepage unreachable; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Trend (SK)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (homepage unreachable; 29 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Vozpópuli (ES)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 30 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Yrittäjät (FI)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 30 candidates tried)"
    },
    {
     "route": "rss",
     "source": "Zürcher Oberländer (Schwerzenbach) (CH)",
-    "runs": 67,
+    "runs": 68,
     "items": 0,
     "last_error": "no feed url (no feed found; 29 candidates tried)"
    }
@@ -55126,7 +55442,7 @@
     "source": "\"Wagamama\" [en-GB]",
     "ok_runs": 2,
     "runs": 2,
-    "items": 17,
+    "items": 18,
     "last_error": ""
    },
    {
@@ -55167,6 +55483,14 @@
     "ok_runs": 2,
     "runs": 2,
     "items": 22,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"1-2-3.tv\" [de-DE]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 0,
     "last_error": ""
    },
    {
@@ -55235,10 +55559,26 @@
    },
    {
     "route": "googlenews",
+    "source": "\"Adler Group\" [en-GB]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
     "source": "\"Adler Group\" [fr-LU]",
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Adler Group\" site:iz.de [de-DE]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 22,
     "last_error": ""
    },
    {
@@ -55270,7 +55610,7 @@
     "source": "\"Advanz Pharma\" [en-GB]",
     "ok_runs": 2,
     "runs": 2,
-    "items": 1,
+    "items": 2,
     "last_error": ""
    },
    {
@@ -55323,27 +55663,11 @@
    },
    {
     "route": "googlenews",
-    "source": "\"AmRest\" [pl-PL]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 10,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"Andy Hornby\" [en-GB]",
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
     "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Anglikang\" [zh-CN]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
    },
    {
     "route": "googlenews",
@@ -55379,6 +55703,14 @@
    },
    {
     "route": "googlenews",
+    "source": "\"Arrow Global\" [nl-NL]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
     "source": "\"Arrow Global\" [pt-PT]",
     "ok_runs": 1,
     "runs": 1,
@@ -55406,7 +55738,7 @@
     "source": "\"Assurance maladie\" (biologie OR biologistes OR labos OR \"laboratoires d'analyses\") [fr-FR]",
     "ok_runs": 2,
     "runs": 2,
-    "items": 1,
+    "items": 0,
     "last_error": ""
    },
    {
@@ -55432,14 +55764,6 @@
     "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 180 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Avis Budget\" site:bloomberg.com [en-US]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -55475,11 +55799,11 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Axactor\" [it-IT]",
+    "source": "\"Axactor\" [fi-FI]",
     "ok_runs": 0,
     "runs": 1,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -55500,18 +55824,18 @@
    {
     "route": "googlenews",
     "source": "\"B&B Italia\" [en-US]",
-    "ok_runs": 1,
+    "ok_runs": 2,
     "runs": 2,
-    "items": 1,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "items": 2,
+    "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "\"B&B Italia\" [it-IT]",
-    "ok_runs": 1,
+    "ok_runs": 2,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -55520,14 +55844,6 @@
     "runs": 1,
     "items": 0,
     "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"B2 Impact\" [fi-FI]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
    },
    {
     "route": "googlenews",
@@ -55540,10 +55856,10 @@
    {
     "route": "googlenews",
     "source": "\"B2 Impact\" [nb-NO]",
-    "ok_runs": 1,
+    "ok_runs": 2,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -55595,7 +55911,7 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Biogroup\" [fr-BE]",
+    "source": "\"Biogroup\" [es-ES]",
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
@@ -55643,10 +55959,26 @@
    },
    {
     "route": "googlenews",
+    "source": "\"Biogroup\" site:usinenouvelle.com [fr-FR]",
+    "ok_runs": 0,
+    "runs": 1,
+    "items": 0,
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
+   },
+   {
+    "route": "googlenews",
     "source": "\"Blanchecotte\" [fr-FR]",
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Blue Apron\" [en-US]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 2,
     "last_error": ""
    },
    {
@@ -55667,19 +55999,11 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Boels\" [cs-CZ]",
+    "source": "\"Boels\" [da-DK]",
     "ok_runs": 0,
     "runs": 1,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Boels\" [de-AT]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -55704,6 +56028,14 @@
     "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 185 a run)"
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Boels\" [nl-BE]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 0,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -55747,10 +56079,26 @@
    },
    {
     "route": "googlenews",
+    "source": "\"Boots\" [en-IE]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 100,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
     "source": "\"Branicks\" [de-DE]",
     "ok_runs": 4,
     "runs": 4,
-    "items": 5,
+    "items": 6,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Branicks\" [en-GB]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 1,
     "last_error": ""
    },
    {
@@ -55838,7 +56186,31 @@
     "source": "\"CMA CGM\" [fr-FR]",
     "ok_runs": 4,
     "runs": 4,
-    "items": 57,
+    "items": 60,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"CMA CGM\" [it-IT]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 6,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"CMA CGM\" site:cma-cgm.com [fr-FR]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 6,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"CMA CGM\" site:lesechos.fr [fr-FR]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 3,
     "last_error": ""
    },
    {
@@ -55891,19 +56263,27 @@
    },
    {
     "route": "googlenews",
+    "source": "\"Ceconomy\" [en-GB]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Ceconomy\" [es-ES]",
+    "ok_runs": 0,
+    "runs": 1,
+    "items": 0,
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
+   },
+   {
+    "route": "googlenews",
     "source": "\"Ceconomy\" [hu-HU]",
     "ok_runs": 0,
     "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 180 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Ceconomy\" [nl-NL]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
    },
    {
     "route": "googlenews",
@@ -55920,14 +56300,6 @@
     "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 185 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Centrient\" [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -55955,14 +56327,6 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Centrient\" site:centrient.com [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"Cerba\" [en-GB]",
     "ok_runs": 1,
     "runs": 1,
@@ -55971,18 +56335,18 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Cerba\" [fr-FR]",
-    "ok_runs": 4,
-    "runs": 4,
-    "items": 4,
+    "source": "\"Cerba\" [fr-BE]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 1,
     "last_error": ""
    },
    {
     "route": "googlenews",
-    "source": "\"Cerba\" [fr-LU]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 1,
+    "source": "\"Cerba\" [fr-FR]",
+    "ok_runs": 4,
+    "runs": 4,
+    "items": 4,
     "last_error": ""
    },
    {
@@ -56003,19 +56367,19 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Channel 21\" [de-DE]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
-   },
-   {
-    "route": "googlenews",
     "source": "\"Cheplapharm\" [de-DE]",
     "ok_runs": 2,
     "runs": 4,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 180 a run)"
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Cheplapharm\" [en-GB]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 0,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -56031,6 +56395,14 @@
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Cheplapharm\" site:deutsche-apotheker-zeitung.de [de-DE]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 1,
     "last_error": ""
    },
    {
@@ -56063,6 +56435,14 @@
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Circle Health\" [en-GB]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 3,
     "last_error": ""
    },
    {
@@ -56103,7 +56483,7 @@
     "ok_runs": 0,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 180 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -56111,15 +56491,7 @@
     "ok_runs": 0,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 180 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Critical Medicines Act\" [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -56127,7 +56499,15 @@
     "ok_runs": 0,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 180 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
+   },
+   {
+    "route": "googlenews",
+    "source": "\"DEMIRE\" site:greenstreetnews.com [de-DE]",
+    "ok_runs": 0,
+    "runs": 1,
+    "items": 0,
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -56171,19 +56551,19 @@
    },
    {
     "route": "googlenews",
+    "source": "\"Design Holding\" [en-US]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 2,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
     "source": "\"Design Holding\" [it-IT]",
     "ok_runs": 0,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 180 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Dojo\" [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 5,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -56203,14 +56583,6 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Elior\" [en-US]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"Elior\" [fr-FR]",
     "ok_runs": 4,
     "runs": 4,
@@ -56219,7 +56591,7 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Erno Hildén\" [lv-LV]",
+    "source": "\"Elior\" [it-IT]",
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
@@ -56227,7 +56599,23 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Europcar\" [de-DE]",
+    "source": "\"Enteignung\" [de-DE]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 7,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Equiniti\" [en-GB]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Erno Hildén\" [lv-LV]",
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
@@ -56275,6 +56663,14 @@
    },
    {
     "route": "googlenews",
+    "source": "\"Evoca\" [en-GB]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
     "source": "\"Evoca\" [it-IT]",
     "ok_runs": 4,
     "runs": 4,
@@ -56287,6 +56683,14 @@
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Expedia\" [en-US]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 8,
     "last_error": ""
    },
    {
@@ -56311,6 +56715,14 @@
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Flora Food\" [en-US]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 1,
     "last_error": ""
    },
    {
@@ -56371,27 +56783,19 @@
    },
    {
     "route": "googlenews",
+    "source": "\"Fressnapf\" [en-IE]",
+    "ok_runs": 0,
+    "runs": 1,
+    "items": 0,
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
+   },
+   {
+    "route": "googlenews",
     "source": "\"Fressnapf\" [fr-FR]",
     "ok_runs": 0,
     "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 185 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Fressnapf\" [hu-HU]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Froneri\" [de-DE]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -56439,7 +56843,15 @@
     "ok_runs": 0,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 180 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
+   },
+   {
+    "route": "googlenews",
+    "source": "\"G City Europe\" [en-GB]",
+    "ok_runs": 0,
+    "runs": 1,
+    "items": 0,
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -56487,7 +56899,7 @@
     "ok_runs": 0,
     "runs": 1,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -56504,6 +56916,14 @@
     "runs": 1,
     "items": 7,
     "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Golden Goose\" [fr-FR]",
+    "ok_runs": 0,
+    "runs": 1,
+    "items": 0,
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -56603,14 +57023,6 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Groupe Bertrand\" site:lsa-conso.fr [fr-FR]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 2,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"Groupe Bertrand\" site:neorestauration.com [fr-FR]",
     "ok_runs": 0,
     "runs": 1,
@@ -56639,7 +57051,7 @@
     "ok_runs": 0,
     "runs": 1,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -56660,14 +57072,6 @@
    {
     "route": "googlenews",
     "source": "\"Grünenthal\" [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Grünenthal\" [en-US]",
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
@@ -56739,10 +57143,10 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Heimstaden\" [en-GB]",
+    "source": "\"Heimstaden\" [de-DE]",
     "ok_runs": 1,
     "runs": 1,
-    "items": 1,
+    "items": 0,
     "last_error": ""
    },
    {
@@ -56779,11 +57183,11 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Heimstaden\" site:di.se [sv-SE]",
-    "ok_runs": 1,
+    "source": "\"Heimstaden\" site:dn.se [sv-SE]",
+    "ok_runs": 0,
     "runs": 1,
-    "items": 4,
-    "last_error": ""
+    "items": 0,
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -56835,14 +57239,6 @@
    },
    {
     "route": "googlenews",
-    "source": "\"HelloFresh\" [nl-NL]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"Hertz\" [en-US]",
     "ok_runs": 1,
     "runs": 1,
@@ -56884,7 +57280,7 @@
    {
     "route": "googlenews",
     "source": "\"Home Shopping Europe\" [de-DE]",
-    "ok_runs": 2,
+    "ok_runs": 3,
     "runs": 4,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 175 a run)"
@@ -56899,27 +57295,11 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Home Shopping Europe\" site:textilwirtschaft.de [de-DE]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
-   },
-   {
-    "route": "googlenews",
     "source": "\"Hornbach\" [de-DE]",
     "ok_runs": 1,
     "runs": 1,
     "items": 3,
     "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"House of HR\" [de-DE]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
    },
    {
     "route": "googlenews",
@@ -56935,13 +57315,21 @@
     "ok_runs": 0,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 180 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
     "source": "\"House of HR\" [nl-BE]",
     "ok_runs": 2,
     "runs": 2,
+    "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"House of HR\" [nl-NL]",
+    "ok_runs": 1,
+    "runs": 1,
     "items": 0,
     "last_error": ""
    },
@@ -56960,22 +57348,6 @@
     "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 175 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Ingenico\" [fr-FR]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Inter IKEA\" [nl-NL]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
    },
    {
     "route": "googlenews",
@@ -57019,6 +57391,14 @@
    },
    {
     "route": "googlenews",
+    "source": "\"Intrum\" [de-AT]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
     "source": "\"Intrum\" [de-DE]",
     "ok_runs": 1,
     "runs": 1,
@@ -57035,15 +57415,7 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Intrum\" [es-ES]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Intrum\" [fi-FI]",
+    "source": "\"Intrum\" [en-GB]",
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
@@ -57059,7 +57431,7 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Intrum\" [fr-CH]",
+    "source": "\"Intrum\" [fr-FR]",
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
@@ -57107,18 +57479,18 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Intrum\" [pt-PT]",
+    "source": "\"Intrum\" [pl-PL]",
     "ok_runs": 1,
     "runs": 1,
-    "items": 1,
+    "items": 0,
     "last_error": ""
    },
    {
     "route": "googlenews",
-    "source": "\"Intrum\" [sk-SK]",
+    "source": "\"Intrum\" [pt-PT]",
     "ok_runs": 1,
     "runs": 1,
-    "items": 3,
+    "items": 1,
     "last_error": ""
    },
    {
@@ -57136,14 +57508,6 @@
     "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 180 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Intrum\" site:finansavisen.no [nb-NO]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 3,
-    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -57179,26 +57543,18 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Intrum\" site:mononews.gr [el-GR]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 4,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Intrum\" site:newmoney.gr [el-GR]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 3,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"Intrum\" site:ot.gr [el-GR]",
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Intrum\" site:portfolio.hu [hu-HU]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 1,
     "last_error": ""
    },
    {
@@ -57211,15 +57567,15 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Isabel Marant\" [en-GB]",
+    "source": "\"Intrum\" site:vg.hu [hu-HU]",
     "ok_runs": 1,
     "runs": 1,
-    "items": 8,
+    "items": 0,
     "last_error": ""
    },
    {
     "route": "googlenews",
-    "source": "\"Isabel Marant\" [en-US]",
+    "source": "\"Isabel Marant\" [en-GB]",
     "ok_runs": 1,
     "runs": 1,
     "items": 8,
@@ -57239,14 +57595,6 @@
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Isabel Marant\" site:fashionnetwork.com [fr-FR]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 7,
     "last_error": ""
    },
    {
@@ -57359,15 +57707,23 @@
     "ok_runs": 0,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 180 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
-    "source": "\"Kiloutou\" [pl-PL]",
+    "source": "\"Kiloutou\" [it-IT]",
     "ok_runs": 0,
     "runs": 1,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
+   },
+   {
+    "route": "googlenews",
+    "source": "\"LEG Immobilien\" [de-DE]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 7,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -57379,19 +57735,19 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Lowell\" [de-DE]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"Lowell\" [en-GB]",
     "ok_runs": 2,
     "runs": 2,
     "items": 74,
     "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Lowell\" [fi-FI]",
+    "ok_runs": 0,
+    "runs": 1,
+    "items": 0,
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -57419,7 +57775,7 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Loxam\" [es-ES]",
+    "source": "\"Loxam\" [en-IE]",
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
@@ -57427,11 +57783,11 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Loxam\" [fi-FI]",
-    "ok_runs": 0,
+    "source": "\"Loxam\" [es-ES]",
+    "ok_runs": 1,
     "runs": 1,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -57451,6 +57807,14 @@
    },
    {
     "route": "googlenews",
+    "source": "\"Loxam\" [pt-BR]",
+    "ok_runs": 0,
+    "runs": 1,
+    "items": 0,
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
+   },
+   {
+    "route": "googlenews",
     "source": "\"Lufthansa\" [de-DE]",
     "ok_runs": 1,
     "runs": 1,
@@ -57467,11 +57831,11 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Lyfius\" [en-IN]",
-    "ok_runs": 0,
+    "source": "\"Lupin\" [en-IN]",
+    "ok_runs": 1,
     "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "items": 4,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -57480,14 +57844,6 @@
     "runs": 1,
     "items": 0,
     "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Magnum Ice Cream Company\" [de-DE]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
    },
    {
     "route": "googlenews",
@@ -57603,23 +57959,15 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Maxeda\" [fr-BE]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"Maxeda\" [nl-NL]",
-    "ok_runs": 2,
+    "ok_runs": 3,
     "runs": 4,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 175 a run)"
    },
    {
     "route": "googlenews",
-    "source": "\"McDonald's France\" [fr-FR]",
+    "source": "\"Maxeda\" site:maxedadiygroup.com [en-GB]",
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
@@ -57659,14 +58007,6 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Medical Properties Trust\" [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 1,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"Medical Properties Trust\" [en-US]",
     "ok_runs": 4,
     "runs": 4,
@@ -57675,19 +58015,11 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Medical Properties Trust\" site:thetimes.com [en-GB]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
-   },
-   {
-    "route": "googlenews",
     "source": "\"Mein Schiff\" [de-DE]",
-    "ok_runs": 1,
+    "ok_runs": 2,
     "runs": 2,
-    "items": 17,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "items": 34,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -57699,11 +58031,11 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Merlin Entertainments\" [da-DK]",
-    "ok_runs": 0,
+    "source": "\"Merlin Entertainments\" [de-DE]",
+    "ok_runs": 1,
     "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "items": 2,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -57747,6 +58079,14 @@
    },
    {
     "route": "googlenews",
+    "source": "\"Metlen\" site:euro2day.gr [el-GR]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 30,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
     "source": "\"Metlen\" site:kathimerini.gr [el-GR]",
     "ok_runs": 1,
     "runs": 1,
@@ -57767,15 +58107,7 @@
     "ok_runs": 2,
     "runs": 4,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 175 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Mobilux\" site:capital.fr [fr-FR]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -57811,14 +58143,6 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Mutares\" [fr-FR]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 1,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"Mytilineos\" [el-GR]",
     "ok_runs": 1,
     "runs": 1,
@@ -57835,19 +58159,19 @@
    },
    {
     "route": "googlenews",
-    "source": "\"NABM\" [en-GB]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
-   },
-   {
-    "route": "googlenews",
     "source": "\"NABM\" [fr-FR]",
     "ok_runs": 0,
     "runs": 2,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 185 a run)"
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Nexi\" [da-DK]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 0,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -57891,27 +58215,11 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Nexi\" [sv-SE]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"Nexi\" site:finextra.com [it-IT]",
     "ok_runs": 0,
     "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 180 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Nexi\" site:ilsole24ore.com [it-IT]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 9,
-    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -57936,14 +58244,6 @@
     "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 185 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"North China Pharmaceutical\" [zh-CN]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
    },
    {
     "route": "googlenews",
@@ -58027,14 +58327,6 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Organon\" [en-US]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"PCC Global\" [en-GB]",
     "ok_runs": 1,
     "runs": 1,
@@ -58051,11 +58343,11 @@
    },
    {
     "route": "googlenews",
-    "source": "\"PRA Group\" [de-DE]",
-    "ok_runs": 0,
+    "source": "\"PRA Group\" [en-GB]",
+    "ok_runs": 1,
     "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "items": 2,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -58100,18 +58392,18 @@
    {
     "route": "googlenews",
     "source": "\"Paragon Customer Communications\" [en-GB]",
-    "ok_runs": 2,
+    "ok_runs": 3,
     "runs": 4,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 180 a run)"
    },
    {
     "route": "googlenews",
-    "source": "\"Paragon Customer Communications\" [fr-FR]",
-    "ok_runs": 1,
+    "source": "\"Paragon Customer Communications\" site:printweek.com [en-GB]",
+    "ok_runs": 0,
     "runs": 1,
     "items": 0,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -58231,7 +58523,7 @@
     "ok_runs": 0,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 180 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -58239,7 +58531,7 @@
     "ok_runs": 0,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 180 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -58247,15 +58539,7 @@
     "ok_runs": 0,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 180 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Recordati\" [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -58284,10 +58568,10 @@
    {
     "route": "googlenews",
     "source": "\"Respighi BidCo\" [it-IT]",
-    "ok_runs": 1,
+    "ok_runs": 2,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -58380,18 +58664,10 @@
    {
     "route": "googlenews",
     "source": "\"SYNLAB\" [de-DE]",
-    "ok_runs": 2,
+    "ok_runs": 3,
     "runs": 4,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 175 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"SYNLAB\" [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -58403,7 +58679,7 @@
    },
    {
     "route": "googlenews",
-    "source": "\"SYNLAB\" [fr-FR]",
+    "source": "\"SYNLAB\" [fr-BE]",
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
@@ -58419,19 +58695,19 @@
    },
    {
     "route": "googlenews",
+    "source": "\"Samhällsbyggnadsbolaget\" [nb-NO]",
+    "ok_runs": 0,
+    "runs": 1,
+    "items": 0,
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
+   },
+   {
+    "route": "googlenews",
     "source": "\"Samhällsbyggnadsbolaget\" [sv-SE]",
     "ok_runs": 1,
     "runs": 2,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 175 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"SandenVendo\" [it-IT]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
    },
    {
     "route": "googlenews",
@@ -58499,6 +58775,14 @@
    },
    {
     "route": "googlenews",
+    "source": "\"Sixt\" [de-DE]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
     "source": "\"Skechers\" [en-GB]",
     "ok_runs": 1,
     "runs": 1,
@@ -58510,7 +58794,7 @@
     "source": "\"Skechers\" [en-US]",
     "ok_runs": 2,
     "runs": 2,
-    "items": 6,
+    "items": 7,
     "last_error": ""
    },
    {
@@ -58519,14 +58803,6 @@
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Sonic Healthcare\" [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 1,
     "last_error": ""
    },
    {
@@ -58603,7 +58879,7 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Südzucker\" [en-GB]",
+    "source": "\"Südzucker\" [fr-FR]",
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
@@ -58611,11 +58887,11 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Südzucker\" [fr-FR]",
-    "ok_runs": 1,
+    "source": "\"Südzucker\" [nl-BE]",
+    "ok_runs": 0,
     "runs": 1,
     "items": 0,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -58628,10 +58904,10 @@
    {
     "route": "googlenews",
     "source": "\"TMICC\" [en-US]",
-    "ok_runs": 1,
+    "ok_runs": 2,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -58646,7 +58922,15 @@
     "source": "\"TUI Cruises\" [de-DE]",
     "ok_runs": 2,
     "runs": 2,
-    "items": 33,
+    "items": 35,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"TUI\" [de-AT]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 10,
     "last_error": ""
    },
    {
@@ -58654,15 +58938,7 @@
     "source": "\"TUI\" [de-DE]",
     "ok_runs": 4,
     "runs": 4,
-    "items": 34,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"TUI\" [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 27,
+    "items": 35,
     "last_error": ""
    },
    {
@@ -58691,26 +58967,18 @@
    },
    {
     "route": "googlenews",
-    "source": "\"TUI\" site:travelweekly.co.uk [de-DE]",
-    "ok_runs": 0,
+    "source": "\"Takko\" [de-AT]",
+    "ok_runs": 1,
     "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "items": 1,
+    "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "\"Takko\" [de-DE]",
-    "ok_runs": 1,
+    "ok_runs": 2,
     "runs": 2,
-    "items": 1,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Takko\" [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
+    "items": 2,
     "last_error": ""
    },
    {
@@ -58723,10 +58991,18 @@
    },
    {
     "route": "googlenews",
+    "source": "\"Tereos\" [cs-CZ]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
     "source": "\"Tereos\" [fr-FR]",
     "ok_runs": 4,
     "runs": 4,
-    "items": 1,
+    "items": 0,
     "last_error": ""
    },
    {
@@ -58763,14 +59039,6 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Tereos\" site:terre-net.fr [fr-FR]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 1,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"Teva Pharmaceutical\" [en-US]",
     "ok_runs": 2,
     "runs": 2,
@@ -58782,14 +59050,6 @@
     "source": "\"Teva Pharmaceutical\" [he-IL]",
     "ok_runs": 2,
     "runs": 2,
-    "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Teva\" [de-DE]",
-    "ok_runs": 1,
-    "runs": 1,
     "items": 0,
     "last_error": ""
    },
@@ -58828,10 +59088,10 @@
    {
     "route": "googlenews",
     "source": "\"The Very Group\" [en-GB]",
-    "ok_runs": 1,
+    "ok_runs": 2,
     "runs": 2,
-    "items": 1,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "items": 2,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -58863,7 +59123,7 @@
     "ok_runs": 0,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 180 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -58872,6 +59132,14 @@
     "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 175 a run)"
+   },
+   {
+    "route": "googlenews",
+    "source": "\"Thomas Cook\" [en-GB]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 2,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -58887,14 +59155,6 @@
     "ok_runs": 1,
     "runs": 1,
     "items": 1,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Travelodge\" [es-ES]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
     "last_error": ""
    },
    {
@@ -58963,14 +59223,6 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Vivion\" [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"Vivion\" [fr-LU]",
     "ok_runs": 4,
     "runs": 4,
@@ -58984,14 +59236,6 @@
     "runs": 4,
     "items": 0,
     "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Weiqida\" [zh-CN]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
    },
    {
     "route": "googlenews",
@@ -59011,10 +59255,10 @@
    },
    {
     "route": "googlenews",
-    "source": "\"Williams Lea\" [en-GB]",
+    "source": "\"Wizz Air\" [hu-HU]",
     "ok_runs": 1,
     "runs": 1,
-    "items": 0,
+    "items": 3,
     "last_error": ""
    },
    {
@@ -59038,31 +59282,23 @@
     "source": "\"Worldline\" [fr-FR]",
     "ok_runs": 4,
     "runs": 4,
-    "items": 7,
+    "items": 6,
     "last_error": ""
    },
    {
     "route": "googlenews",
-    "source": "\"Worldline\" [it-IT]",
+    "source": "\"Worldline\" [nl-BE]",
     "ok_runs": 1,
     "runs": 1,
-    "items": 0,
+    "items": 3,
     "last_error": ""
    },
    {
     "route": "googlenews",
-    "source": "\"Worldline\" site:finextra.com [fr-FR]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"Worldpay\" [en-US]",
+    "source": "\"Worldline\" site:worldline.com [fr-FR]",
     "ok_runs": 1,
     "runs": 1,
-    "items": 0,
+    "items": 13,
     "last_error": ""
    },
    {
@@ -59107,6 +59343,14 @@
    },
    {
     "route": "googlenews",
+    "source": "\"airBaltic\" [fi-FI]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
     "source": "\"airBaltic\" [lt-LT]",
     "ok_runs": 1,
     "runs": 1,
@@ -59118,7 +59362,7 @@
     "source": "\"airBaltic\" [lv-LV]",
     "ok_runs": 4,
     "runs": 4,
-    "items": 34,
+    "items": 33,
     "last_error": ""
    },
    {
@@ -59136,6 +59380,14 @@
     "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 175 a run)"
+   },
+   {
+    "route": "googlenews",
+    "source": "\"antibiotic shortage\" [en-GB]",
+    "ok_runs": 0,
+    "runs": 1,
+    "items": 0,
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -59167,6 +59419,14 @@
     "ok_runs": 1,
     "runs": 1,
     "items": 0,
+    "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "\"doValue\" [el-CY]",
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 2,
     "last_error": ""
    },
    {
@@ -59203,14 +59463,6 @@
    },
    {
     "route": "googlenews",
-    "source": "\"doValue\" site:capital.gr [el-GR]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 6,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
     "source": "\"easyHotel\" [en-GB]",
     "ok_runs": 0,
     "runs": 1,
@@ -59224,14 +59476,6 @@
     "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 175 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"fastighetslån\" [sv-SE]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 2,
-    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -59259,10 +59503,10 @@
    },
    {
     "route": "googlenews",
-    "source": "\"general rate increase\" [en-GB]",
+    "source": "\"fuel surcharge\" [en-GB]",
     "ok_runs": 1,
     "runs": 1,
-    "items": 0,
+    "items": 7,
     "last_error": ""
    },
    {
@@ -59279,7 +59523,7 @@
     "ok_runs": 0,
     "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 180 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -59371,23 +59615,7 @@
    },
    {
     "route": "googlenews",
-    "source": "\"rhizopus\" [de-DE]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "\"rhizopus\" [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 0,
-    "last_error": ""
-   },
-   {
-    "route": "googlenews",
-    "source": "\"rhizopus\" [fr-FR]",
+    "source": "\"sugar beet\" [de-DE]",
     "ok_runs": 1,
     "runs": 1,
     "items": 1,
@@ -59446,7 +59674,7 @@
     "source": "\"川宁生物\" [zh-CN]",
     "ok_runs": 2,
     "runs": 2,
-    "items": 0,
+    "items": 1,
     "last_error": ""
    },
    {
@@ -59454,7 +59682,7 @@
     "source": "\"抗生素\" [zh-CN]",
     "ok_runs": 1,
     "runs": 1,
-    "items": 7,
+    "items": 8,
     "last_error": ""
    },
    {
@@ -59500,17 +59728,17 @@
    {
     "route": "googlenews",
     "source": "(\"1-2-3.tv\" OR \"ACS Dobfar\" OR \"Adyen\" OR \"Aedifica\" OR \"Air France-KLM\" OR \"Alten\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 7,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 13,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"1-2-3.tv\" OR \"Arla Foods\" OR \"Aroundtown\" OR \"Aurelius\" OR \"Birkenstock\" OR \"Bosch\") [de-DE]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 46,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 23,
     "last_error": ""
    },
    {
@@ -59548,9 +59776,9 @@
    {
     "route": "googlenews",
     "source": "(\"Adidas\" OR \"Bayer\") [de-DE]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 113,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 56,
     "last_error": ""
    },
    {
@@ -59597,40 +59825,40 @@
     "route": "googlenews",
     "source": "(\"Aedifica\" OR \"Azelis\" OR \"C&A\" OR \"Cofinimmo\") [nl-BE]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 1,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"Aedifica\" OR \"Cofinimmo\") [fr-BE]",
-    "ok_runs": 1,
-    "runs": 1,
+    "ok_runs": 2,
+    "runs": 2,
     "items": 0,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Air France-KLM\" OR \"Alten\" OR \"Brico Dépôt\" OR \"Centrakor\" OR \"Compagnie des Alpes\" OR \"Conforama\") [fr-FR]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 20,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 10,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Alteri Investors\" OR \"AmRest\" OR \"Anglikang\" OR \"AO World\" OR \"Applegreen\" OR \"Aramark\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 3,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"AmRest\" OR \"Nexi\" OR \"Pepco\") [pl-PL]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 23,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 11,
     "last_error": ""
    },
    {
@@ -59644,49 +59872,49 @@
    {
     "route": "googlenews",
     "source": "(\"Amazon\" OR \"Booking\" OR \"Disney Parks\" OR \"Enterprise\" OR \"Expedia\" OR \"Nike\") [en-US]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 200,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 100,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Anglikang\" OR \"Chuanning Biotech\" OR \"COSCO\" OR \"CSPC Pharmaceutical\" OR \"North China Pharmaceutical\" OR \"The United Laboratories\") [en-CN]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 13,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 8,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Anglikang\" OR \"Chuanning Biotech\" OR \"CSPC Pharmaceutical\" OR \"North China Pharmaceutical\" OR \"The United Laboratories\" OR \"Weiqida\") [zh-CN]",
     "ok_runs": 0,
-    "runs": 2,
+    "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 185 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"Applegreen\" OR \"Primark\" OR \"Ryanair\") [en-IE]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 86,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 44,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Aramark\" OR \"Birkenstock\" OR \"Blue Apron\" OR \"Campbell's\" OR \"Carnival\" OR \"Circle K\") [en-US]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 91,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 45,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Arcaplanet\" OR \"Arla Foods\" OR \"Aroundtown\" OR \"Asda\" OR \"Ashtead\" OR \"Aspen Pharmacare\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 18,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 47,
     "last_error": ""
    },
    {
@@ -59700,9 +59928,9 @@
    {
     "route": "googlenews",
     "source": "(\"Arla Foods\" OR \"Circle K\" OR \"GANNI\" OR \"ISS\" OR \"Maersk\" OR \"Nexi\") [da-DK]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 2,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 1,
     "last_error": ""
    },
    {
@@ -59732,26 +59960,26 @@
    {
     "route": "googlenews",
     "source": "(\"Aspen Pharmacare\") [en-ZA]",
-    "ok_runs": 1,
-    "runs": 1,
+    "ok_runs": 2,
+    "runs": 2,
     "items": 0,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Associated British Foods\" OR \"Action\" OR \"Adecco\" OR \"Adidas\" OR \"Amazon\" OR \"Bayer\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 100,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 200,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Aurelius\" OR \"Aurobindo Pharma\" OR \"Azelis\" OR \"Balder\" OR \"Barratt Redrow\" OR \"Basic-Fit\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 8,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -59764,10 +59992,10 @@
    {
     "route": "googlenews",
     "source": "(\"Avis Budget\" OR \"CMA CGM\" OR \"Elior\" OR \"Flora Food\" OR \"Design Holding\" OR \"Golden Goose\") [en-US]",
-    "ok_runs": 0,
+    "ok_runs": 1,
     "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "items": 10,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -59780,18 +60008,10 @@
    {
     "route": "googlenews",
     "source": "(\"Axactor\" OR \"B2 Impact\" OR \"Boels\" OR \"Heimstaden\" OR \"Intrum\" OR \"Lowell\") [sv-SE]",
-    "ok_runs": 0,
+    "ok_runs": 1,
     "runs": 1,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
-   },
-   {
-    "route": "googlenews",
-    "source": "(\"Axactor\" OR \"B2 Impact\") site:finanstilsynet.no [en-NO]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -59812,10 +60032,10 @@
    {
     "route": "googlenews",
     "source": "(\"B2 Impact\" OR \"Boels\" OR \"Ceconomy\" OR \"Fressnapf\" OR \"Intrum\" OR \"Kiloutou\") [pl-PL]",
-    "ok_runs": 0,
+    "ok_runs": 1,
     "runs": 1,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -59828,9 +60048,9 @@
    {
     "route": "googlenews",
     "source": "(\"Bellway\" OR \"Bianchi Industry\" OR \"Birkenstock\" OR \"Blue Apron\" OR \"boohoo\" OR \"Bosch\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 36,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 57,
     "last_error": ""
    },
    {
@@ -59844,18 +60064,18 @@
    {
     "route": "googlenews",
     "source": "(\"Biogroup\" OR \"Cerba\" OR \"House of HR\" OR \"Intrum\" OR \"Manuchar\" OR \"Maxeda\") [fr-BE]",
-    "ok_runs": 0,
+    "ok_runs": 1,
     "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "items": 1,
+    "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Boels\" OR \"Ceconomy\" OR \"Fressnapf\" OR \"Intrum\" OR \"Südzucker\" OR \"Takko\") [de-AT]",
-    "ok_runs": 0,
+    "ok_runs": 1,
     "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "items": 4,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -59876,33 +60096,33 @@
    {
     "route": "googlenews",
     "source": "(\"Booking\" OR \"Disney Parks\" OR \"Enterprise\" OR \"Expedia\" OR \"GSK\" OR \"Nike\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 100,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 200,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Brenntag\" OR \"Brico Dépôt\" OR \"British Sugar\" OR \"C&A\" OR \"CA Immo\" OR \"Campbell's\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 40,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"Brenntag\" OR \"C&A\" OR \"Channel 21\" OR \"CHRIST (jeweller)\" OR \"CPI Property\" OR \"CSL Behring\") [de-DE]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 18,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 9,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"CA Immo\" OR \"Swarovski\") [de-AT]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 9,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 10,
     "last_error": ""
    },
    {
@@ -59917,16 +60137,16 @@
     "route": "googlenews",
     "source": "(\"CSPC Pharmaceutical\" OR \"The United Laboratories\") [zh-HK]",
     "ok_runs": 0,
-    "runs": 1,
+    "runs": 2,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 175 a run)"
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"Carnival\" OR \"Castellum\" OR \"Centrakor\" OR \"Channel 21\" OR \"CHRIST (jeweller)\" OR \"Chuanning Biotech\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 34,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 84,
     "last_error": ""
    },
    {
@@ -59988,17 +60208,17 @@
    {
     "route": "googlenews",
     "source": "(\"Circle Health\" OR \"Circle K\" OR \"Cofinimmo\" OR \"Comcast\" OR \"Compagnie des Alpes\" OR \"Compass Group\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 16,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 32,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Circle K\" OR \"Nexi\" OR \"property lender\") [nb-NO]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 2,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 1,
     "last_error": ""
    },
    {
@@ -60012,17 +60232,17 @@
    {
     "route": "googlenews",
     "source": "(\"Comcast\" OR \"Crane Merchandising\" OR \"Crocs\" OR \"CSL Behring\" OR \"Deckers\" OR \"Encore Capital\") [en-US]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 36,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 18,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Conforama\" OR \"COSCO\" OR \"Covis Pharma\" OR \"CPI Property\" OR \"Crane Merchandising\" OR \"Cristal Union\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 6,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 13,
     "last_error": ""
    },
    {
@@ -60036,64 +60256,64 @@
    {
     "route": "googlenews",
     "source": "(\"Cristal Union\" OR \"Danone\" OR \"Eurofins Scientific\" OR \"Fnac Darty\" OR \"Gifi\" OR \"Groupe SEB\") [fr-FR]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 20,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 10,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Crocs\" OR \"CSL Behring\" OR \"CSPC Pharmaceutical\" OR \"Currys\" OR \"Danone\" OR \"David Lloyd\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 13,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 26,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"DER Touristik\" OR \"Fitness First\" OR \"Grand City Properties\" OR \"Hamborner REIT\" OR \"Hornbach\" OR \"KiK\") [de-DE]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 42,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 18,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Deckers\" OR \"De'Longhi\" OR \"DER Touristik\" OR \"Dojo\" OR \"Domino's Pizza\" OR \"Dr. Martens\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 36,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 73,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Dr. Reddy's\" OR \"Dyson\" OR \"easyHotel\" OR \"easyJet holidays\" OR \"EG Group\" OR \"Encore Capital\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 61,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 108,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Endo International\" OR \"Equiniti\" OR \"Eurofins Scientific\" OR \"Eversys\" OR \"Finnair\" OR \"Fiserv\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 30,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"Endo International\" OR \"Fiserv\" OR \"Worldpay\" OR \"Haworth\" OR \"Hertz\" OR \"Labcorp\") [en-US]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 45,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 18,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Eurofins Scientific\") [fr-LU]",
-    "ok_runs": 1,
-    "runs": 1,
+    "ok_runs": 2,
+    "runs": 2,
     "items": 0,
     "last_error": ""
    },
@@ -60104,6 +60324,14 @@
     "runs": 1,
     "items": 8,
     "last_error": ""
+   },
+   {
+    "route": "googlenews",
+    "source": "(\"Europcar\" OR \"iQera\" OR \"Isabel Marant\" OR \"Kiloutou\" OR \"Loxam\" OR \"Mobilux\") site:cnil.fr [en-FR]",
+    "ok_runs": 0,
+    "runs": 1,
+    "items": 0,
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -60124,9 +60352,9 @@
    {
     "route": "googlenews",
     "source": "(\"Finnair\" OR \"Nexi\") [fi-FI]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 20,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 10,
     "last_error": ""
    },
    {
@@ -60157,9 +60385,9 @@
     "route": "googlenews",
     "source": "(\"Gifi\" OR \"Gousto\" OR \"Grand City Properties\" OR \"Greggs\" OR \"Groupe SEB\" OR \"The Gym Group\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 3,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -60172,10 +60400,10 @@
    {
     "route": "googlenews",
     "source": "(\"Grifols\" OR \"Grünenthal\" OR \"Hapag-Lloyd\" OR \"HelloFresh\" OR \"Isabel Marant\" OR \"Merlin Entertainments\") [en-US]",
-    "ok_runs": 0,
+    "ok_runs": 1,
     "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "items": 3,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -60195,14 +60423,6 @@
    },
    {
     "route": "googlenews",
-    "source": "(\"Groupe Bertrand\" OR \"Biogroup\" OR \"Cerba\" OR \"CMA CGM\" OR \"NABM\" OR \"Elior\") site:economie.gouv.fr [en-FR]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
-   },
-   {
-    "route": "googlenews",
     "source": "(\"Grünenthal\" OR \"Hapag-Lloyd\" OR \"Heimstaden\" OR \"HelloFresh\" OR \"House of HR\" OR \"Home Shopping Europe\") [en-GB]",
     "ok_runs": 0,
     "runs": 1,
@@ -60213,9 +60433,9 @@
     "route": "googlenews",
     "source": "(\"Hamborner REIT\" OR \"Haworth\" OR \"Hays\" OR \"Hertz\" OR \"HH Global\" OR \"Hikma Pharmaceuticals\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 36,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -60232,6 +60452,14 @@
     "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 185 a run)"
+   },
+   {
+    "route": "googlenews",
+    "source": "(\"Heimstaden\" OR \"Intrum\" OR \"Samhällsbyggnadsbolaget\") site:konsumentverket.se [en-SE]",
+    "ok_runs": 0,
+    "runs": 1,
+    "items": 0,
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -60252,17 +60480,25 @@
    {
     "route": "googlenews",
     "source": "(\"Hoist Finance\" OR \"Hornbach\" OR \"ibis budget\" OR \"Iceland Foods\" OR \"IMCD\" OR \"Ingenico\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 2,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 4,
     "last_error": ""
    },
    {
     "route": "googlenews",
-    "source": "(\"Inovie\" OR \"Inter IKEA\" OR \"ISS\" OR \"Jet2\" OR \"Kedrion\" OR \"KiK\") [en-GB]",
-    "ok_runs": 1,
+    "source": "(\"House of HR\" OR \"Manuchar\") site:fsma.be [en-BE]",
+    "ok_runs": 0,
     "runs": 1,
-    "items": 42,
+    "items": 0,
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
+   },
+   {
+    "route": "googlenews",
+    "source": "(\"Inovie\" OR \"Inter IKEA\" OR \"ISS\" OR \"Jet2\" OR \"Kedrion\" OR \"KiK\") [en-GB]",
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 62,
     "last_error": ""
    },
    {
@@ -60300,17 +60536,17 @@
    {
     "route": "googlenews",
     "source": "(\"Kingfisher\" OR \"Labcorp\" OR \"Lactalis\" OR \"Groupe Le Duff\" OR \"LEG Immobilien\" OR \"Leroy Merlin\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 12,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 27,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"LEG Immobilien\" OR \"Lufthansa\" OR \"Marley Spoon\" OR \"MEDIAN Kliniken\" OR \"Motel One\" OR \"Nexi\") [de-DE]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 46,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 27,
     "last_error": ""
    },
    {
@@ -60348,10 +60584,10 @@
    {
     "route": "googlenews",
     "source": "(\"Loxam\" OR \"Samhällsbyggnadsbolaget\") [sv-SE]",
-    "ok_runs": 0,
+    "ok_runs": 1,
     "runs": 1,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -60364,9 +60600,9 @@
    {
     "route": "googlenews",
     "source": "(\"Lufthansa\" OR \"Lupin\" OR \"Lyfius\" OR \"Maersk\" OR \"Maisons du Monde\" OR \"Maje\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 41,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 67,
     "last_error": ""
    },
    {
@@ -60380,9 +60616,9 @@
    {
     "route": "googlenews",
     "source": "(\"Maisons du Monde\" OR \"Maje\" OR \"McDonald's France\" OR \"Mr Bricolage\" OR \"Napaqaro\" OR \"Quadient\") [fr-FR]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 18,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 9,
     "last_error": ""
    },
    {
@@ -60396,18 +60632,18 @@
    {
     "route": "googlenews",
     "source": "(\"Marley Spoon\" OR \"McDonald's France\" OR \"MEDIAN Kliniken\" OR \"MillerKnoll\" OR \"Mollie\" OR \"Morellato\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 7,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 17,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Medical Properties Trust\" OR \"PRA Group\" OR \"Skechers\" OR \"Teva\" OR \"Magnum Ice Cream Company\" OR \"Wagamama\") [en-US]",
-    "ok_runs": 0,
+    "ok_runs": 1,
     "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "items": 8,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -60421,9 +60657,9 @@
     "route": "googlenews",
     "source": "(\"Mediterranean Shipping Company\" OR \"MSC Cruises\") [it-CH]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 1,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -60436,18 +60672,18 @@
    {
     "route": "googlenews",
     "source": "(\"MillerKnoll\" OR \"Norwegian Cruise Line\" OR \"Omega Healthcare\" OR \"On Holding\" OR \"OpenGate Capital\" OR \"Organon\") [en-US]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 17,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 9,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Morrisons\" OR \"Motel One\" OR \"Mr Bricolage\" OR \"Mediterranean Shipping Company\" OR \"MSC Cruises\" OR \"Nando's\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 17,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -60460,48 +60696,48 @@
    {
     "route": "googlenews",
     "source": "(\"NKD\" OR \"Nordzucker\" OR \"Otto\" OR \"Premier Inn\" OR \"Primark\" OR \"Puma\") [de-DE]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 63,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 30,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Napaqaro\" OR \"Natuzzi\" OR \"N Brown\" OR \"Norwegian Cruise Line\" OR \"North China Pharmaceutical\" OR \"Nexi\") [en-GB]",
-    "ok_runs": 0,
-    "runs": 1,
-    "items": 0,
+    "ok_runs": 1,
+    "runs": 2,
+    "items": 8,
     "last_error": "skipped: googlenews rotation (cap 175 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"Next plc\" OR \"NKD\" OR \"Nordzucker\" OR \"Nuffield Health\" OR \"Octapharma\" OR \"Omega Healthcare\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 3,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"On Holding\" OR \"OpenGate Capital\" OR \"Organon\" OR \"Otto\" OR \"Pandora\" OR \"Parkland\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 42,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"PRA Group\" OR \"Südzucker\") [pl-PL]",
-    "ok_runs": 0,
+    "ok_runs": 1,
     "runs": 1,
     "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Pandora\") [da-DK]",
-    "ok_runs": 2,
-    "runs": 2,
+    "ok_runs": 1,
+    "runs": 1,
     "items": 0,
     "last_error": ""
    },
@@ -60533,40 +60769,40 @@
     "route": "googlenews",
     "source": "(\"Parques Reunidos\" OR \"Peach Property\" OR \"Pepco\" OR \"Persimmon\" OR \"Pets at Home\" OR \"Pho (restaurant group)\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 16,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"PayPal\" OR \"Pfizer\" OR \"Unilever\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 27,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"PayPal\" OR \"Pfizer\") [en-US]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 56,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 28,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Planet Fitness\" OR \"Premier Inn\" OR \"Primark\" OR \"Priory Group\" OR \"Puma\" OR \"Quadient\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 49,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 96,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Planet Fitness\" OR \"Quest Diagnostics\" OR \"QVC\" OR \"rag & bone\" OR \"Robert Half\" OR \"Royal Caribbean\") [en-US]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 23,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 12,
     "last_error": ""
    },
    {
@@ -60580,18 +60816,18 @@
    {
     "route": "googlenews",
     "source": "(\"QVC\" OR \"antibiotic shortage\" OR \"freight rates\" OR \"jet fuel\" OR \"property lender\" OR \"sugar beet\") [de-DE]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 2,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 1,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Quest Diagnostics\" OR \"Quirónsalud\" OR \"QVC\" OR \"rag & bone\" OR \"Raízen\" OR \"Randstad\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 8,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -60604,9 +60840,9 @@
    {
     "route": "googlenews",
     "source": "(\"Raízen\") [pt-BR]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 9,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 18,
     "last_error": ""
    },
    {
@@ -60621,57 +60857,57 @@
     "route": "googlenews",
     "source": "(\"Ryanair\" OR \"Sainsbury's\" OR \"Sandoz\" OR \"Sandro\" OR \"Savencia\" OR \"antibiotic shortage\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 54,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"SandenVendo\" OR \"Viatris\" OR \"Virgin Active\" OR \"Vistry\" OR \"Viva Wallet\" OR \"Vonovia\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 4,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 8,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Sandro\" OR \"Savencia\" OR \"antibiotic shortage\" OR \"jet fuel\" OR \"sugar beet\" OR \"Sodexo\") [fr-FR]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 20,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 10,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Sielaff\" OR \"Sixt\" OR \"Sonnenklar TV\" OR \"SumUp\" OR \"TAG Immobilien\" OR \"Triton Partners\") [de-DE]",
-    "ok_runs": 2,
-    "runs": 2,
+    "ok_runs": 1,
+    "runs": 1,
     "items": 0,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Signet Jewelers\" OR \"Steelcase\" OR \"Stripe\" OR \"Takeda\" OR \"United Rentals\" OR \"Univar\") [en-US]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 75,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 29,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Sixt\" OR \"Sodexo\" OR \"Sonic Healthcare\" OR \"Sonnenklar TV\" OR \"SSP\" OR \"Steelcase\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 24,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 48,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Stripe\" OR \"SumUp\" OR \"Superdrug\" OR \"Swarovski\" OR \"Swiss Medical Network\" OR \"TAG Immobilien\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 29,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -60700,10 +60936,10 @@
    {
     "route": "googlenews",
     "source": "(\"Südzucker\" OR \"SYNLAB\" OR \"Worldline\") [fr-BE]",
-    "ok_runs": 0,
+    "ok_runs": 1,
     "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "items": 2,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -60732,9 +60968,9 @@
    {
     "route": "googlenews",
     "source": "(\"Takeda\" OR \"Taylor Wimpey\" OR \"Tesco\" OR \"Teya\" OR \"Thermoplan\" OR \"Third Space\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 37,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 63,
     "last_error": ""
    },
    {
@@ -60748,9 +60984,9 @@
    {
     "route": "googlenews",
     "source": "(\"The Restaurant\" OR \"Rheavendors\" OR \"Ribera Salud\" OR \"Robert Half\" OR \"Rosa's Thai\" OR \"Royal Caribbean\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 50,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 76,
     "last_error": ""
    },
    {
@@ -60764,24 +61000,24 @@
    {
     "route": "googlenews",
     "source": "(\"Thomas Cook\" OR \"Triton Partners\" OR \"The United Laboratories\" OR \"Unilabs\" OR \"United Rentals\" OR \"Univar\") [en-GB]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 4,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 8,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Ventas\" OR \"Viatris\" OR \"Walgreens\" OR \"Welltower\" OR \"Xerox\") [en-US]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 26,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 13,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"Viva Wallet\") [el-GR]",
-    "ok_runs": 1,
-    "runs": 1,
+    "ok_runs": 2,
+    "runs": 2,
     "items": 0,
     "last_error": ""
    },
@@ -60804,41 +61040,41 @@
    {
     "route": "googlenews",
     "source": "(\"Vonovia\" OR \"WMF\" OR \"Zooplus\") [de-DE]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 25,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 12,
     "last_error": ""
    },
    {
     "route": "googlenews",
     "source": "(\"WMF\" OR \"Xerox\" OR \"Zadig & Voltaire\" OR \"ZIM\" OR \"Zooplus\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 23,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"Walgreens\" OR \"Watches of Switzerland\" OR \"Weiqida\" OR \"Wickes\" OR \"Williams Lea\" OR \"Wizz Air\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 17,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"Weiqida\") [en-CN]",
     "ok_runs": 0,
-    "runs": 2,
+    "runs": 1,
     "items": 0,
     "last_error": "skipped: googlenews rotation (cap 185 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"Wizz Air\") [hu-HU]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 8,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 4,
     "last_error": ""
    },
    {
@@ -60853,16 +61089,16 @@
     "route": "googlenews",
     "source": "(\"Worldpay\" OR \"Fitness First\" OR \"Fnac Darty\" OR \"FrieslandCampina\" OR \"GANNI\" OR \"G City Europe\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 3,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
     "source": "(\"ZIM\") [en-IL]",
-    "ok_runs": 1,
-    "runs": 1,
-    "items": 20,
+    "ok_runs": 2,
+    "runs": 2,
+    "items": 34,
     "last_error": ""
    },
    {
@@ -60876,8 +61112,8 @@
    {
     "route": "googlenews",
     "source": "(\"Zadig & Voltaire\") [fr-FR]",
-    "ok_runs": 2,
-    "runs": 2,
+    "ok_runs": 1,
+    "runs": 1,
     "items": 0,
     "last_error": ""
    },
@@ -60910,7 +61146,7 @@
     "source": "(\"airBaltic\") [lv-LV]",
     "ok_runs": 1,
     "runs": 1,
-    "items": 9,
+    "items": 8,
     "last_error": ""
    },
    {
@@ -60924,10 +61160,10 @@
    {
     "route": "googlenews",
     "source": "(\"doValue\" OR \"Intrum\" OR \"Metlen\") [el-GR]",
-    "ok_runs": 0,
+    "ok_runs": 1,
     "runs": 1,
-    "items": 0,
-    "last_error": "skipped: googlenews rotation (cap 170 a run)"
+    "items": 17,
+    "last_error": ""
    },
    {
     "route": "googlenews",
@@ -60949,9 +61185,9 @@
     "route": "googlenews",
     "source": "(\"freight rates\" OR \"jet fuel\" OR \"property lender\" OR \"sugar beet\" OR \"Sielaff\" OR \"Signet Jewelers\") [en-GB]",
     "ok_runs": 1,
-    "runs": 1,
+    "runs": 2,
     "items": 23,
-    "last_error": ""
+    "last_error": "skipped: googlenews rotation (cap 190 a run)"
    },
    {
     "route": "googlenews",
@@ -60964,9 +61200,9 @@
    {
     "route": "googlenews",
     "source": "(\"ibis budget\" OR \"Ingenico\" OR \"Inovie\" OR \"Lactalis\" OR \"Groupe Le Duff\" OR \"Leroy Merlin\") [fr-FR]",
-    "ok_runs": 2,
-    "runs": 2,
-    "items": 12,
+    "ok_runs": 1,
+    "runs": 1,
+    "items": 6,
     "last_error": ""
    },
    {
@@ -63484,9 +63720,9 @@
    {
     "route": "rss",
     "source": "Aviation24.be (BE)",
-    "ok_runs": 2,
+    "ok_runs": 1,
     "runs": 4,
-    "items": 20,
+    "items": 10,
     "last_error": "HTTP 415 for https://www.aviation24.be/feed/"
    },
    {
@@ -63558,7 +63794,7 @@
     "source": "Blick Wirtschaft (CH)",
     "ok_runs": 4,
     "runs": 4,
-    "items": 166,
+    "items": 163,
     "last_error": ""
    },
    {
@@ -63654,7 +63890,7 @@
     "source": "Capital.gr (GR)",
     "ok_runs": 4,
     "runs": 4,
-    "items": 390,
+    "items": 389,
     "last_error": ""
    },
    {
@@ -63702,15 +63938,15 @@
     "source": "Corriere Economia (IT)",
     "ok_runs": 4,
     "runs": 4,
-    "items": 545,
+    "items": 542,
     "last_error": ""
    },
    {
     "route": "rss",
     "source": "Credit Connect (GB)",
-    "ok_runs": 2,
+    "ok_runs": 1,
     "runs": 4,
-    "items": 20,
+    "items": 10,
     "last_error": "HTTP 415 for https://www.credit-connect.co.uk/feed/"
    },
    {
@@ -63862,7 +64098,7 @@
     "source": "Dinheiro Vivo (PT)",
     "ok_runs": 4,
     "runs": 4,
-    "items": 12,
+    "items": 16,
     "last_error": ""
    },
    {
@@ -64084,10 +64320,10 @@
    {
     "route": "rss",
     "source": "Grocery Gazette (GB)",
-    "ok_runs": 4,
+    "ok_runs": 3,
     "runs": 4,
-    "items": 40,
-    "last_error": ""
+    "items": 30,
+    "last_error": "HTTP 403 for https://www.grocerygazette.co.uk/feed/"
    },
    {
     "route": "rss",
@@ -64118,7 +64354,7 @@
     "source": "Hallands Nyheter (Varberg) (SE)",
     "ok_runs": 4,
     "runs": 4,
-    "items": 18,
+    "items": 20,
     "last_error": ""
    },
    {
@@ -64166,7 +64402,7 @@
     "source": "Het Financieele Dagblad (NL)",
     "ok_runs": 4,
     "runs": 4,
-    "items": 149,
+    "items": 151,
     "last_error": ""
    },
    {
@@ -64726,7 +64962,7 @@
     "source": "RTL Nieuws Economie (NL)",
     "ok_runs": 4,
     "runs": 4,
-    "items": 3253,
+    "items": 3249,
     "last_error": ""
    },
    {
@@ -64756,10 +64992,10 @@
    {
     "route": "rss",
     "source": "Retail Gazette (GB)",
-    "ok_runs": 3,
+    "ok_runs": 4,
     "runs": 4,
-    "items": 30,
-    "last_error": "HTTP 403 for https://www.retailgazette.co.uk/feed/"
+    "items": 40,
+    "last_error": ""
    },
    {
     "route": "rss",
@@ -64828,9 +65064,9 @@
    {
     "route": "rss",
     "source": "Splash247 (GB)",
-    "ok_runs": 2,
+    "ok_runs": 1,
     "runs": 4,
-    "items": 20,
+    "items": 10,
     "last_error": "HTTP 415 for https://splash247.com/feed/"
    },
    {
@@ -65142,7 +65378,7 @@
     "source": "iDNES Ekonomika (CZ)",
     "ok_runs": 4,
     "runs": 4,
-    "items": 108,
+    "items": 109,
     "last_error": ""
    },
    {
@@ -65171,7 +65407,7 @@
    }
   ],
   "google_quota": {
-   "cap": 190,
+   "cap": 195,
    "cooling": false,
    "cooldown_until": null,
    "trips": 0,
@@ -65180,12 +65416,12 @@
   }
  },
  "stats": {
-  "items": 232425,
-  "candidates": 194295,
-  "screened": 38130,
-  "matches": 233199,
-  "runs": 7175,
-  "clusters": 165717,
+  "items": 232433,
+  "candidates": 194302,
+  "screened": 38131,
+  "matches": 233207,
+  "runs": 7176,
+  "clusters": 165722,
   "pages_tracked": 280,
   "feeds_known": 127
  },
