@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T19:22:18+00:00",
+ "generated_at": "2026-11-29T19:37:53+00:00",
  "alerts": [
   {
    "name_id": "airbaltic",
@@ -1296,7 +1296,9 @@
      "alias": "Tesco",
      "alias_where": "title",
      "confidence": 1.0,
-     "also_routes": [],
+     "also_routes": [
+      "googlenews:(\"Takeda\" OR \"Taylor Wimpey\" OR \"Tesco\" OR \"Teya\" OR \"Thermoplan\" OR \"Third Space\")"
+     ],
      "alert_categories": [
       "management"
      ],
@@ -1460,8 +1462,36 @@
     "screen_reason": "",
     "url_unresolved": true
    },
-   "also": [],
-   "sources": 1,
+   "also": [
+    {
+     "id": 232773,
+     "title": "Nach Crash in Bremerhaven: Mein-Schiff-3-Kapitän spricht zu den Passagieren",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWjRuWVJHT1UzNks4eU5odk9JOWNndG13aC1ZNU5ZamlyLVdyemVaaUp6N1RhRTNlMzRnOXh4TXI0M2J6ODYxSGFidkd4cGxJdFp1bW1SOG1EaVpNQjlBekFQR2pWUDdRcGlILUxBd1Bibm50SUJlajQ0UFE0c2NDRU9DRWJicEVRU0pRUlF4YkRfRmk4WGJ0cGwyUkdNU1ZZMlFmVmJSWlNKQUw4OGxHczNVRk5MZ1JTRDg2VnptSjlnUQ",
+     "raw_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWjRuWVJHT1UzNks4eU5odk9JOWNndG13aC1ZNU5ZamlyLVdyemVaaUp6N1RhRTNlMzRnOXh4TXI0M2J6ODYxSGFidkd4cGxJdFp1bW1SOG1EaVpNQjlBekFQR2pWUDdRcGlILUxBd1Bibm50SUJlajQ0UFE0c2NDRU9DRWJicEVRU0pRUlF4YkRfRmk4WGJ0cGwyUkdNU1ZZMlFmVmJSWlNKQUw4OGxHczNVRk5MZ1JTRDg2VnptSjlnUQ?oc=5",
+     "source": "Tageblatt",
+     "domain": "tageblatt.de",
+     "country": "DE",
+     "lang": "de",
+     "published_at": "2026-11-29T16:02:58+00:00",
+     "first_seen_at": "2026-11-29T19:30:06+00:00",
+     "route": "googlenews",
+     "query": "\"Mein Schiff\"",
+     "tier_hint": null,
+     "summary": "Nach Crash in Bremerhaven: Mein-Schiff-3-Kapitän spricht zu den Passagieren Tageblatt",
+     "alias": "Mein Schiff",
+     "alias_where": "title",
+     "confidence": 1.0,
+     "also_routes": [],
+     "alert_categories": [
+      "price_move"
+     ],
+     "alert_candidate": true,
+     "status": "candidate",
+     "screen_reason": "",
+     "url_unresolved": true
+    }
+   ],
+   "sources": 2,
    "alert_candidate": true,
    "alert_categories": [
     "price_move"
@@ -1476,7 +1506,7 @@
    "countries": [
     "DE"
    ],
-   "latest": "2026-11-29T11:26:20+00:00"
+   "latest": "2026-11-29T16:02:58+00:00"
   },
   {
    "name_id": "tuigroup",
@@ -1532,7 +1562,8 @@
       "googlenews:\"TUI\"",
       "googlenews:(\"TUI\")",
       "googlenews:\"TUI Cruises\"",
-      "googlenews:(\"TUI Cruises\" OR \"TUI\" OR \"Vivion\" OR \"Worldline\")"
+      "googlenews:(\"TUI Cruises\" OR \"TUI\" OR \"Vivion\" OR \"Worldline\")",
+      "googlenews:\"Mein Schiff\""
      ],
      "alert_categories": [
       "price_move"
@@ -1560,57 +1591,6 @@
     "DE"
    ],
    "latest": "2026-11-28T21:53:00+00:00"
-  },
-  {
-   "name_id": "unilever",
-   "name": "Unilever",
-   "cluster_id": 165036,
-   "primary": {
-    "id": 231493,
-    "title": "Unilever Indonesia Reaches Agreement to Divest Its Foods Business to McCormick",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3pLQlBSdlhkYk5JVjBldnZ4TzNVZXU1WXBaOFE2OXVrWmdMakl0VlAzYzJvSDV4UW9fZFU4MVJkWDhDUnlCeEJSc3poX1JoQkxLbV9tZ0xoNmo0N3l2d3JBUmw1M01pZklZNHVOaVpCQTZET0hLTjNkSEFiQ1B4aklsVWpEeUFBaFNrUTZrTkZpR1ZvMWJvZk5vRVBpazRmTDhqZ1pRZGtLQzBNTlVXdGtTZkJiUkM5b0hhdTB3",
-    "raw_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3pLQlBSdlhkYk5JVjBldnZ4TzNVZXU1WXBaOFE2OXVrWmdMakl0VlAzYzJvSDV4UW9fZFU4MVJkWDhDUnlCeEJSc3poX1JoQkxLbV9tZ0xoNmo0N3l2d3JBUmw1M01pZklZNHVOaVpCQTZET0hLTjNkSEFiQ1B4aklsVWpEeUFBaFNrUTZrTkZpR1ZvMWJvZk5vRVBpazRmTDhqZ1pRZGtLQzBNTlVXdGtTZkJiUkM5b0hhdTB3?oc=5",
-    "source": "Mini Me Insights",
-    "domain": "minimeinsights.com",
-    "country": "GB",
-    "lang": "en",
-    "published_at": "2026-11-28T14:34:58+00:00",
-    "first_seen_at": "2026-11-28T19:25:01+00:00",
-    "route": "googlenews",
-    "query": "(\"PayPal\" OR \"Pfizer\" OR \"Unilever\")",
-    "tier_hint": null,
-    "summary": "Unilever Indonesia Reaches Agreement to Divest Its Foods Business to McCormick Mini Me Insights",
-    "alias": "Unilever",
-    "alias_where": "title",
-    "confidence": 1.0,
-    "also_routes": [
-     "googlenews:(\"PayPal\" OR \"Pfizer\" OR \"Unilever\")"
-    ],
-    "alert_categories": [
-     "m_and_a"
-    ],
-    "alert_candidate": true,
-    "status": "candidate",
-    "screen_reason": "",
-    "url_unresolved": true
-   },
-   "also": [],
-   "sources": 1,
-   "alert_candidate": true,
-   "alert_categories": [
-    "m_and_a"
-   ],
-   "max_confidence": 1.0,
-   "aliases": [
-    "Unilever"
-   ],
-   "languages": [
-    "en"
-   ],
-   "countries": [
-    "GB"
-   ],
-   "latest": "2026-11-28T14:34:58+00:00"
   },
   {
    "name_id": "unilever",
