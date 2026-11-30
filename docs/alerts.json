@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:52:45+00:00",
+ "generated_at": "2026-11-30T21:08:18+00:00",
  "alerts": [
   {
    "name_id": "adyen",
@@ -820,7 +820,8 @@
      "alias_where": "title",
      "confidence": 1.0,
      "also_routes": [
-      "googlenews:(\"Boels\" OR \"Ceconomy\" OR \"Fressnapf\" OR \"Intrum\" OR \"Südzucker\" OR \"Takko\")"
+      "googlenews:(\"Boels\" OR \"Ceconomy\" OR \"Fressnapf\" OR \"Intrum\" OR \"Südzucker\" OR \"Takko\")",
+      "googlenews:\"Ceconomy\""
      ],
      "alert_categories": [
       "m_and_a"
@@ -1592,7 +1593,9 @@
      "alias": "Danone",
      "alias_where": "title",
      "confidence": 1.0,
-     "also_routes": [],
+     "also_routes": [
+      "googlenews:(\"Cristal Union\" OR \"Danone\" OR \"Eurofins Scientific\" OR \"Fnac Darty\" OR \"Gifi\" OR \"Groupe SEB\")"
+     ],
      "alert_categories": [
       "m_and_a"
      ],
@@ -2673,7 +2676,8 @@
     "also_routes": [
      "googlenews:(\"Kingfisher\" OR \"Labcorp\" OR \"Lactalis\" OR \"Groupe Le Duff\" OR \"LEG Immobilien\" OR \"Leroy Merlin\")",
      "googlenews:\"Omega Healthcare\"",
-     "googlenews:\"Labcorp\""
+     "googlenews:\"Labcorp\"",
+     "googlenews:(\"Endo International\" OR \"Fiserv\" OR \"Worldpay\" OR \"Haworth\" OR \"Hertz\" OR \"Labcorp\")"
     ],
     "alert_categories": [
      "m_and_a"
@@ -2911,7 +2915,9 @@
     "alias": "Maersk",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"MillerKnoll\" OR \"Norwegian Cruise Line\" OR \"Omega Healthcare\" OR \"On Holding\" OR \"OpenGate Capital\" OR \"Organon\")"
+    ],
     "alert_categories": [
      "m_and_a"
     ],
@@ -4057,6 +4063,31 @@
      "url_unresolved": true
     },
     {
+     "id": 235652,
+     "title": "CENTCOM claims US forces destroyed Iranian vessel attempting to lay mines in Strait of Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdC1Zem4tTmFGTjRXWmw0Z1UtUWE0NjRNdnJ4SmV2bV9Wd3BpX2RxY0ZLQ25ZOTFBTDc1RlctMmR1Wk12YVpzWS1YNGNfSC1ITDZuSjBIYmtJdTA4cHp4a0dlUzE0NWVGOG5MclhwUVZzVTAzeXZEaGxrZVNoRGNIUHhPY3NuWlNIaGx0Z001WmdKOTJzd2VMcGgzMG0tUVdtMjhpNXR3RFdRQlFMSkV2c0V0RkIyTjltZ2lrR3N4WW1xWndSUDlfSWc0U0MtZw",
+     "raw_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdC1Zem4tTmFGTjRXWmw0Z1UtUWE0NjRNdnJ4SmV2bV9Wd3BpX2RxY0ZLQ25ZOTFBTDc1RlctMmR1Wk12YVpzWS1YNGNfSC1ITDZuSjBIYmtJdTA4cHp4a0dlUzE0NWVGOG5MclhwUVZzVTAzeXZEaGxrZVNoRGNIUHhPY3NuWlNIaGx0Z001WmdKOTJzd2VMcGgzMG0tUVdtMjhpNXR3RFdRQlFMSkV2c0V0RkIyTjltZ2lrR3N4WW1xWndSUDlfSWc0U0MtZw?oc=5",
+     "source": "TRT World",
+     "domain": "trtworld.com",
+     "country": "GB",
+     "lang": "en",
+     "published_at": "2026-11-30T06:32:28+00:00",
+     "first_seen_at": "2026-11-30T20:59:48+00:00",
+     "route": "googlenews",
+     "query": "\"Strait of Hormuz\"",
+     "tier_hint": null,
+     "summary": "CENTCOM claims US forces destroyed Iranian vessel attempting to lay mines in Strait of Hormuz TRT World",
+     "alias": "Strait of Hormuz",
+     "alias_where": "title",
+     "confidence": 0.7,
+     "also_routes": [],
+     "alert_categories": [],
+     "alert_candidate": false,
+     "status": "candidate",
+     "screen_reason": "",
+     "url_unresolved": true
+    },
+    {
      "id": 233448,
      "title": "US Military Destroys Iranian Unmanned Vessel Trying to Lay Mines in Strait of Hormuz",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2c1pscG4zenhtczctYy1RY3VITW5Xa2V6WVl5ZzRoX2stRzQ0QVRHcl9qZGVsWkU2aHlyOGE1dzF5T09ic29mTE5ZelliQUlfN2V3eVZxbjJZb0RyZUF0UFp4VkdtMl95Wk56ZnFR",
@@ -4105,34 +4136,9 @@
      "status": "candidate",
      "screen_reason": "",
      "url_unresolved": true
-    },
-    {
-     "id": 234756,
-     "title": "US destroys Iranian vessel attempting to lay mines in Strait of Hormuz",
-     "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPa2Q1T3pLSk9hY0ltLTZ6Z0tFRE9sbWVFbTFLT0I2X3BGOEF4OXhrcGNWV1BvdDJmdnI3ZGZwa1FTX2QyN0RsSERzSTJnRjlzdnd6bFdzdUtXTzlqRW5uTWprR21XaGpSOGRpSElTcHozZGw3QjFSSFhONUh0cVFIR2Rkd2pMTEFoWDN3ZW5GNTRnSno2YWowSmlTeGU1YnFBUmt4b1JpSnNJVUtwME9ZalVQWEhwYV9mdjIzcWxkUFBzLWNlRktHenhoMG5DZjRseU9GbHRUT3lLbl8wQkFBc0lkUXNVQXpRUXZJb3M4a1hBUzl5clAtVV9mS1hwbElsalJZY1ZVdTRtXzV0Vk1BYk96Wm11MWg4MGIzcGJEbmlHZTc5clJUNlhMSnJDMHl5M0VOUkJhdHpqeVJXZHUwVXNfTGh2dDZ6NWl3RDlGcUxoZw",
-     "raw_link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPa2Q1T3pLSk9hY0ltLTZ6Z0tFRE9sbWVFbTFLT0I2X3BGOEF4OXhrcGNWV1BvdDJmdnI3ZGZwa1FTX2QyN0RsSERzSTJnRjlzdnd6bFdzdUtXTzlqRW5uTWprR21XaGpSOGRpSElTcHozZGw3QjFSSFhONUh0cVFIR2Rkd2pMTEFoWDN3ZW5GNTRnSno2YWowSmlTeGU1YnFBUmt4b1JpSnNJVUtwME9ZalVQWEhwYV9mdjIzcWxkUFBzLWNlRktHenhoMG5DZjRseU9GbHRUT3lLbl8wQkFBc0lkUXNVQXpRUXZJb3M4a1hBUzl5clAtVV9mS1hwbElsalJZY1ZVdTRtXzV0Vk1BYk96Wm11MWg4MGIzcGJEbmlHZTc5clJUNlhMSnJDMHl5M0VOUkJhdHpqeVJXZHUwVXNfTGh2dDZ6NWl3RDlGcUxoZw?oc=5",
-     "source": "WOAI",
-     "domain": "news4sanantonio.com",
-     "country": "GB",
-     "lang": "en",
-     "published_at": "2026-11-30T13:49:18+00:00",
-     "first_seen_at": "2026-11-30T15:02:13+00:00",
-     "route": "googlenews",
-     "query": "\"Strait of Hormuz\"",
-     "tier_hint": null,
-     "summary": "US destroys Iranian vessel attempting to lay mines in Strait of Hormuz WOAI",
-     "alias": "Strait of Hormuz",
-     "alias_where": "title",
-     "confidence": 0.7,
-     "also_routes": [],
-     "alert_categories": [],
-     "alert_candidate": false,
-     "status": "candidate",
-     "screen_reason": "",
-     "url_unresolved": true
     }
    ],
-   "sources": 17,
+   "sources": 21,
    "alert_candidate": true,
    "alert_categories": [
     "workforce"
@@ -4147,7 +4153,7 @@
    "countries": [
     "GB"
    ],
-   "latest": "2026-11-30T16:10:00+00:00"
+   "latest": "2026-11-30T17:49:03+00:00"
   },
   {
    "name_id": "sector_container_freight",
@@ -4292,7 +4298,35 @@
     "screen_reason": "",
     "url_unresolved": true
    },
-   "also": [],
+   "also": [
+    {
+     "id": 235649,
+     "title": "Unidentified Projectile Strikes Oil Tanker as it Exits the Strait of Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HRDA1VVp6TjZsTy1yajRpZy1BOHFlMG1OeVRJNHZzbVdRZjQxVmRPNlRuREdZbEh6aFFpN19GX0p6Zmg0ZXNIZTducFo4Tk5kOHc",
+     "raw_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HRDA1VVp6TjZsTy1yajRpZy1BOHFlMG1OeVRJNHZzbVdRZjQxVmRPNlRuREdZbEh6aFFpN19GX0p6Zmg0ZXNIZTducFo4Tk5kOHc?oc=5",
+     "source": "Yemen Online",
+     "domain": "yemenonline.info",
+     "country": "GB",
+     "lang": "en",
+     "published_at": "2026-11-30T15:33:39+00:00",
+     "first_seen_at": "2026-11-30T20:59:48+00:00",
+     "route": "googlenews",
+     "query": "\"Strait of Hormuz\"",
+     "tier_hint": null,
+     "summary": "Unidentified Projectile Strikes Oil Tanker as it Exits the Strait of Hormuz Yemen Online",
+     "alias": "Strait of Hormuz",
+     "alias_where": "title",
+     "confidence": 0.7,
+     "also_routes": [],
+     "alert_categories": [
+      "workforce"
+     ],
+     "alert_candidate": true,
+     "status": "candidate",
+     "screen_reason": "",
+     "url_unresolved": true
+    }
+   ],
    "sources": 1,
    "alert_candidate": true,
    "alert_categories": [
@@ -4502,6 +4536,55 @@
     "NO"
    ],
    "latest": "2026-11-30T12:29:30+00:00"
+  },
+  {
+   "name_id": "sector_container_freight",
+   "name": "Container freight (sector)",
+   "cluster_id": 168157,
+   "primary": {
+    "id": 235648,
+    "title": "US forces strike Iranian uncrewed vessel laying mines in Hormuz",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOakFPTzlXb1gxS1k0ZVlrRW9BRWxnWlh3WDNON2E5SHplem1oUmVGVllpYlFjd2dZNUVTS2huQ3gtbFl5OWl1VlN1aHJFaVUwT05XVm5SQXBSbFUtMU9IT0dmaHRQaThCSDE0N2RscWFvYVZuTzVSTU1DSDRhWVVWeU9fU1lwcHVsWm9DR2NuTTJEWEgzaGJHYzdlSVlZLS0tYUVOUFIyalNDZw",
+    "raw_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOakFPTzlXb1gxS1k0ZVlrRW9BRWxnWlh3WDNON2E5SHplem1oUmVGVllpYlFjd2dZNUVTS2huQ3gtbFl5OWl1VlN1aHJFaVUwT05XVm5SQXBSbFUtMU9IT0dmaHRQaThCSDE0N2RscWFvYVZuTzVSTU1DSDRhWVVWeU9fU1lwcHVsWm9DR2NuTTJEWEgzaGJHYzdlSVlZLS0tYUVOUFIyalNDZw?oc=5",
+    "source": "Seatrade Maritime News",
+    "domain": "seatrade-maritime.com",
+    "country": "GB",
+    "lang": "en",
+    "published_at": "2026-11-30T08:05:52+00:00",
+    "first_seen_at": "2026-11-30T20:59:48+00:00",
+    "route": "googlenews",
+    "query": "\"Strait of Hormuz\"",
+    "tier_hint": null,
+    "summary": "US forces strike Iranian uncrewed vessel laying mines in Hormuz Seatrade Maritime News",
+    "alias": "Hormuz",
+    "alias_where": "title",
+    "confidence": 0.6,
+    "also_routes": [],
+    "alert_categories": [
+     "workforce"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "workforce"
+   ],
+   "max_confidence": 0.6,
+   "aliases": [
+    "Hormuz"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "latest": "2026-11-30T08:05:52+00:00"
   },
   {
    "name_id": "sector_container_freight",
