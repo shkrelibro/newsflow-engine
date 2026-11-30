@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T12:29:44+00:00",
+ "generated_at": "2026-11-30T12:45:29+00:00",
  "alerts": [
   {
    "name_id": "adyen",
@@ -782,7 +782,8 @@
     "confidence": 1.0,
     "also_routes": [
      "googlenews:\"Dr. Reddy's\"",
-     "googlenews:(\"Dr. Reddy's\" OR \"Dyson\" OR \"easyHotel\" OR \"easyJet holidays\" OR \"EG Group\" OR \"Encore Capital\")"
+     "googlenews:(\"Dr. Reddy's\" OR \"Dyson\" OR \"easyHotel\" OR \"easyJet holidays\" OR \"EG Group\" OR \"Encore Capital\")",
+     "googlenews:(\"Aurobindo Pharma\" OR \"Dr. Reddy's\" OR \"Lupin\" OR \"Lyfius\")"
     ],
     "alert_categories": [
      "regulatory"
@@ -1616,7 +1617,9 @@
     "alias": "Randstad",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"Inter IKEA\" OR \"Mollie\" OR \"Randstad\")"
+    ],
     "alert_categories": [
      "m_and_a"
     ],
@@ -1773,6 +1776,55 @@
     "SE"
    ],
    "latest": "2026-11-30T06:30:00+00:00"
+  },
+  {
+   "name_id": "sector_container_freight",
+   "name": "Container freight (sector)",
+   "cluster_id": 167171,
+   "primary": {
+    "id": 234258,
+    "title": "Iran strikes tanker and tug in Strait of Hormuz",
+    "url": "https://tradewindsnews.com/tankers/iran-strikes-tanker-and-tug-in-strait-of-hormuz/2-1-2081497",
+    "raw_link": "https://www.tradewindsnews.com/tankers/iran-strikes-tanker-and-tug-in-strait-of-hormuz/2-1-2081497",
+    "source": "Tradewinds",
+    "domain": "tradewindsnews.com",
+    "country": "NO",
+    "lang": "en",
+    "published_at": "2026-11-30T12:28:18+00:00",
+    "first_seen_at": "2026-11-30T12:34:51+00:00",
+    "route": "rss",
+    "query": "https://services.tradewindsnews.com/api/feed/rss",
+    "tier_hint": 4,
+    "summary": "Attack marks first on tug since Iran’s strait authority added 26 of the vessels to non-compliant list",
+    "alias": "Strait of Hormuz",
+    "alias_where": "title",
+    "confidence": 0.7,
+    "also_routes": [],
+    "alert_categories": [
+     "workforce"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": false
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "workforce"
+   ],
+   "max_confidence": 0.7,
+   "aliases": [
+    "Strait of Hormuz"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "NO"
+   ],
+   "latest": "2026-11-30T12:28:18+00:00"
   },
   {
    "name_id": "sector_container_freight",
