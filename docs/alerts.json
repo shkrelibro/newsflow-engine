@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:22:25+00:00",
+ "generated_at": "2026-12-01T15:37:40+00:00",
  "alerts": [
   {
    "name_id": "airbaltic",
@@ -5110,7 +5110,8 @@
      "alias_where": "title",
      "confidence": 1.0,
      "also_routes": [
-      "googlenews:(\"Motor Fuel Group\" OR \"Medical Properties Trust\" OR \"Mutares\" OR \"Paragon Customer Communications\" OR \"PizzaExpress\" OR \"PRA Group\")"
+      "googlenews:(\"Motor Fuel Group\" OR \"Medical Properties Trust\" OR \"Mutares\" OR \"Paragon Customer Communications\" OR \"PizzaExpress\" OR \"PRA Group\")",
+      "googlenews:\"Mutares\""
      ],
      "alert_categories": [
       "m_and_a"
@@ -5748,7 +5749,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:\"Premier Inn\""
+     "googlenews:\"Premier Inn\"",
+     "googlenews:(\"Planet Fitness\" OR \"Premier Inn\" OR \"Primark\" OR \"Priory Group\" OR \"Puma\" OR \"Quadient\")"
     ],
     "alert_categories": [
      "litigation"
@@ -6894,6 +6896,55 @@
     "GB"
    ],
    "latest": "2026-11-30T08:05:52+00:00"
+  },
+  {
+   "name_id": "sector_jet_fuel",
+   "name": "Jet fuel and kerosene (sector)",
+   "cluster_id": 169842,
+   "primary": {
+    "id": 237898,
+    "title": "Dangote-Raffinerie priorisiert Kerosin angesichts anhaltend hoher Nachfrage, sagt CEO",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWi1tbjdvOURmTER5Rm9BakZEMWc2eHFsc3otUURTVW52emxDN3dkSW9BZnVudExRUGkwcU5wMERtS09xb0Q2Ymw5YjMyNVNFTlNYS0VyVUtlOTRZU05SYVdVTWpxc09FVzcwZ0lYQ0pfckxtMUdtM1loYzlOR25jVFVCcEM1TzJYYUNOMUwtZkw4Vk1VcWRSeUZ1aDk3UDBuOE04eHlIc3MxT21qWVh0UWk3V2JscUgwUnY2LXJzTU5sWTA2eG95ZmlXUkplR3Zpb0s4ZkhHZzBWR19BTjhtT09XNGE",
+    "raw_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWi1tbjdvOURmTER5Rm9BakZEMWc2eHFsc3otUURTVW52emxDN3dkSW9BZnVudExRUGkwcU5wMERtS09xb0Q2Ymw5YjMyNVNFTlNYS0VyVUtlOTRZU05SYVdVTWpxc09FVzcwZ0lYQ0pfckxtMUdtM1loYzlOR25jVFVCcEM1TzJYYUNOMUwtZkw4Vk1VcWRSeUZ1aDk3UDBuOE04eHlIc3MxT21qWVh0UWk3V2JscUgwUnY2LXJzTU5sWTA2eG95ZmlXUkplR3Zpb0s4ZkhHZzBWR19BTjhtT09XNGE?oc=5",
+    "source": "MarketScreener Deutschland",
+    "domain": "de.marketscreener.com",
+    "country": "DE",
+    "lang": "de",
+    "published_at": "2026-12-01T15:10:25+00:00",
+    "first_seen_at": "2026-12-01T15:30:28+00:00",
+    "route": "googlenews",
+    "query": "\"Kerosin\"",
+    "tier_hint": null,
+    "summary": "Dangote-Raffinerie priorisiert Kerosin angesichts anhaltend hoher Nachfrage, sagt CEO MarketScreener Deutschland",
+    "alias": "Kerosin",
+    "alias_where": "title",
+    "confidence": 0.8,
+    "also_routes": [],
+    "alert_categories": [
+     "management"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "management"
+   ],
+   "max_confidence": 0.8,
+   "aliases": [
+    "Kerosin"
+   ],
+   "languages": [
+    "de"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "latest": "2026-12-01T15:10:25+00:00"
   },
   {
    "name_id": "sector_jet_fuel",
@@ -8331,7 +8382,9 @@
     "alias": "Vistry",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"SandenVendo\" OR \"Viatris\" OR \"Virgin Active\" OR \"Vistry\" OR \"Viva Wallet\" OR \"Vonovia\")"
+    ],
     "alert_categories": [
      "price_move"
     ],
