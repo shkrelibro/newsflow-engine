@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:15:31+00:00",
+ "generated_at": "2026-12-01T18:30:54+00:00",
  "alerts": [
   {
    "name_id": "airbaltic",
@@ -229,7 +229,9 @@
     "alias": "Amazon",
     "alias_where": "summary",
     "confidence": 0.7,
-    "also_routes": [],
+    "also_routes": [
+     "rss:https://eco.sapo.pt/rss"
+    ],
     "alert_categories": [
      "management"
     ],
@@ -2933,7 +2935,9 @@
     "alias": "Gifi",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:\"Gifi\""
+    ],
     "alert_categories": [
      "restructuring"
     ],
@@ -7136,7 +7140,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:(\"Covis Pharma\" OR \"Octapharma\" OR \"On Holding\" OR \"Peach Property\" OR \"Sandoz\" OR \"Swiss Medical Network\")"
+     "googlenews:(\"Covis Pharma\" OR \"Octapharma\" OR \"On Holding\" OR \"Peach Property\" OR \"Sandoz\" OR \"Swiss Medical Network\")",
+     "googlenews:\"Sandoz\""
     ],
     "alert_categories": [
      "rating"
@@ -7214,6 +7219,55 @@
     "GB"
    ],
    "latest": "2026-12-01T12:32:38+00:00"
+  },
+  {
+   "name_id": "sandoz",
+   "name": "Sandoz",
+   "cluster_id": 170208,
+   "primary": {
+    "id": 238392,
+    "title": "Börsen-Ticker: Schweizer Aktienmarkt schliesst im Plus - Sandoz setzen Erholung fort - Pharma-Schwergewichte beenden Handel mit Gewinnen - Nestlé verlieren - VAT verlieren nach Rating-Senkung",
+    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOYzRZOUlRMDFYZFJPYTFXNThzd1ByaFVBaUhleDFHTW5CalhaQkFodDFmQXo5Y0NsalJTVTZVaEpqQTctRjYxdG92S2hsU3hpamdTUTBpVDdFdkNGcW1ncW1GYTRGeWk4Ym44X1ZfT2k5RzlPbzZGd2VwWkJPSWktMVA5TWZXTVhUNUU3dHhVYWVSSG43VjdvM01FeUEwd2ozbXhXYl83ZTJ4OER3NzRkNkxqTFJVMTRsSlJaSFdYQ05UTk51ZlQxMEY4QWtiVWlWU3drWVZnVURISlF4ZUVFcEExYTFZWFp3TWZUOVNaRk03TmplTl85MXlBWVhRV3hSOVJVRWtlYjR6MldWZWZjWjUzWWNSNzlldEFJYzBySWhJYmZWYkxJTUw0M2p5Vm9XOUF0ZDA3YWVPaGVzWXJQNkc4MWFLUQ",
+    "raw_link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOYzRZOUlRMDFYZFJPYTFXNThzd1ByaFVBaUhleDFHTW5CalhaQkFodDFmQXo5Y0NsalJTVTZVaEpqQTctRjYxdG92S2hsU3hpamdTUTBpVDdFdkNGcW1ncW1GYTRGeWk4Ym44X1ZfT2k5RzlPbzZGd2VwWkJPSWktMVA5TWZXTVhUNUU3dHhVYWVSSG43VjdvM01FeUEwd2ozbXhXYl83ZTJ4OER3NzRkNkxqTFJVMTRsSlJaSFdYQ05UTk51ZlQxMEY4QWtiVWlWU3drWVZnVURISlF4ZUVFcEExYTFZWFp3TWZUOVNaRk03TmplTl85MXlBWVhRV3hSOVJVRWtlYjR6MldWZWZjWjUzWWNSNzlldEFJYzBySWhJYmZWYkxJTUw0M2p5Vm9XOUF0ZDA3YWVPaGVzWXJQNkc4MWFLUQ?oc=5",
+    "source": "Cash",
+    "domain": "cash.ch",
+    "country": "CH",
+    "lang": "de",
+    "published_at": "2026-12-01T05:23:37+00:00",
+    "first_seen_at": "2026-12-01T18:25:24+00:00",
+    "route": "googlenews",
+    "query": "\"Sandoz\"",
+    "tier_hint": null,
+    "summary": "Börsen-Ticker: Schweizer Aktienmarkt schliesst im Plus - Sandoz setzen Erholung fort - Pharma-Schwergewichte beenden Handel mit Gewinnen - Nestlé verlieren - VAT verlieren nach Rating-Senkung Cash",
+    "alias": "Sandoz",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "rating"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "rating"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Sandoz"
+   ],
+   "languages": [
+    "de"
+   ],
+   "countries": [
+    "CH"
+   ],
+   "latest": "2026-12-01T05:23:37+00:00"
   },
   {
    "name_id": "sbb",
@@ -8067,7 +8121,9 @@
      "alias": "Kerosin",
      "alias_where": "title",
      "confidence": 0.8,
-     "also_routes": [],
+     "also_routes": [
+      "googlenews:\"Kerosin\""
+     ],
      "alert_categories": [
       "management"
      ],
@@ -8449,16 +8505,16 @@
    "name": "Sugar beet (sector)",
    "cluster_id": 169485,
    "primary": {
-    "id": 237412,
+    "id": 238396,
     "title": "Zuckerpreis Litauen, 1. Dez. 2026: EUR 0.56/kg FCA",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXFlaEtHaHVUT3J5YjBZY0J4SlNlaW53bHNVbWw1VmRHWjduaE10OEZxd2J4VlRVQ2ItV3M1QzdMRWpjZDgzdUZZdHhjZ21PNEJkcDR3aktXYzVDRWRhNy05YWVHVW9RQnNVNGtUb1VSX29QbE02cUFUek9OQXltbnpVTG41djZwVzlqN0xkR1NFRUl0UTd2Q1VOT2ZhdVk",
-    "raw_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXFlaEtHaHVUT3J5YjBZY0J4SlNlaW53bHNVbWw1VmRHWjduaE10OEZxd2J4VlRVQ2ItV3M1QzdMRWpjZDgzdUZZdHhjZ21PNEJkcDR3aktXYzVDRWRhNy05YWVHVW9RQnNVNGtUb1VSX29QbE02cUFUek9OQXltbnpVTG41djZwVzlqN0xkR1NFRUl0UTd2Q1VOT2ZhdVk?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX1JQOUUwY19OODFoNXJKYmpyT1AwN2lqNlhzYlJMeWZveFljYVdIR2gydUhaRUhqc3lZX2ZaZHdSbGhDZzZ1cVU0X3RKNUZIRjFMbC0wSVBRYjVaVlYzYks3WjgtQlJvOTRPSnBkWFh2TWFZbnhlX3BJYkN0ZS11VWF3bWlweUdoN095NGJMeXY",
+    "raw_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX1JQOUUwY19OODFoNXJKYmpyT1AwN2lqNlhzYlJMeWZveFljYVdIR2gydUhaRUhqc3lZX2ZaZHdSbGhDZzZ1cVU0X3RKNUZIRjFMbC0wSVBRYjVaVlYzYks3WjgtQlJvOTRPSnBkWFh2TWFZbnhlX3BJYkN0ZS11VWF3bWlweUdoN095NGJMeXY?oc=5",
     "source": "CMB News",
     "domain": "commodity-board.com",
     "country": "DE",
     "lang": "de",
-    "published_at": "2026-12-01T08:19:27+00:00",
-    "first_seen_at": "2026-12-01T12:30:28+00:00",
+    "published_at": "2026-12-01T06:05:08+00:00",
+    "first_seen_at": "2026-12-01T18:25:24+00:00",
     "route": "googlenews",
     "query": "\"Zuckerpreis\"",
     "tier_hint": null,
@@ -8475,7 +8531,37 @@
     "screen_reason": "",
     "url_unresolved": true
    },
-   "also": [],
+   "also": [
+    {
+     "id": 237412,
+     "title": "Zuckerpreis Litauen, 1. Dez. 2026: EUR 0.56/kg FCA",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXFlaEtHaHVUT3J5YjBZY0J4SlNlaW53bHNVbWw1VmRHWjduaE10OEZxd2J4VlRVQ2ItV3M1QzdMRWpjZDgzdUZZdHhjZ21PNEJkcDR3aktXYzVDRWRhNy05YWVHVW9RQnNVNGtUb1VSX29QbE02cUFUek9OQXltbnpVTG41djZwVzlqN0xkR1NFRUl0UTd2Q1VOT2ZhdVk",
+     "raw_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXFlaEtHaHVUT3J5YjBZY0J4SlNlaW53bHNVbWw1VmRHWjduaE10OEZxd2J4VlRVQ2ItV3M1QzdMRWpjZDgzdUZZdHhjZ21PNEJkcDR3aktXYzVDRWRhNy05YWVHVW9RQnNVNGtUb1VSX29QbE02cUFUek9OQXltbnpVTG41djZwVzlqN0xkR1NFRUl0UTd2Q1VOT2ZhdVk?oc=5",
+     "source": "CMB News",
+     "domain": "commodity-board.com",
+     "country": "DE",
+     "lang": "de",
+     "published_at": "2026-12-01T08:19:27+00:00",
+     "first_seen_at": "2026-12-01T12:30:28+00:00",
+     "route": "googlenews",
+     "query": "\"Zuckerpreis\"",
+     "tier_hint": null,
+     "summary": "Zuckerpreis Litauen, 1. Dez. 2026: EUR 0.56/kg FCA CMB News",
+     "alias": "Zuckerpreis",
+     "alias_where": "title",
+     "confidence": 0.7,
+     "also_routes": [
+      "googlenews:\"Zuckerpreis\""
+     ],
+     "alert_categories": [
+      "regulatory"
+     ],
+     "alert_candidate": true,
+     "status": "candidate",
+     "screen_reason": "",
+     "url_unresolved": true
+    }
+   ],
    "sources": 1,
    "alert_candidate": true,
    "alert_categories": [
@@ -8767,7 +8853,9 @@
     "alias": "Zuckerpreis",
     "alias_where": "title",
     "confidence": 0.7,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:\"Zuckerpreis\""
+    ],
     "alert_categories": [
      "regulatory"
     ],
@@ -9258,7 +9346,35 @@
     "screen_reason": "",
     "url_unresolved": false
    },
-   "also": [],
+   "also": [
+    {
+     "id": 238374,
+     "title": "Nieuwe naam en vers geld: Antwerp City Airport plant geen naakte ontslagen na vertrek TUI",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPalJRczBIeFBPb194TC1lNGhmYklTNzByWGZRQ0o0NC1yNzY3MWhoTUtTN01zV1JQc0N4djFXY1dKNFRaLUNTUjBqSkJmRDBMZG9ENHphbjBUdU52SWJWN0FnbTY3SHh1VWNRTW82b3ItODd2RGllZ1ZzRHhtQ0lGeDRTLXRZS0IwX3hwb1NreHBfVlE2VlZKZHhVMXk5X3YzTTdjUWVJWjRuTDRhUUR4cUhaZHNKTlJraTh4SjhsUVdfU2J2WU1IRk9aeUw5UjhMU1Frbm9BSzYxOGNMME5RRnhtRGhod0otTzdaaUZ5SEZ0NkJsMV9aZTdONDhNU01M",
+     "raw_link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPalJRczBIeFBPb194TC1lNGhmYklTNzByWGZRQ0o0NC1yNzY3MWhoTUtTN01zV1JQc0N4djFXY1dKNFRaLUNTUjBqSkJmRDBMZG9ENHphbjBUdU52SWJWN0FnbTY3SHh1VWNRTW82b3ItODd2RGllZ1ZzRHhtQ0lGeDRTLXRZS0IwX3hwb1NreHBfVlE2VlZKZHhVMXk5X3YzTTdjUWVJWjRuTDRhUUR4cUhaZHNKTlJraTh4SjhsUVdfU2J2WU1IRk9aeUw5UjhMU1Frbm9BSzYxOGNMME5RRnhtRGhod0otTzdaaUZ5SEZ0NkJsMV9aZTdONDhNU01M?oc=5",
+     "source": "Nieuwsblad",
+     "domain": "nieuwsblad.be",
+     "country": "NL",
+     "lang": "nl",
+     "published_at": "2026-12-01T16:55:22+00:00",
+     "first_seen_at": "2026-12-01T18:25:24+00:00",
+     "route": "googlenews",
+     "query": "\"TUI\"",
+     "tier_hint": null,
+     "summary": "Nieuwe naam en vers geld: Antwerp City Airport plant geen naakte ontslagen na vertrek TUI Nieuwsblad",
+     "alias": "TUI",
+     "alias_where": "title",
+     "confidence": 1.0,
+     "also_routes": [],
+     "alert_categories": [
+      "workforce"
+     ],
+     "alert_candidate": true,
+     "status": "candidate",
+     "screen_reason": "",
+     "url_unresolved": true
+    }
+   ],
    "sources": 1,
    "alert_candidate": true,
    "alert_categories": [
@@ -9272,9 +9388,10 @@
     "nl"
    ],
    "countries": [
-    "BE"
+    "BE",
+    "NL"
    ],
-   "latest": "2026-12-01T16:50:00+00:00"
+   "latest": "2026-12-01T16:55:22+00:00"
   },
   {
    "name_id": "tuigroup",
