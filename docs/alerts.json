@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:07:15+00:00",
+ "generated_at": "2026-12-02T15:16:20+00:00",
  "alerts": [
   {
    "name_id": "adidas",
@@ -389,7 +389,10 @@
      "alias": "airBaltic",
      "alias_where": "title",
      "confidence": 1.0,
-     "also_routes": [],
+     "also_routes": [
+      "googlenews:\"airBaltic\"",
+      "googlenews:(\"Adler Group\" OR \"Advanz Pharma\" OR \"airBaltic\" OR \"Arrow Global\" OR \"Avis Budget\" OR \"Axactor\")"
+     ],
      "alert_categories": [
       "m_and_a"
      ],
@@ -1866,7 +1869,9 @@
     "alias": "MediaMarkt",
     "alias_where": "title",
     "confidence": 0.9,
-    "also_routes": [],
+    "also_routes": [
+     "rss:https://feeds.cms.wiwo.de/rss/schlagzeilen"
+    ],
     "alert_categories": [
      "m_and_a"
     ],
@@ -8321,57 +8326,6 @@
    "latest": "2026-12-01T13:27:18+00:00"
   },
   {
-   "name_id": "lufthansa",
-   "name": "Lufthansa",
-   "cluster_id": 169672,
-   "primary": {
-    "id": 237858,
-    "title": "Luftfahrt: Lufthansa-Kernmarke laut Airline-Chef „nicht wettbewerbsfähig“",
-    "url": "https://handelsblatt.com/unternehmen/industrie/luftfahrt-lufthansa-kernmarke-laut-airline-chef-nicht-wettbewerbsfaehig/100274148.html",
-    "raw_link": "https://www.handelsblatt.com/unternehmen/industrie/luftfahrt-lufthansa-kernmarke-laut-airline-chef-nicht-wettbewerbsfaehig/100274148.html",
-    "source": "Handelsblatt Schlagzeilen",
-    "domain": "handelsblatt.com",
-    "country": "DE",
-    "lang": "de",
-    "published_at": "2026-12-01T13:18:39+00:00",
-    "first_seen_at": "2026-12-01T15:15:28+00:00",
-    "route": "rss",
-    "query": "https://feeds.cms.handelsblatt.com/schlagzeilen",
-    "tier_hint": 3,
-    "summary": "Trotz Sanierung bleibt die Lufthansa-Kernmarke laut Airline-Chef Ritter nicht wettbewerbsfähig. Hohe Kerosinkosten und Streiks verschärfen die Lage. Nun soll der Umbau weitergehen.",
-    "alias": "Lufthansa",
-    "alias_where": "title",
-    "confidence": 1.0,
-    "also_routes": [],
-    "alert_categories": [
-     "restructuring",
-     "workforce"
-    ],
-    "alert_candidate": true,
-    "status": "candidate",
-    "screen_reason": "",
-    "url_unresolved": false
-   },
-   "also": [],
-   "sources": 1,
-   "alert_candidate": true,
-   "alert_categories": [
-    "restructuring",
-    "workforce"
-   ],
-   "max_confidence": 1.0,
-   "aliases": [
-    "Lufthansa"
-   ],
-   "languages": [
-    "de"
-   ],
-   "countries": [
-    "DE"
-   ],
-   "latest": "2026-12-01T13:18:39+00:00"
-  },
-  {
    "name_id": "maersk",
    "name": "Maersk",
    "cluster_id": 170287,
@@ -10911,7 +10865,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:(\"Planet Fitness\" OR \"Premier Inn\" OR \"Primark\" OR \"Priory Group\" OR \"Puma\" OR \"Quadient\")"
+     "googlenews:(\"Planet Fitness\" OR \"Premier Inn\" OR \"Primark\" OR \"Priory Group\" OR \"Puma\" OR \"Quadient\")",
+     "googlenews:\"Premier Inn\""
     ],
     "alert_categories": [
      "litigation"
@@ -12168,57 +12123,6 @@
     "DE"
    ],
    "latest": "2026-12-01T15:10:25+00:00"
-  },
-  {
-   "name_id": "sector_jet_fuel",
-   "name": "Jet fuel and kerosene (sector)",
-   "cluster_id": 169672,
-   "primary": {
-    "id": 237858,
-    "title": "Luftfahrt: Lufthansa-Kernmarke laut Airline-Chef „nicht wettbewerbsfähig“",
-    "url": "https://handelsblatt.com/unternehmen/industrie/luftfahrt-lufthansa-kernmarke-laut-airline-chef-nicht-wettbewerbsfaehig/100274148.html",
-    "raw_link": "https://www.handelsblatt.com/unternehmen/industrie/luftfahrt-lufthansa-kernmarke-laut-airline-chef-nicht-wettbewerbsfaehig/100274148.html",
-    "source": "Handelsblatt Schlagzeilen",
-    "domain": "handelsblatt.com",
-    "country": "DE",
-    "lang": "de",
-    "published_at": "2026-12-01T13:18:39+00:00",
-    "first_seen_at": "2026-12-01T15:15:28+00:00",
-    "route": "rss",
-    "query": "https://feeds.cms.handelsblatt.com/schlagzeilen",
-    "tier_hint": 3,
-    "summary": "Trotz Sanierung bleibt die Lufthansa-Kernmarke laut Airline-Chef Ritter nicht wettbewerbsfähig. Hohe Kerosinkosten und Streiks verschärfen die Lage. Nun soll der Umbau weitergehen.",
-    "alias": "Kerosin",
-    "alias_where": "summary",
-    "confidence": 0.56,
-    "also_routes": [],
-    "alert_categories": [
-     "restructuring",
-     "workforce"
-    ],
-    "alert_candidate": true,
-    "status": "candidate",
-    "screen_reason": "",
-    "url_unresolved": false
-   },
-   "also": [],
-   "sources": 1,
-   "alert_candidate": true,
-   "alert_categories": [
-    "restructuring",
-    "workforce"
-   ],
-   "max_confidence": 0.56,
-   "aliases": [
-    "Kerosin"
-   ],
-   "languages": [
-    "de"
-   ],
-   "countries": [
-    "DE"
-   ],
-   "latest": "2026-12-01T13:18:39+00:00"
   },
   {
    "name_id": "sector_sugar_beet",
