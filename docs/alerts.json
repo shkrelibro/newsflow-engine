@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:47:02+00:00",
+ "generated_at": "2026-12-03T09:03:10+00:00",
  "alerts": [
   {
    "name_id": "adidas",
@@ -24,7 +24,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:(\"Amazon\" OR \"Booking\" OR \"Disney Parks\" OR \"Enterprise\" OR \"Expedia\" OR \"Nike\")"
+     "googlenews:(\"Amazon\" OR \"Booking\" OR \"Disney Parks\" OR \"Enterprise\" OR \"Expedia\" OR \"Nike\")",
+     "googlenews:(\"Booking\" OR \"Disney Parks\" OR \"Enterprise\" OR \"Expedia\" OR \"GSK\" OR \"Nike\")"
     ],
     "alert_categories": [
      "management"
@@ -1608,7 +1609,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:\"Equiniti\""
+     "googlenews:\"Equiniti\"",
+     "googlenews:(\"Endo International\" OR \"Equiniti\" OR \"Eurofins Scientific\" OR \"Eversys\" OR \"Finnair\" OR \"Fiserv\")"
     ],
     "alert_categories": [
      "regulatory"
@@ -3061,7 +3063,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:\"Grifols\""
+     "googlenews:\"Grifols\"",
+     "googlenews:(\"Grifols\" OR \"Grünenthal\" OR \"Hapag-Lloyd\" OR \"HelloFresh\" OR \"Isabel Marant\" OR \"Merlin Entertainments\")"
     ],
     "alert_categories": [
      "management"
@@ -4024,7 +4027,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:\"Hapag-Lloyd\""
+     "googlenews:\"Hapag-Lloyd\"",
+     "googlenews:(\"Grifols\" OR \"Grünenthal\" OR \"Hapag-Lloyd\" OR \"HelloFresh\" OR \"Isabel Marant\" OR \"Merlin Entertainments\")"
     ],
     "alert_categories": [
      "management"
@@ -4109,7 +4113,8 @@
      "confidence": 1.0,
      "also_routes": [
       "googlenews:\"Hapag-Lloyd\"",
-      "googlenews:\"Suez Canal\""
+      "googlenews:\"Suez Canal\"",
+      "googlenews:(\"Grifols\" OR \"Grünenthal\" OR \"Hapag-Lloyd\" OR \"HelloFresh\" OR \"Isabel Marant\" OR \"Merlin Entertainments\")"
      ],
      "alert_categories": [
       "management"
@@ -5761,6 +5766,55 @@
    "latest": "2026-12-02T22:40:50+00:00"
   },
   {
+   "name_id": "pepco",
+   "name": "Pepco Group",
+   "cluster_id": 173473,
+   "primary": {
+    "id": 243009,
+    "title": "Pepco completes buyback program phase",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FbjIwcE9sc25wWnhCRzNvLVoxRHd0S1Bmb2tpa2w1VzdxYTNxOHJ3SlRvM2t1Tk5vbTRDMTA1bUVsQWZXdUhmV2hjQm1URzFyZzlPa3ZJM1NwYXJuZm5uSXd3ckttQzVRV0h3TkZwdnVyRFZnSWlBZQ",
+    "raw_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FbjIwcE9sc25wWnhCRzNvLVoxRHd0S1Bmb2tpa2w1VzdxYTNxOHJ3SlRvM2t1Tk5vbTRDMTA1bUVsQWZXdUhmV2hjQm1URzFyZzlPa3ZJM1NwYXJuZm5uSXd3ckttQzVRV0h3TkZwdnVyRFZnSWlBZQ?oc=5",
+    "source": "Warsaw Business Journal",
+    "domain": "wbj.pl",
+    "country": "GB",
+    "lang": "en",
+    "published_at": "2026-12-03T04:31:51+00:00",
+    "first_seen_at": "2026-12-03T08:54:24+00:00",
+    "route": "googlenews",
+    "query": "(\"Parques Reunidos\" OR \"Peach Property\" OR \"Pepco\" OR \"Persimmon\" OR \"Pets at Home\" OR \"Pho (restaurant group)\")",
+    "tier_hint": null,
+    "summary": "Pepco completes buyback program phase Warsaw Business Journal",
+    "alias": "Pepco",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "capital_markets"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "capital_markets"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Pepco"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "latest": "2026-12-03T04:31:51+00:00"
+  },
+  {
    "name_id": "pfizer",
    "name": "Pfizer",
    "cluster_id": 172637,
@@ -5886,7 +5940,9 @@
     "alias": "Planet Fitness",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"Planet Fitness\" OR \"Premier Inn\" OR \"Primark\" OR \"Priory Group\" OR \"Puma\" OR \"Quadient\")"
+    ],
     "alert_categories": [
      "rating"
     ],
@@ -6326,7 +6382,9 @@
      "alias": "Royal Caribbean",
      "alias_where": "title",
      "confidence": 1.0,
-     "also_routes": [],
+     "also_routes": [
+      "googlenews:(\"The Restaurant\" OR \"Rheavendors\" OR \"Ribera Salud\" OR \"Robert Half\" OR \"Rosa's Thai\" OR \"Royal Caribbean\")"
+     ],
      "alert_categories": [
       "m_and_a",
       "management"
@@ -6961,6 +7019,33 @@
      "status": "candidate",
      "screen_reason": "",
      "url_unresolved": true
+    },
+    {
+     "id": 243028,
+     "title": "Sugar Beet France, 3 Dec 2026: EUR 0.58/kg FCA Signals Tight Beet",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONjhvaUdqamRnMW8tSDQ1NUlRTXozbmktSTQ3d0w5X08wOF9FcExaY0piNmVGY3RhVFV0Mm9jdzdsYjN1U0UwOFFoa3lRaE50VHNfVXFkQmhDMmNZQXBFRkREd2R3aXNpdU02aWlQVXFlSGNMOS16cU9EeDVsam9iU2NXeEd6TnEzbnFxWEZtY05jTGMtQm50TVl3",
+     "raw_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONjhvaUdqamRnMW8tSDQ1NUlRTXozbmktSTQ3d0w5X08wOF9FcExaY0piNmVGY3RhVFV0Mm9jdzdsYjN1U0UwOFFoa3lRaE50VHNfVXFkQmhDMmNZQXBFRkREd2R3aXNpdU02aWlQVXFlSGNMOS16cU9EeDVsam9iU2NXeEd6TnEzbnFxWEZtY05jTGMtQm50TVl3?oc=5",
+     "source": "CMB News",
+     "domain": "commodity-board.com",
+     "country": "GB",
+     "lang": "en",
+     "published_at": "2026-12-03T06:17:26+00:00",
+     "first_seen_at": "2026-12-03T08:54:24+00:00",
+     "route": "googlenews",
+     "query": "(\"freight rates\" OR \"jet fuel\" OR \"property lender\" OR \"sugar beet\" OR \"Sielaff\" OR \"Signet Jewelers\")",
+     "tier_hint": null,
+     "summary": "Sugar Beet France, 3 Dec 2026: EUR 0.58/kg FCA Signals Tight Beet CMB News",
+     "alias": "sugar beet",
+     "alias_where": "title",
+     "confidence": 0.8,
+     "also_routes": [],
+     "alert_categories": [
+      "regulatory"
+     ],
+     "alert_candidate": true,
+     "status": "candidate",
+     "screen_reason": "",
+     "url_unresolved": true
     }
    ],
    "sources": 1,
@@ -6979,7 +7064,7 @@
    "countries": [
     "GB"
    ],
-   "latest": "2026-12-03T05:42:57+00:00"
+   "latest": "2026-12-03T06:17:26+00:00"
   },
   {
    "name_id": "sector_sugar_beet",
@@ -7609,8 +7694,36 @@
     "screen_reason": "",
     "url_unresolved": true
    },
-   "also": [],
-   "sources": 1,
+   "also": [
+    {
+     "id": 242973,
+     "title": "Taylor Wimpey joiners and scaffolders to strike over bonus cuts",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUhUQ3ZTWWR4Y2ZiM0ZBMFFGOTE4d2dwcVZOblR6M2l1cTMwb2NKYXlBeWQxbVFQWmU3Um9wSmpRSjJITWZhQXM5RWRCOUxaN2pEMnVwZHFmNUVMdHJhU3pYWkhzaC1VbHFKaG81TTBRUnJtdndsMGZvVjl3S2ZmRWIyeXpPSUJuTkFLM1dDMmFkcU93Wlh3QWZqY0M1LTRPSmt0OTRPQQ",
+     "raw_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUhUQ3ZTWWR4Y2ZiM0ZBMFFGOTE4d2dwcVZOblR6M2l1cTMwb2NKYXlBeWQxbVFQWmU3Um9wSmpRSjJITWZhQXM5RWRCOUxaN2pEMnVwZHFmNUVMdHJhU3pYWkhzaC1VbHFKaG81TTBRUnJtdndsMGZvVjl3S2ZmRWIyeXpPSUJuTkFLM1dDMmFkcU93Wlh3QWZqY0M1LTRPSmt0OTRPQQ?oc=5",
+     "source": "https://megaproject.com/",
+     "domain": "megaproject.com",
+     "country": "GB",
+     "lang": "en",
+     "published_at": "2026-12-02T22:11:36+00:00",
+     "first_seen_at": "2026-12-03T08:54:24+00:00",
+     "route": "googlenews",
+     "query": "(\"Takeda\" OR \"Taylor Wimpey\" OR \"Tesco\" OR \"Teya\" OR \"Thermoplan\" OR \"Third Space\")",
+     "tier_hint": null,
+     "summary": "Taylor Wimpey joiners and scaffolders to strike over bonus cuts https://megaproject.com/",
+     "alias": "Taylor Wimpey",
+     "alias_where": "title",
+     "confidence": 1.0,
+     "also_routes": [],
+     "alert_categories": [
+      "workforce"
+     ],
+     "alert_candidate": true,
+     "status": "candidate",
+     "screen_reason": "",
+     "url_unresolved": true
+    }
+   ],
+   "sources": 2,
    "alert_candidate": true,
    "alert_categories": [
     "workforce"
@@ -7625,7 +7738,7 @@
    "countries": [
     "GB"
    ],
-   "latest": "2026-12-02T09:03:43+00:00"
+   "latest": "2026-12-02T22:11:36+00:00"
   },
   {
    "name_id": "taylorwimpey",
@@ -7649,7 +7762,9 @@
     "alias": "Taylor Wimpey",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"Takeda\" OR \"Taylor Wimpey\" OR \"Tesco\" OR \"Teya\" OR \"Thermoplan\" OR \"Third Space\")"
+    ],
     "alert_categories": [
      "workforce"
     ],
@@ -7830,7 +7945,9 @@
      "alias": "Tesco",
      "alias_where": "title",
      "confidence": 1.0,
-     "also_routes": [],
+     "also_routes": [
+      "googlenews:(\"Takeda\" OR \"Taylor Wimpey\" OR \"Tesco\" OR \"Teya\" OR \"Thermoplan\" OR \"Third Space\")"
+     ],
      "alert_categories": [
       "capital_markets"
      ],
