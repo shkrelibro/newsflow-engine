@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T20:58:30+00:00",
+ "generated_at": "2026-12-03T21:13:38+00:00",
  "alerts": [
   {
    "name_id": "adidas",
@@ -1228,7 +1228,9 @@
      "alias": "DEMIRE",
      "alias_where": "title",
      "confidence": 1.0,
-     "also_routes": [],
+     "also_routes": [
+      "googlenews:(\"Co-operative Group\" OR \"DEMIRE\" OR \"doValue\" OR \"Elior\" OR \"Europcar\" OR \"Evoca\")"
+     ],
      "alert_categories": [
       "capital_markets"
      ],
@@ -1256,7 +1258,8 @@
      "alias_where": "title",
      "confidence": 1.0,
      "also_routes": [
-      "googlenews:(\"Co-operative Group\" OR \"DEMIRE\" OR \"doValue\" OR \"Elior\" OR \"Europcar\" OR \"Evoca\")"
+      "googlenews:(\"Co-operative Group\" OR \"DEMIRE\" OR \"doValue\" OR \"Elior\" OR \"Europcar\" OR \"Evoca\")",
+      "googlenews:\"DEMIRE\""
      ],
      "alert_categories": [
       "capital_markets"
@@ -2105,7 +2108,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:\"Grifols\""
+     "googlenews:\"Grifols\"",
+     "googlenews:(\"Froneri\" OR \"Grifols\" OR \"Grünenthal\" OR \"Intrum\" OR \"Kiloutou\" OR \"Loxam\")"
     ],
     "alert_categories": [
      "management"
@@ -5540,59 +5544,6 @@
     "GR"
    ],
    "latest": "2026-12-03T18:00:57+00:00"
-  },
-  {
-   "name_id": "sector_container_freight",
-   "name": "Container freight (sector)",
-   "cluster_id": 172827,
-   "primary": {
-    "id": 242102,
-    "title": "Freightos Weekly Update: New tariffs could spur more frontloading",
-    "url": "https://container-news.com/freightos-weekly-update-new-tariffs-could-spur-more-frontloading",
-    "raw_link": "https://container-news.com/freightos-weekly-update-new-tariffs-could-spur-more-frontloading/",
-    "source": "Container News",
-    "domain": "container-news.com",
-    "country": "GB",
-    "lang": "en",
-    "published_at": "2026-12-02T21:00:42+00:00",
-    "first_seen_at": "2026-12-02T21:05:04+00:00",
-    "route": "rss",
-    "query": "https://container-news.com/feed/",
-    "tier_hint": 4,
-    "summary": "The USTR recently released the findings of its Section 301 investigations into excess manufacturing capacity practices by China, the EU, and 12 other countries. The report recommends tariffs that would restore duties to the negotiated IEEPA levels that were in place up until the Supreme Court decision in February for these countries, with most in [&#8230;] The post Freightos Weekly Update: New tariffs could spur more frontloading appeared first on Container News .",
-    "alias": "Freightos",
-    "alias_where": "title",
-    "confidence": 0.7,
-    "also_routes": [
-     "rss:https://container-news.com/feed/"
-    ],
-    "alert_categories": [
-     "regulatory",
-     "litigation"
-    ],
-    "alert_candidate": true,
-    "status": "candidate",
-    "screen_reason": "",
-    "url_unresolved": false
-   },
-   "also": [],
-   "sources": 1,
-   "alert_candidate": true,
-   "alert_categories": [
-    "litigation",
-    "regulatory"
-   ],
-   "max_confidence": 0.7,
-   "aliases": [
-    "Freightos"
-   ],
-   "languages": [
-    "en"
-   ],
-   "countries": [
-    "GB"
-   ],
-   "latest": "2026-12-02T21:00:42+00:00"
   },
   {
    "name_id": "sector_sugar_beet",
