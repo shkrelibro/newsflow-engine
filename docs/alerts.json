@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:29:01+00:00",
+ "generated_at": "2026-12-07T12:45:06+00:00",
  "alerts": [
   {
    "name_id": "adidas",
@@ -775,7 +775,10 @@
     "alias": "Ceconomy",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:\"Ceconomy\"",
+     "googlenews:(\"Ceconomy\" OR \"Cheplapharm\" OR \"DEMIRE\" OR \"Europcar\" OR \"Evoca\" OR \"Flora Food\")"
+    ],
     "alert_categories": [
      "management"
     ],
@@ -983,7 +986,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:(\"Fressnapf\" OR \"Froneri\" OR \"Grifols\" OR \"Grünenthal\" OR \"Hapag-Lloyd\" OR \"Heimstaden\")"
+     "googlenews:(\"Fressnapf\" OR \"Froneri\" OR \"Grifols\" OR \"Grünenthal\" OR \"Hapag-Lloyd\" OR \"Heimstaden\")",
+     "googlenews:\"Grifols\""
     ],
     "alert_categories": [
      "management"
@@ -1633,6 +1637,86 @@
     "alias": "Lufthansa",
     "alias_where": "title",
     "confidence": 1.0,
+    "also_routes": [
+     "rss:https://www.derstandard.at/rss"
+    ],
+    "alert_categories": [
+     "m_and_a"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": false
+   },
+   "also": [
+    {
+     "id": 254439,
+     "title": "Lufthansa bietet für vollständige Übernahme der portugiesischen Tap",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLTdYdkcxTnlYajhqU2pfSjhxb1pkVkhxQ21XY0w5bHphSjFrU19BS2VRSDRBam9zcF9OanUyaXBUcWN2b1JBYnBXcUhWMk5iQmVERk9ESmNmRHAwcmNDSlFzbVRiVEtsU3NucVlibmtXNGVoR0lGckpISGNqZWd2UzNhRlh0a3FCV0piZzZ3V1ZCUm5lV0NSbG5LN2RyeTRPd1lwQ2JKRXhZWE9IZWd0WUFhRmJOb0RXSnBIbzRGLW4xcHg1VXF5c2ZwVFllYXZH",
+     "raw_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLTdYdkcxTnlYajhqU2pfSjhxb1pkVkhxQ21XY0w5bHphSjFrU19BS2VRSDRBam9zcF9OanUyaXBUcWN2b1JBYnBXcUhWMk5iQmVERk9ESmNmRHAwcmNDSlFzbVRiVEtsU3NucVlibmtXNGVoR0lGckpISGNqZWd2UzNhRlh0a3FCV0piZzZ3V1ZCUm5lV0NSbG5LN2RyeTRPd1lwQ2JKRXhZWE9IZWd0WUFhRmJOb0RXSnBIbzRGLW4xcHg1VXF5c2ZwVFllYXZH?oc=5",
+     "source": "T-Online",
+     "domain": "t-online.de",
+     "country": "DE",
+     "lang": "de",
+     "published_at": "2026-12-07T12:31:00+00:00",
+     "first_seen_at": "2026-12-07T12:35:35+00:00",
+     "route": "googlenews",
+     "query": "\"Lufthansa\"",
+     "tier_hint": null,
+     "summary": "Lufthansa bietet für vollständige Übernahme der portugiesischen Tap T-Online",
+     "alias": "Lufthansa",
+     "alias_where": "title",
+     "confidence": 1.0,
+     "also_routes": [],
+     "alert_categories": [
+      "m_and_a"
+     ],
+     "alert_candidate": true,
+     "status": "candidate",
+     "screen_reason": "",
+     "url_unresolved": true
+    }
+   ],
+   "sources": 2,
+   "alert_candidate": true,
+   "alert_categories": [
+    "m_and_a"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Lufthansa"
+   ],
+   "languages": [
+    "de"
+   ],
+   "countries": [
+    "AT",
+    "DE"
+   ],
+   "latest": "2026-12-07T12:31:00+00:00"
+  },
+  {
+   "name_id": "lufthansa",
+   "name": "Lufthansa",
+   "cluster_id": 182198,
+   "primary": {
+    "id": 254427,
+    "title": "Luftfahrt: Lufthansa legt Angebot für vollständige Übernahme der Tap vor",
+    "url": "https://handelsblatt.com/unternehmen/dienstleister/luftfahrt-lufthansa-legt-angebot-fuer-vollstaendige-uebernahme-der-tap-vor/100275698.html",
+    "raw_link": "https://www.handelsblatt.com/unternehmen/dienstleister/luftfahrt-lufthansa-legt-angebot-fuer-vollstaendige-uebernahme-der-tap-vor/100275698.html",
+    "source": "Handelsblatt Schlagzeilen",
+    "domain": "handelsblatt.com",
+    "country": "DE",
+    "lang": "de",
+    "published_at": "2026-12-07T12:30:18+00:00",
+    "first_seen_at": "2026-12-07T12:35:35+00:00",
+    "route": "rss",
+    "query": "https://feeds.cms.handelsblatt.com/schlagzeilen",
+    "tier_hint": 3,
+    "summary": "Bisher sollte nur ein Teil der portugiesischen Staatsairline an den deutschen Konzern gehen. Doch nun legt die Lufthansa nach. Ob der Deal gelingt, hängt auch an der Opposition in Portugal.",
+    "alias": "Lufthansa",
+    "alias_where": "title",
+    "confidence": 1.0,
     "also_routes": [],
     "alert_categories": [
      "m_and_a"
@@ -1656,9 +1740,9 @@
     "de"
    ],
    "countries": [
-    "AT"
+    "DE"
    ],
-   "latest": "2026-12-07T12:17:33+00:00"
+   "latest": "2026-12-07T12:30:18+00:00"
   },
   {
    "name_id": "lufthansa",
@@ -3049,7 +3133,9 @@
     "alias": "prix du sucre",
     "alias_where": "title",
     "confidence": 0.7,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:\"prix du sucre\""
+    ],
     "alert_categories": [
      "regulatory"
     ],
@@ -3078,7 +3164,9 @@
      "alias_where": "title",
      "confidence": 0.7,
      "also_routes": [
-      "googlenews:(\"Sandro\" OR \"Savencia\" OR \"antibiotic shortage\" OR \"jet fuel\" OR \"sugar beet\" OR \"Sodexo\")"
+      "googlenews:(\"Sandro\" OR \"Savencia\" OR \"antibiotic shortage\" OR \"jet fuel\" OR \"sugar beet\" OR \"Sodexo\")",
+      "googlenews:\"betterave\"",
+      "googlenews:\"prix du sucre\""
      ],
      "alert_categories": [
       "regulatory"
@@ -4615,7 +4703,9 @@
      "alias": "Wickes",
      "alias_where": "title",
      "confidence": 1.0,
-     "also_routes": [],
+     "also_routes": [
+      "googlenews:\"Wickes\""
+     ],
      "alert_categories": [
       "workforce"
      ],
