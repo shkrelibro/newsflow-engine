@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:24:10+00:00",
+ "generated_at": "2026-12-10T11:40:11+00:00",
  "alerts": [
   {
    "name_id": "adyen",
@@ -23,7 +23,9 @@
     "alias": "Adyen",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"Adyen\" OR \"Air France-KLM\" OR \"Basic-Fit\" OR \"C&A\" OR \"FrieslandCampina\" OR \"IMCD\")"
+    ],
     "alert_categories": [
      "management"
     ],
@@ -392,6 +394,55 @@
     "LT"
    ],
    "latest": "2026-12-07T03:23:00+00:00"
+  },
+  {
+   "name_id": "airfranceklm",
+   "name": "Air France-KLM",
+   "cluster_id": 189197,
+   "primary": {
+    "id": 263568,
+    "title": "Air France-KLM sous la menace d'une grève à Noël",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdnpqYXdMRWFfVF9tUUluOUV4NWxRVFpHV2dPU1ZTX29wRWw0V1plZHpLSTNDeV80MWU2ZFFXbGJjd19USjBkRnpSNDlLY0ZHcVhrcGtxaDJuYnBRb3hlOU1XMHFQVFdNYkVHY0FmcXh5SHJXcjlldTRSRlU3QVVKanBEQ2JQenJFMW9NYzJ6VVYyaERxTUxIWXhXRmxpdVBUOW02aC1rVVZZMmxt",
+    "raw_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdnpqYXdMRWFfVF9tUUluOUV4NWxRVFpHV2dPU1ZTX29wRWw0V1plZHpLSTNDeV80MWU2ZFFXbGJjd19USjBkRnpSNDlLY0ZHcVhrcGtxaDJuYnBRb3hlOU1XMHFQVFdNYkVHY0FmcXh5SHJXcjlldTRSRlU3QVVKanBEQ2JQenJFMW9NYzJ6VVYyaERxTUxIWXhXRmxpdVBUOW02aC1rVVZZMmxt?oc=5",
+    "source": "Zonebourse Suisse",
+    "domain": "ch.zonebourse.com",
+    "country": "FR",
+    "lang": "fr",
+    "published_at": "2026-12-10T10:56:22+00:00",
+    "first_seen_at": "2026-12-10T11:32:06+00:00",
+    "route": "googlenews",
+    "query": "\"Air France-KLM\"",
+    "tier_hint": null,
+    "summary": "Air France-KLM sous la menace d'une grève à Noël Zonebourse Suisse",
+    "alias": "Air France-KLM",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "workforce"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "workforce"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Air France-KLM"
+   ],
+   "languages": [
+    "fr"
+   ],
+   "countries": [
+    "FR"
+   ],
+   "latest": "2026-12-10T10:56:22+00:00"
   },
   {
    "name_id": "arla",
@@ -1214,8 +1265,36 @@
     "screen_reason": "",
     "url_unresolved": false
    },
-   "also": [],
-   "sources": 1,
+   "also": [
+    {
+     "id": 263533,
+     "title": "Projet d'acquisition de M6 par TF1: CMA CGM ne fera pas d'offre (source proche)...",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzFsdlo0cE9uTmNKTGZrNzZSQnBINEdSTTV5ZTVaR1lsM0Niak5idm9aSzcyX3RhNVhLZ1dWTm1HWHAtU3VtWnFTaGM1Wm9CckwwT3kxNjl0aFNqMjk0cGQ2dGRrTnVVNjN5VEJERjFzSndKOHFDandXR2JxTjVIZHdJRGJ2R0YxbmhKQzgwSTBUMm1SQlMzOHRaNHlDREZmVTBxdXBlTkFQX3JLd3FvWU5yU3Q0R0dVTTJQYnNyTm5uUXBQ0gHEAUFVX3lxTFBPMWx2WjRwT25OY0pMZms3NlJCcEg0R1JNNXllNVpHWWwzQ2JqTmJ2b1pLNzJfdGE1WEtnV1ZObUdYcC1TdW1acVNoYzVab0JyTDBPeTE2OXRoU2oyOTRwZDZ0ZGtOdVU2M3lUQkRGMXNKd0o4cUNqd1dHYnFONUhkd0lEYnZHRjFuaEpDODBJMFQybVJCUzM4dFo0eUNERmZVMHF1cGVOQVBfckt3cW9ZTnJTdDRHR1VNMlBic3JObm5RcFA",
+     "raw_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzFsdlo0cE9uTmNKTGZrNzZSQnBINEdSTTV5ZTVaR1lsM0Niak5idm9aSzcyX3RhNVhLZ1dWTm1HWHAtU3VtWnFTaGM1Wm9CckwwT3kxNjl0aFNqMjk0cGQ2dGRrTnVVNjN5VEJERjFzSndKOHFDandXR2JxTjVIZHdJRGJ2R0YxbmhKQzgwSTBUMm1SQlMzOHRaNHlDREZmVTBxdXBlTkFQX3JLd3FvWU5yU3Q0R0dVTTJQYnNyTm5uUXBQ0gHEAUFVX3lxTFBPMWx2WjRwT25OY0pMZms3NlJCcEg0R1JNNXllNVpHWWwzQ2JqTmJ2b1pLNzJfdGE1WEtnV1ZObUdYcC1TdW1acVNoYzVab0JyTDBPeTE2OXRoU2oyOTRwZDZ0ZGtOdVU2M3lUQkRGMXNKd0o4cUNqd1dHYnFONUhkd0lEYnZHRjFuaEpDODBJMFQybVJCUzM4dFo0eUNERmZVMHF1cGVOQVBfckt3cW9ZTnJTdDRHR1VNMlBic3JObm5RcFA?oc=5",
+     "source": "Fortuneo",
+     "domain": "bourse.fortuneo.fr",
+     "country": "FR",
+     "lang": "fr",
+     "published_at": "2026-12-10T07:56:00+00:00",
+     "first_seen_at": "2026-12-10T11:32:06+00:00",
+     "route": "googlenews",
+     "query": "\"CMA CGM\"",
+     "tier_hint": null,
+     "summary": "Projet d'acquisition de M6 par TF1: CMA CGM ne fera pas d'offre (source proche)... Fortuneo",
+     "alias": "CMA CGM",
+     "alias_where": "title",
+     "confidence": 1.0,
+     "also_routes": [],
+     "alert_categories": [
+      "m_and_a"
+     ],
+     "alert_candidate": true,
+     "status": "candidate",
+     "screen_reason": "",
+     "url_unresolved": true
+    }
+   ],
+   "sources": 2,
    "alert_candidate": true,
    "alert_categories": [
     "m_and_a"
@@ -1230,7 +1309,7 @@
    "countries": [
     "FR"
    ],
-   "latest": "2026-12-10T02:13:00+00:00"
+   "latest": "2026-12-10T07:56:00+00:00"
   },
   {
    "name_id": "comcast",
@@ -4058,6 +4137,55 @@
     "US"
    ],
    "latest": "2026-12-09T13:00:00+00:00"
+  },
+  {
+   "name_id": "paypal",
+   "name": "PayPal",
+   "cluster_id": 189184,
+   "primary": {
+    "id": 263555,
+    "title": "Wells Fargo Keeps Their Hold Rating on PayPal Holdings (PYPL)",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWlk1V3h0a3dJd2kyYnRZNl8tTnpRZ01ueTM3X2thQWNXMEpMS1Jreko3d1FEaDMyN1VzX2JBbktOODBJYkE2UEdWYVQ2NkM2UzEwZGtIeU1ocGMtWEdLYnhDM3dsU3hCOXItSjJOYlI0ZUlVUGZXWjNDcnp1SFlhN28yeERjSjBOcmlNNjZhZ2psbXhsekZHdWRPNlpNVWlrQzJtNzhOakpCOHNNTkdXZTlfY3NnaDRocGViMFlMbXc0Y01kck43eF83LWRSWHRXU0lnUUEyVQ",
+    "raw_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWlk1V3h0a3dJd2kyYnRZNl8tTnpRZ01ueTM3X2thQWNXMEpMS1Jreko3d1FEaDMyN1VzX2JBbktOODBJYkE2UEdWYVQ2NkM2UzEwZGtIeU1ocGMtWEdLYnhDM3dsU3hCOXItSjJOYlI0ZUlVUGZXWjNDcnp1SFlhN28yeERjSjBOcmlNNjZhZ2psbXhsekZHdWRPNlpNVWlrQzJtNzhOakpCOHNNTkdXZTlfY3NnaDRocGViMFlMbXc0Y01kck43eF83LWRSWHRXU0lnUUEyVQ?oc=5",
+    "source": "The Globe and Mail",
+    "domain": "theglobeandmail.com",
+    "country": "US",
+    "lang": "en",
+    "published_at": "2026-12-10T11:04:52+00:00",
+    "first_seen_at": "2026-12-10T11:32:06+00:00",
+    "route": "googlenews",
+    "query": "\"PayPal\"",
+    "tier_hint": null,
+    "summary": "Wells Fargo Keeps Their Hold Rating on PayPal Holdings (PYPL) The Globe and Mail",
+    "alias": "PayPal",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "rating"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "rating"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "PayPal"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "US"
+   ],
+   "latest": "2026-12-10T11:04:52+00:00"
   },
   {
    "name_id": "pepco",
