@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:59:50+00:00",
+ "generated_at": "2026-12-10T16:14:50+00:00",
  "alerts": [
   {
    "name_id": "adecco",
@@ -74,7 +74,10 @@
     "alias": "Adyen",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:\"Adyen\"",
+     "googlenews:(\"Adyen\" OR \"Air France-KLM\" OR \"Basic-Fit\" OR \"C&A\" OR \"FrieslandCampina\" OR \"IMCD\")"
+    ],
     "alert_categories": [
      "management"
     ],
@@ -552,57 +555,6 @@
     "FR"
    ],
    "latest": "2026-12-10T10:56:22+00:00"
-  },
-  {
-   "name_id": "arla",
-   "name": "Arla Foods",
-   "cluster_id": 187507,
-   "primary": {
-    "id": 261309,
-    "title": "Arla Foods expands to more than 11,000 member dairy farmers after merger",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR0NrbmRqLVhtRENPbU5nNENQakRTTTJOeDl0M0xaODFOU0YzSExYWWZ1VHNybTNzMEpnX09sNFRQaWItWGdwU3RDYW9iRmw0aFJsdV81Vm0xc3lrYXIzdkdoclo5UmVFNlJNUHY1S0N2U2FrdUZvbnhnNHVQZ0JEZFhmLXdpMlFiRzZmbUtnR3Axd2p1OC13T1JWbw",
-    "raw_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR0NrbmRqLVhtRENPbU5nNENQakRTTTJOeDl0M0xaODFOU0YzSExYWWZ1VHNybTNzMEpnX09sNFRQaWItWGdwU3RDYW9iRmw0aFJsdV81Vm0xc3lrYXIzdkdoclo5UmVFNlJNUHY1S0N2U2FrdUZvbnhnNHVQZ0JEZFhmLXdpMlFiRzZmbUtnR3Axd2p1OC13T1JWbw?oc=5",
-    "source": "www.foodagribusiness.world",
-    "domain": "foodagribusiness.world",
-    "country": "GB",
-    "lang": "en",
-    "published_at": "2026-12-09T11:55:33+00:00",
-    "first_seen_at": "2026-12-09T16:01:41+00:00",
-    "route": "googlenews",
-    "query": "(\"Arcaplanet\" OR \"Arla Foods\" OR \"Aroundtown\" OR \"Asda\" OR \"Ashtead\" OR \"Aspen Pharmacare\")",
-    "tier_hint": null,
-    "summary": "Arla Foods expands to more than 11,000 member dairy farmers after merger www.foodagribusiness.world",
-    "alias": "Arla Foods",
-    "alias_where": "title",
-    "confidence": 1.0,
-    "also_routes": [
-     "googlenews:(\"Arcaplanet\" OR \"Arla Foods\" OR \"Aroundtown\" OR \"Asda\" OR \"Ashtead\" OR \"Aspen Pharmacare\")"
-    ],
-    "alert_categories": [
-     "m_and_a"
-    ],
-    "alert_candidate": true,
-    "status": "candidate",
-    "screen_reason": "",
-    "url_unresolved": true
-   },
-   "also": [],
-   "sources": 1,
-   "alert_candidate": true,
-   "alert_categories": [
-    "m_and_a"
-   ],
-   "max_confidence": 1.0,
-   "aliases": [
-    "Arla Foods"
-   ],
-   "languages": [
-    "en"
-   ],
-   "countries": [
-    "GB"
-   ],
-   "latest": "2026-12-09T11:55:33+00:00"
   },
   {
    "name_id": "aroundtown",
@@ -2416,6 +2368,57 @@
    "latest": "2026-12-10T07:00:00+00:00"
   },
   {
+   "name_id": "circlek",
+   "name": "Circle K",
+   "cluster_id": 190087,
+   "primary": {
+    "id": 264754,
+    "title": "ALIMENTATION COUCHE-TARD COMPLETES ACQUISITION OF CONTROLLING STAKE IN ŻABKA GROUP",
+    "url": "https://corporate.couche-tard.com/2026-12-10-ALIMENTATION-COUCHE-TARD-COMPLETES-ACQUISITION-OF-CONTROLLING-STAKE-IN-ZABKA-GROUP",
+    "raw_link": "https://corporate.couche-tard.com/2026-12-10-ALIMENTATION-COUCHE-TARD-COMPLETES-ACQUISITION-OF-CONTROLLING-STAKE-IN-ZABKA-GROUP",
+    "source": "Circle K newsroom",
+    "domain": "corporate.couche-tard.com",
+    "country": "US",
+    "lang": "en",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "first_seen_at": "2026-12-10T16:04:35+00:00",
+    "route": "page",
+    "query": "https://corporate.couche-tard.com/press-releases",
+    "tier_hint": 0,
+    "summary": "",
+    "alias": "(page)",
+    "alias_where": "none",
+    "confidence": 0.8,
+    "also_routes": [
+     "page:https://corporate.couche-tard.com/press-releases"
+    ],
+    "alert_categories": [
+     "m_and_a"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": false
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "m_and_a"
+   ],
+   "max_confidence": 0.8,
+   "aliases": [
+    "(page)"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "US"
+   ],
+   "latest": "2026-12-10T00:00:00+00:00"
+  },
+  {
    "name_id": "cmacgm",
    "name": "CMA CGM",
    "cluster_id": 188977,
@@ -2808,7 +2811,8 @@
      "alias_where": "title",
      "confidence": 1.0,
      "also_routes": [
-      "googlenews:(\"Booking\" OR \"Disney Parks\" OR \"Enterprise\" OR \"Expedia\" OR \"GSK\" OR \"Nike\")"
+      "googlenews:(\"Booking\" OR \"Disney Parks\" OR \"Enterprise\" OR \"Expedia\" OR \"GSK\" OR \"Nike\")",
+      "googlenews:\"Enterprise\""
      ],
      "alert_categories": [
       "m_and_a"
@@ -3878,6 +3882,57 @@
   {
    "name_id": "lufthansa",
    "name": "Lufthansa",
+   "cluster_id": 190089,
+   "primary": {
+    "id": 264757,
+    "title": "Vonovia beruft Christian Leifeld zum Finanzvorstand",
+    "url": "https://iz.de/personen/news/-vonovia-beruft-christian-leifeld-zum-finanzvorstand-2000051529",
+    "raw_link": "https://www.iz.de/personen/news/-vonovia-beruft-christian-leifeld-zum-finanzvorstand-2000051529?utm_source=rss&utm_medium=referral&utm_campaign=news&utm_term=",
+    "source": "www.iz.de",
+    "domain": "iz.de",
+    "country": "DE",
+    "lang": "de",
+    "published_at": "2026-12-10T14:53:00+00:00",
+    "first_seen_at": "2026-12-10T16:04:35+00:00",
+    "route": "rss",
+    "query": "https://www.iz.de/news/feed",
+    "tier_hint": 4,
+    "summary": "Christian Leifeld wechselt 2027 von Lufthansa Technik zu Vonovia und übernimmt das Finanzressort bei dem Wohnungskonzern. Er folgt auf Philip Grosse, der Vonovia zum Jahresende 2027 verlässt.",
+    "alias": "Lufthansa",
+    "alias_where": "summary",
+    "confidence": 0.7,
+    "also_routes": [],
+    "alert_categories": [
+     "management",
+     "m_and_a"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": false
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "m_and_a",
+    "management"
+   ],
+   "max_confidence": 0.7,
+   "aliases": [
+    "Lufthansa"
+   ],
+   "languages": [
+    "de"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "latest": "2026-12-10T14:53:00+00:00"
+  },
+  {
+   "name_id": "lufthansa",
+   "name": "Lufthansa",
    "cluster_id": 189801,
    "primary": {
     "id": 264366,
@@ -4256,7 +4311,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:\"Metlen\""
+     "googlenews:\"Metlen\"",
+     "googlenews:(\"Loxam\" OR \"Manuchar\" OR \"Maxeda\" OR \"Merlin Entertainments\" OR \"Metlen\" OR \"Mobilux\")"
     ],
     "alert_categories": [
      "management"
@@ -4283,58 +4339,6 @@
     "GB"
    ],
    "latest": "2026-12-10T14:17:00+00:00"
-  },
-  {
-   "name_id": "mutares",
-   "name": "Mutares",
-   "cluster_id": 187495,
-   "primary": {
-    "id": 261294,
-    "title": "Mutares places €165M bond tap, cuts rate 2.25 points",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcGdwVi03d1E0WFlrbm5xdWVIVFY1VUtDY29rdzdob3gyZjJjTC14SnRFTGFlQ1A4NlVYRXpYbXluVnZ5ZElaSS05UmpQajdCUjVHMElxNXNjSklJUk5VcXNLaDhxQ2w3bGFmdVFkMWE2NU5zbmFxX3IxTkw1UktWMGxLRUktQmsyelYzbQ",
-    "raw_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcGdwVi03d1E0WFlrbm5xdWVIVFY1VUtDY29rdzdob3gyZjJjTC14SnRFTGFlQ1A4NlVYRXpYbXluVnZ5ZElaSS05UmpQajdCUjVHMElxNXNjSklJUk5VcXNLaDhxQ2w3bGFmdVFkMWE2NU5zbmFxX3IxTkw1UktWMGxLRUktQmsyelYzbQ?oc=5",
-    "source": "Dealroom",
-    "domain": "app.dealroom.co",
-    "country": "GB",
-    "lang": "en",
-    "published_at": "2026-12-09T15:25:13+00:00",
-    "first_seen_at": "2026-12-09T16:01:41+00:00",
-    "route": "googlenews",
-    "query": "\"Mutares\"",
-    "tier_hint": null,
-    "summary": "Mutares places €165M bond tap, cuts rate 2.25 points Dealroom",
-    "alias": "Mutares",
-    "alias_where": "title",
-    "confidence": 1.0,
-    "also_routes": [
-     "googlenews:(\"Motor Fuel Group\" OR \"Medical Properties Trust\" OR \"Mutares\" OR \"Paragon Customer Communications\" OR \"PizzaExpress\" OR \"PRA Group\")",
-     "googlenews:\"Mutares\""
-    ],
-    "alert_categories": [
-     "capital_markets"
-    ],
-    "alert_candidate": true,
-    "status": "candidate",
-    "screen_reason": "",
-    "url_unresolved": true
-   },
-   "also": [],
-   "sources": 1,
-   "alert_candidate": true,
-   "alert_categories": [
-    "capital_markets"
-   ],
-   "max_confidence": 1.0,
-   "aliases": [
-    "Mutares"
-   ],
-   "languages": [
-    "en"
-   ],
-   "countries": [
-    "GB"
-   ],
-   "latest": "2026-12-09T15:25:13+00:00"
   },
   {
    "name_id": "mutares",
@@ -5427,7 +5431,9 @@
      "alias": "Raízen",
      "alias_where": "title",
      "confidence": 1.0,
-     "also_routes": [],
+     "also_routes": [
+      "googlenews:\"Raízen\""
+     ],
      "alert_categories": [
       "capital_markets"
      ],
@@ -5477,7 +5483,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:(\"Raízen\")"
+     "googlenews:(\"Raízen\")",
+     "googlenews:\"Raízen\""
     ],
     "alert_categories": [
      "capital_markets"
@@ -5588,7 +5595,8 @@
      "alias_where": "title",
      "confidence": 1.0,
      "also_routes": [
-      "googlenews:(\"Raízen\")"
+      "googlenews:(\"Raízen\")",
+      "googlenews:\"Raízen\""
      ],
      "alert_categories": [
       "capital_markets"
@@ -5856,7 +5864,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:(\"Raízen\")"
+     "googlenews:(\"Raízen\")",
+     "googlenews:\"Raízen\""
     ],
     "alert_categories": [
      "capital_markets"
@@ -7111,7 +7120,9 @@
     "alias": "TUI",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:\"TUI\""
+    ],
     "alert_categories": [
      "price_move"
     ],
@@ -7667,6 +7678,57 @@
     "DE"
    ],
    "latest": "2026-12-10T14:55:52+00:00"
+  },
+  {
+   "name_id": "vonovia",
+   "name": "Vonovia",
+   "cluster_id": 190089,
+   "primary": {
+    "id": 264757,
+    "title": "Vonovia beruft Christian Leifeld zum Finanzvorstand",
+    "url": "https://iz.de/personen/news/-vonovia-beruft-christian-leifeld-zum-finanzvorstand-2000051529",
+    "raw_link": "https://www.iz.de/personen/news/-vonovia-beruft-christian-leifeld-zum-finanzvorstand-2000051529?utm_source=rss&utm_medium=referral&utm_campaign=news&utm_term=",
+    "source": "www.iz.de",
+    "domain": "iz.de",
+    "country": "DE",
+    "lang": "de",
+    "published_at": "2026-12-10T14:53:00+00:00",
+    "first_seen_at": "2026-12-10T16:04:35+00:00",
+    "route": "rss",
+    "query": "https://www.iz.de/news/feed",
+    "tier_hint": 4,
+    "summary": "Christian Leifeld wechselt 2027 von Lufthansa Technik zu Vonovia und übernimmt das Finanzressort bei dem Wohnungskonzern. Er folgt auf Philip Grosse, der Vonovia zum Jahresende 2027 verlässt.",
+    "alias": "Vonovia",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "management",
+     "m_and_a"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": false
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "m_and_a",
+    "management"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Vonovia"
+   ],
+   "languages": [
+    "de"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "latest": "2026-12-10T14:53:00+00:00"
   },
   {
    "name_id": "vonovia",
