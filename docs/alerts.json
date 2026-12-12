@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:15:35+00:00",
+ "generated_at": "2026-12-12T12:30:08+00:00",
  "alerts": [
   {
    "name_id": "adecco",
@@ -74,7 +74,9 @@
     "alias": "Adecco",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"Adecco\")"
+    ],
     "alert_categories": [
      "m_and_a"
     ],
@@ -2485,38 +2487,8 @@
     "screen_reason": "",
     "url_unresolved": true
    },
-   "also": [
-    {
-     "id": 267135,
-     "title": "Job cuts not ruled out in GSK's product change plans",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV3diQXlRQzlsdjlRd2NqbUZGSVNUVTJOa2xBemFlSTZOVUhyVEFHQTNQZE1kWnVZcWxXckJBUWJ2MnI2SHRlV1M1NHJzc01IMG9veXJXYm5ULVRwTWt5bmo2QTFaeDJmOFliWWswNlhBNmZ6a1BJNjRlM0U2VU9ER09kQTZLXzg",
-     "raw_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV3diQXlRQzlsdjlRd2NqbUZGSVNUVTJOa2xBemFlSTZOVUhyVEFHQTNQZE1kWnVZcWxXckJBUWJ2MnI2SHRlV1M1NHJzc01IMG9veXJXYm5ULVRwTWt5bmo2QTFaeDJmOFliWWswNlhBNmZ6a1BJNjRlM0U2VU9ER09kQTZLXzg?oc=5",
-     "source": "Yahoo",
-     "domain": "yahoo.com",
-     "country": "GB",
-     "lang": "en",
-     "published_at": "2026-12-11T11:40:02+00:00",
-     "first_seen_at": "2026-12-11T12:28:51+00:00",
-     "route": "googlenews",
-     "query": "\"GSK\"",
-     "tier_hint": null,
-     "summary": "Job cuts not ruled out in GSK's product change plans Yahoo",
-     "alias": "GSK",
-     "alias_where": "title",
-     "confidence": 1.0,
-     "also_routes": [
-      "googlenews:\"GSK\""
-     ],
-     "alert_categories": [
-      "workforce"
-     ],
-     "alert_candidate": true,
-     "status": "candidate",
-     "screen_reason": "",
-     "url_unresolved": true
-    }
-   ],
-   "sources": 2,
+   "also": [],
+   "sources": 1,
    "alert_candidate": true,
    "alert_categories": [
     "workforce"
@@ -2531,7 +2503,7 @@
    "countries": [
     "GB"
    ],
-   "latest": "2026-12-11T11:40:02+00:00"
+   "latest": "2026-12-11T06:11:03+00:00"
   },
   {
    "name_id": "hellofresh",
@@ -2814,7 +2786,8 @@
      "alias_where": "title",
      "confidence": 1.0,
      "also_routes": [
-      "googlenews:\"HelloFresh\""
+      "googlenews:\"HelloFresh\"",
+      "googlenews:(\"HelloFresh\" OR \"House of HR\" OR \"Home Shopping Europe\" OR \"Intrum\" OR \"Kiloutou\" OR \"Lowell\")"
      ],
      "alert_categories": [],
      "alert_candidate": false,
@@ -2863,7 +2836,9 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:(\"LEG Immobilien\" OR \"Lufthansa\" OR \"Marley Spoon\" OR \"MEDIAN Kliniken\" OR \"Motel One\" OR \"Nexi\")"
+     "googlenews:(\"LEG Immobilien\" OR \"Lufthansa\" OR \"Marley Spoon\" OR \"MEDIAN Kliniken\" OR \"Motel One\" OR \"Nexi\")",
+     "googlenews:\"Lufthansa\"",
+     "googlenews:(\"TUI Cruises\" OR \"TUI\" OR \"Vivion\" OR \"Worldline\")"
     ],
     "alert_categories": [
      "price_move"
@@ -6123,7 +6098,8 @@
     "confidence": 1.0,
     "also_routes": [
      "googlenews:(\"Applegreen\" OR \"Primark\" OR \"Ryanair\")",
-     "googlenews:(\"Ryanair\" OR \"Sainsbury's\" OR \"Sandoz\" OR \"Sandro\" OR \"Savencia\" OR \"antibiotic shortage\")"
+     "googlenews:(\"Ryanair\" OR \"Sainsbury's\" OR \"Sandoz\" OR \"Sandro\" OR \"Savencia\" OR \"antibiotic shortage\")",
+     "googlenews:\"Ryanair\""
     ],
     "alert_categories": [
      "management"
