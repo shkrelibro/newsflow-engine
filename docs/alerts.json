@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:08:30+00:00",
+ "generated_at": "2026-12-14T18:18:16+00:00",
  "alerts": [
   {
    "name_id": "action",
@@ -535,7 +535,10 @@
     "alias": "Biogroup",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:\"Biogroup\"",
+     "googlenews:(\"Groupe Bertrand\" OR \"Biogroup\" OR \"Cerba\" OR \"CMA CGM\" OR \"NABM\" OR \"Elior\")"
+    ],
     "alert_categories": [
      "capital_markets"
     ],
@@ -869,57 +872,6 @@
    "latest": "2026-12-14T00:46:45+00:00"
   },
   {
-   "name_id": "booking",
-   "name": "Booking Holdings",
-   "cluster_id": 194677,
-   "primary": {
-    "id": 271105,
-    "title": "Flex Acquires Selfbook Following $4.2 Billion In Luxury Hotel Booking Transactions",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHVQclhtQmRmSEN5ZTFDeDQ1Rl9vemdMNGo3ZEgxa1cxck5FV1ZBZnV0MUtqUHBreHZBVlREOVE0NkpRVGdhajJoNHo0aEYwVG1LdlV6UDhPSElRUmZkeDVBMUpTLVZBeUVzMlQ1MkVRMGtmS28yem83ZTh4Z0dZVFAtX3d1anFNdVZLNzdQYTRHZDRBQ0pHNDJQaGFWSThYZ1Zz",
-    "raw_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHVQclhtQmRmSEN5ZTFDeDQ1Rl9vemdMNGo3ZEgxa1cxck5FV1ZBZnV0MUtqUHBreHZBVlREOVE0NkpRVGdhajJoNHo0aEYwVG1LdlV6UDhPSElRUmZkeDVBMUpTLVZBeUVzMlQ1MkVRMGtmS28yem83ZTh4Z0dZVFAtX3d1anFNdVZLNzdQYTRHZDRBQ0pHNDJQaGFWSThYZ1Zz?oc=5",
-    "source": "Pulse 2.0",
-    "domain": "pulse2.com",
-    "country": "US",
-    "lang": "en",
-    "published_at": "2026-12-13T17:47:25+00:00",
-    "first_seen_at": "2026-12-13T18:14:15+00:00",
-    "route": "googlenews",
-    "query": "\"Booking\"",
-    "tier_hint": null,
-    "summary": "Flex Acquires Selfbook Following $4.2 Billion In Luxury Hotel Booking Transactions Pulse 2.0",
-    "alias": "Booking",
-    "alias_where": "title",
-    "confidence": 1.0,
-    "also_routes": [
-     "googlenews:\"Booking\""
-    ],
-    "alert_categories": [
-     "m_and_a"
-    ],
-    "alert_candidate": true,
-    "status": "candidate",
-    "screen_reason": "",
-    "url_unresolved": true
-   },
-   "also": [],
-   "sources": 1,
-   "alert_candidate": true,
-   "alert_categories": [
-    "m_and_a"
-   ],
-   "max_confidence": 1.0,
-   "aliases": [
-    "Booking"
-   ],
-   "languages": [
-    "en"
-   ],
-   "countries": [
-    "US"
-   ],
-   "latest": "2026-12-13T17:47:25+00:00"
-  },
-  {
    "name_id": "branicks",
    "name": "Branicks Group",
    "cluster_id": 196340,
@@ -1149,7 +1101,8 @@
      "googlenews:\"Ceconomy\"",
      "googlenews:\"MediaMarkt\"",
      "googlenews:(\"Boels\" OR \"Ceconomy\" OR \"Fressnapf\" OR \"Intrum\" OR \"Südzucker\" OR \"Takko\")",
-     "bingnews:\"Ceconomy\""
+     "bingnews:\"Ceconomy\"",
+     "googlenews:(\"Ceconomy\" OR \"Cheplapharm\" OR \"DEMIRE\" OR \"Europcar\" OR \"Evoca\" OR \"Flora Food\")"
     ],
     "alert_categories": [
      "management"
@@ -2513,7 +2466,9 @@
     "alias": "Hapag-Lloyd",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:\"Hapag-Lloyd\""
+    ],
     "alert_categories": [
      "m_and_a"
     ],
@@ -2622,7 +2577,9 @@
      "alias_where": "title",
      "confidence": 1.0,
      "also_routes": [
-      "googlenews:\"Hapag-Lloyd\""
+      "googlenews:\"Hapag-Lloyd\"",
+      "googlenews:\"Frachtraten\"",
+      "googlenews:(\"Fressnapf\" OR \"Froneri\" OR \"Grifols\" OR \"Grünenthal\" OR \"Hapag-Lloyd\" OR \"Heimstaden\")"
      ],
      "alert_categories": [
       "m_and_a"
@@ -3004,6 +2961,33 @@
      "url_unresolved": false
     },
     {
+     "id": 273946,
+     "title": "Hapag-Lloyd bessert Angebot für Übernahme von israelischer Reederei ZIM auf",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcHJCM1p4LVZScnBDWDEySFdSNEZ0VUUya2paVG1ldGN3eWwtVWZmYkNqb2Y4TFZLRG4tS2locXJfeWg5WVhSZUplY3RLNUk4eDQxb1lUOEV4NVhFdkxIZnJPd0Q5dlJDc2ZTaDZWOEFrQnhiRkg0a1ZqTEM4aF9iYTRlZUJNczJNV1hFLWRWMVJYbG5zSTU0emQzOVVMeE5Pc0JlVkxkQndzZnhRaFRwTWdLZkRiR2l1RlB3ay1mSHlSSkFSM3h3cmhmSkpudFYwbzJpX1JhbHRBZkE",
+     "raw_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcHJCM1p4LVZScnBDWDEySFdSNEZ0VUUya2paVG1ldGN3eWwtVWZmYkNqb2Y4TFZLRG4tS2locXJfeWg5WVhSZUplY3RLNUk4eDQxb1lUOEV4NVhFdkxIZnJPd0Q5dlJDc2ZTaDZWOEFrQnhiRkg0a1ZqTEM4aF9iYTRlZUJNczJNV1hFLWRWMVJYbG5zSTU0emQzOVVMeE5Pc0JlVkxkQndzZnhRaFRwTWdLZkRiR2l1RlB3ay1mSHlSSkFSM3h3cmhmSkpudFYwbzJpX1JhbHRBZkE?oc=5",
+     "source": "MarketScreener Schweiz",
+     "domain": "ch.marketscreener.com",
+     "country": "DE",
+     "lang": "de",
+     "published_at": "2026-12-14T13:07:30+00:00",
+     "first_seen_at": "2026-12-14T18:11:21+00:00",
+     "route": "googlenews",
+     "query": "(\"Fressnapf\" OR \"Froneri\" OR \"Grifols\" OR \"Grünenthal\" OR \"Hapag-Lloyd\" OR \"Heimstaden\")",
+     "tier_hint": null,
+     "summary": "Hapag-Lloyd bessert Angebot für Übernahme von israelischer Reederei ZIM auf MarketScreener Schweiz",
+     "alias": "Hapag-Lloyd",
+     "alias_where": "title",
+     "confidence": 1.0,
+     "also_routes": [],
+     "alert_categories": [
+      "m_and_a"
+     ],
+     "alert_candidate": true,
+     "status": "candidate",
+     "screen_reason": "",
+     "url_unresolved": true
+    },
+    {
      "id": 273024,
      "title": "Hapag-Lloyd bessert Angebot für Übernahme von israelischer Reederei ZIM auf",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmtReHhKNEJTclJRTVlreFdEUGpWNF9sM3RnLUN2S28xM2VOM0x5a25zSXFlVEJ5bnk1NEFoS0dRRjFSYkYxM3ZwYXYzb25BUnkwYlNJZHl0aEhEYXV2UVg4Zmw1SC1zdFkxTEhqbzN5clZ5UEpkOG9rUnZBcXVNNjRlNlRTNXFkSHJDMDhyb1FtWVpKYi1LV2RTME1OSlh4LWlXQm9NaTY1UjF4LXFBd0RKUzFBODA",
@@ -3034,7 +3018,7 @@
      "url_unresolved": true
     }
    ],
-   "sources": 2,
+   "sources": 3,
    "alert_candidate": true,
    "alert_categories": [
     "m_and_a"
@@ -3126,7 +3110,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:\"Hapag-Lloyd\""
+     "googlenews:\"Hapag-Lloyd\"",
+     "googlenews:(\"Fressnapf\" OR \"Froneri\" OR \"Grifols\" OR \"Grünenthal\" OR \"Hapag-Lloyd\" OR \"Heimstaden\")"
     ],
     "alert_categories": [
      "m_and_a"
@@ -3178,7 +3163,8 @@
     "confidence": 1.0,
     "also_routes": [
      "googlenews:(\"Grünenthal\" OR \"Hapag-Lloyd\" OR \"Heimstaden\" OR \"HelloFresh\" OR \"House of HR\" OR \"Home Shopping Europe\")",
-     "googlenews:(\"Grifols\" OR \"Grünenthal\" OR \"Hapag-Lloyd\" OR \"HelloFresh\" OR \"Isabel Marant\" OR \"Merlin Entertainments\")"
+     "googlenews:(\"Grifols\" OR \"Grünenthal\" OR \"Hapag-Lloyd\" OR \"HelloFresh\" OR \"Isabel Marant\" OR \"Merlin Entertainments\")",
+     "googlenews:\"Hapag-Lloyd\""
     ],
     "alert_categories": [
      "m_and_a"
