@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T10:37:45+00:00",
+ "generated_at": "2026-12-16T10:52:10+00:00",
  "alerts": [
   {
    "name_id": "adidas",
@@ -1177,7 +1177,9 @@
      "alias": "Castellum",
      "alias_where": "title",
      "confidence": 1.0,
-     "also_routes": [],
+     "also_routes": [
+      "googlenews:\"Castellum\""
+     ],
      "alert_categories": [
       "m_and_a"
      ],
@@ -4838,7 +4840,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:(\"Grünenthal\" OR \"Hapag-Lloyd\" OR \"Heimstaden\" OR \"HelloFresh\" OR \"House of HR\" OR \"Home Shopping Europe\")"
+     "googlenews:(\"Grünenthal\" OR \"Hapag-Lloyd\" OR \"Heimstaden\" OR \"HelloFresh\" OR \"House of HR\" OR \"Home Shopping Europe\")",
+     "googlenews:\"Heimstaden\""
     ],
     "alert_categories": [
      "regulatory"
@@ -5154,7 +5157,9 @@
      "alias": "Heimstaden",
      "alias_where": "summary",
      "confidence": 0.7,
-     "also_routes": [],
+     "also_routes": [
+      "bingnews:\"Heimstaden\""
+     ],
      "alert_categories": [
       "regulatory"
      ],
@@ -5234,7 +5239,8 @@
      "alias_where": "summary",
      "confidence": 0.7,
      "also_routes": [
-      "rss:https://www.svd.se/feed/articles.rss"
+      "rss:https://www.svd.se/feed/articles.rss",
+      "bingnews:\"Heimstaden\""
      ],
      "alert_categories": [
       "regulatory"
@@ -6198,7 +6204,9 @@
      "alias": "Lactalis",
      "alias_where": "title",
      "confidence": 1.0,
-     "also_routes": [],
+     "also_routes": [
+      "googlenews:(\"ibis budget\" OR \"Ingenico\" OR \"Inovie\" OR \"Lactalis\" OR \"Groupe Le Duff\" OR \"Leroy Merlin\")"
+     ],
      "alert_categories": [
       "workforce"
      ],
@@ -6485,7 +6493,8 @@
      "alias_where": "title",
      "confidence": 1.0,
      "also_routes": [
-      "googlenews:\"Merlin Entertainments\""
+      "googlenews:\"Merlin Entertainments\"",
+      "googlenews:(\"Golden Goose\" OR \"Intrum\" OR \"iQera\" OR \"Kiloutou\" OR \"Merlin Entertainments\" OR \"PRA Group\")"
      ],
      "alert_categories": [
       "capital_markets"
@@ -7709,8 +7718,36 @@
     "screen_reason": "",
     "url_unresolved": true
    },
-   "also": [],
-   "sources": 1,
+   "also": [
+    {
+     "id": 279185,
+     "title": "Ryanair, easyJet and Aer Lingus travel warning this Xmas due to strike action",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZDNnYTNGOUR0SDVkLXRXU0hQLUZ2NHltQTF4azAwVDFzMGloV1RmLVpPRVI0TFR6R1dCRmpyRVo5bXNtSlAzdU9jQlA5RzJ4OG0xcHUtVDhhdWYxTm9uc2pmOUdUOEdSNFlYOHNrOTV5d09hNHVYZk93anVqVkNDMmF5N19YUjZfZGFSZGZtUEpXYmhNX1UwWHNXa0JKUQ",
+     "raw_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZDNnYTNGOUR0SDVkLXRXU0hQLUZ2NHltQTF4azAwVDFzMGloV1RmLVpPRVI0TFR6R1dCRmpyRVo5bXNtSlAzdU9jQlA5RzJ4OG0xcHUtVDhhdWYxTm9uc2pmOUdUOEdSNFlYOHNrOTV5d09hNHVYZk93anVqVkNDMmF5N19YUjZfZGFSZGZtUEpXYmhNX1UwWHNXa0JKUQ?oc=5",
+     "source": "The Irish Sun",
+     "domain": "thesun.ie",
+     "country": "IE",
+     "lang": "en",
+     "published_at": "2026-12-16T10:20:22+00:00",
+     "first_seen_at": "2026-12-16T10:43:47+00:00",
+     "route": "googlenews",
+     "query": "(\"Applegreen\" OR \"Primark\" OR \"Ryanair\")",
+     "tier_hint": null,
+     "summary": "Ryanair, easyJet and Aer Lingus travel warning this Xmas due to strike action The Irish Sun",
+     "alias": "Ryanair",
+     "alias_where": "title",
+     "confidence": 1.0,
+     "also_routes": [],
+     "alert_categories": [
+      "workforce"
+     ],
+     "alert_candidate": true,
+     "status": "candidate",
+     "screen_reason": "",
+     "url_unresolved": true
+    }
+   ],
+   "sources": 2,
    "alert_candidate": true,
    "alert_categories": [
     "workforce"
@@ -7723,9 +7760,10 @@
     "en"
    ],
    "countries": [
-    "GB"
+    "GB",
+    "IE"
    ],
-   "latest": "2026-12-16T10:15:00+00:00"
+   "latest": "2026-12-16T10:20:22+00:00"
   },
   {
    "name_id": "ryanair",
@@ -7749,7 +7787,9 @@
     "alias": "Ryanair",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"Applegreen\" OR \"Primark\" OR \"Ryanair\")"
+    ],
     "alert_categories": [
      "workforce"
     ],
@@ -7800,7 +7840,8 @@
     "confidence": 1.0,
     "also_routes": [
      "googlenews:(\"Ryanair\" OR \"Sainsbury's\" OR \"Sandoz\" OR \"Sandro\" OR \"Savencia\" OR \"antibiotic shortage\")",
-     "googlenews:\"Ryanair\""
+     "googlenews:\"Ryanair\"",
+     "googlenews:(\"Applegreen\" OR \"Primark\" OR \"Ryanair\")"
     ],
     "alert_categories": [
      "rating"
@@ -8416,7 +8457,9 @@
     "alias": "Ilija Batljan",
     "alias_where": "summary",
     "confidence": 0.42,
-    "also_routes": [],
+    "also_routes": [
+     "rss:https://www.efn.se/rss"
+    ],
     "alert_categories": [
      "litigation"
     ],
@@ -8957,6 +9000,55 @@
     "GB"
    ],
    "latest": "2026-12-15T11:42:43+00:00"
+  },
+  {
+   "name_id": "sector_sugar_beet",
+   "name": "Sugar beet (sector)",
+   "cluster_id": 200773,
+   "primary": {
+    "id": 279169,
+    "title": "Prix du sucre UE en baisse, 16 déc. 2026 : EUR 0.535/kg FCA",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcjJvbDM0YnlvMmlpb0txOTZzU3NobzRyTUpQT2E3UzZSdWhvVjVva09ialBpS2t2S0E0dTJwTjVqdWVJSGo1cXhYOGIyWlFhMHRWeERpTjlKa19lLXd1b0QycjctZENkODZoOTZ5ZXlJdGYxaEtrR2VlU0ZMY3N4dzgzWnV6SEgwX3EzODNQaHB4QjdwbWQ2YVBwTUppNHc3UjBrQTdyYS02WWg4djRKbGlhRnFhNERnOVE",
+    "raw_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcjJvbDM0YnlvMmlpb0txOTZzU3NobzRyTUpQT2E3UzZSdWhvVjVva09ialBpS2t2S0E0dTJwTjVqdWVJSGo1cXhYOGIyWlFhMHRWeERpTjlKa19lLXd1b0QycjctZENkODZoOTZ5ZXlJdGYxaEtrR2VlU0ZMY3N4dzgzWnV6SEgwX3EzODNQaHB4QjdwbWQ2YVBwTUppNHc3UjBrQTdyYS02WWg4djRKbGlhRnFhNERnOVE?oc=5",
+    "source": "CMB News",
+    "domain": "commodity-board.com",
+    "country": "FR",
+    "lang": "fr",
+    "published_at": "2026-12-16T08:03:48+00:00",
+    "first_seen_at": "2026-12-16T10:43:47+00:00",
+    "route": "googlenews",
+    "query": "\"betterave\"",
+    "tier_hint": null,
+    "summary": "Prix du sucre UE en baisse, 16 déc. 2026 : EUR 0.535/kg FCA CMB News",
+    "alias": "prix du sucre",
+    "alias_where": "title",
+    "confidence": 0.7,
+    "also_routes": [],
+    "alert_categories": [
+     "regulatory"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "regulatory"
+   ],
+   "max_confidence": 0.7,
+   "aliases": [
+    "prix du sucre"
+   ],
+   "languages": [
+    "fr"
+   ],
+   "countries": [
+    "FR"
+   ],
+   "latest": "2026-12-16T08:03:48+00:00"
   },
   {
    "name_id": "sector_sugar_beet",
