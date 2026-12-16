@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:16:03+00:00",
+ "generated_at": "2026-12-16T15:32:30+00:00",
  "alerts": [
   {
    "name_id": "adidas",
@@ -3028,7 +3028,9 @@
      "alias": "doValue",
      "alias_where": "title",
      "confidence": 1.0,
-     "also_routes": [],
+     "also_routes": [
+      "googlenews:\"doValue\""
+     ],
      "alert_categories": [
       "m_and_a"
      ],
@@ -3157,7 +3159,9 @@
     "alias": "Expedia",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"Booking\" OR \"Disney Parks\" OR \"Enterprise\" OR \"Expedia\" OR \"GSK\" OR \"Nike\")"
+    ],
     "alert_categories": [
      "rating"
     ],
@@ -3573,7 +3577,10 @@
     "alias": "GSK",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:\"GSK\"",
+     "googlenews:(\"Booking\" OR \"Disney Parks\" OR \"Enterprise\" OR \"Expedia\" OR \"GSK\" OR \"Nike\")"
+    ],
     "alert_categories": [
      "workforce"
     ],
@@ -6731,61 +6738,6 @@
    "latest": "2026-12-15T19:00:00+00:00"
   },
   {
-   "name_id": "organon",
-   "name": "Organon",
-   "cluster_id": 198625,
-   "primary": {
-    "id": 276257,
-    "title": "Sun Pharma BBB+ S&P Rating After Organon Acquisition",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzNQOVZISmJPR1drUnZtNGloY3hwWkZIaE1EbUU3WXRMWXVSTFR6SlIxeU5CMXQwSWxZV2Zzb2EydDlDZ2N3a3h5anFObGNiMlZpVmlvckdMWmtEdVJoUDlFR3JhRUF0NVF4d3Zaa1kxT3NGNnhST3NOdjRuYUp6c2FLbXZxaEtlVDc1Z014RWV6VlU2eTJUQmMzLVdDeXhpcGxxOFRBNXNEaEpDaHdfQ1BiWThFZ2xmOWZhWDdwLUI",
-    "raw_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzNQOVZISmJPR1drUnZtNGloY3hwWkZIaE1EbUU3WXRMWXVSTFR6SlIxeU5CMXQwSWxZV2Zzb2EydDlDZ2N3a3h5anFObGNiMlZpVmlvckdMWmtEdVJoUDlFR3JhRUF0NVF4d3Zaa1kxT3NGNnhST3NOdjRuYUp6c2FLbXZxaEtlVDc1Z014RWV6VlU2eTJUQmMzLVdDeXhpcGxxOFRBNXNEaEpDaHdfQ1BiWThFZ2xmOWZhWDdwLUI?oc=5",
-    "source": "Kalkine India",
-    "domain": "kalkine.co.in",
-    "country": "US",
-    "lang": "en",
-    "published_at": "2026-12-15T12:26:00+00:00",
-    "first_seen_at": "2026-12-15T15:25:02+00:00",
-    "route": "googlenews",
-    "query": "\"Organon\"",
-    "tier_hint": null,
-    "summary": "Sun Pharma BBB+ S&P Rating After Organon Acquisition Kalkine India",
-    "alias": "Organon",
-    "alias_where": "title",
-    "confidence": 1.0,
-    "also_routes": [
-     "googlenews:\"Organon\"",
-     "googlenews:(\"MillerKnoll\" OR \"Norwegian Cruise Line\" OR \"Omega Healthcare\" OR \"On Holding\" OR \"OpenGate Capital\" OR \"Organon\")",
-     "googlenews:(\"On Holding\" OR \"OpenGate Capital\" OR \"Organon\" OR \"Otto\" OR \"Pandora\" OR \"Parkland\")"
-    ],
-    "alert_categories": [
-     "rating",
-     "m_and_a"
-    ],
-    "alert_candidate": true,
-    "status": "candidate",
-    "screen_reason": "",
-    "url_unresolved": true
-   },
-   "also": [],
-   "sources": 1,
-   "alert_candidate": true,
-   "alert_categories": [
-    "m_and_a",
-    "rating"
-   ],
-   "max_confidence": 1.0,
-   "aliases": [
-    "Organon"
-   ],
-   "languages": [
-    "en"
-   ],
-   "countries": [
-    "US"
-   ],
-   "latest": "2026-12-15T12:26:00+00:00"
-  },
-  {
    "name_id": "paypal",
    "name": "PayPal",
    "cluster_id": 200047,
@@ -6833,6 +6785,202 @@
     "US"
    ],
    "latest": "2026-12-15T04:05:54+00:00"
+  },
+  {
+   "name_id": "pfizer",
+   "name": "Pfizer",
+   "cluster_id": 201261,
+   "primary": {
+    "id": 279820,
+    "title": "Morgan Stanley Adjusts Pfizer Price Target to $24 From $26, Maintains Equalweight Rating",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTGx0V3ZCSEtYY19JNXR1S0hReTN5QXhBR0hvejlaSHNfdFZOY01BUUhkdU1ZYnRYMWtjX1dEeURrdVdDWXpJeEZ3a0R1bkQ3SXUtajhpZkJJd2lYRktxNmdHalpQd19EMHVhaTZuSW4zRzMtWF9rOHAzU0tKV2ZzdWhRc3VYUWxyaGUwSHdsNDk5aGlQWmJPbVhrbnR5Mnk3UUN4bTFwdmJLZEE5b283Q1JOZTdIUWZqdVVPcVQ5NTFQNWxGdGJKX3JqRWt0cjFvUjRIQg",
+    "raw_link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTGx0V3ZCSEtYY19JNXR1S0hReTN5QXhBR0hvejlaSHNfdFZOY01BUUhkdU1ZYnRYMWtjX1dEeURrdVdDWXpJeEZ3a0R1bkQ3SXUtajhpZkJJd2lYRktxNmdHalpQd19EMHVhaTZuSW4zRzMtWF9rOHAzU0tKV2ZzdWhRc3VYUWxyaGUwSHdsNDk5aGlQWmJPbVhrbnR5Mnk3UUN4bTFwdmJLZEE5b283Q1JOZTdIUWZqdVVPcVQ5NTFQNWxGdGJKX3JqRWt0cjFvUjRIQg?oc=5",
+    "source": "marketscreener.com",
+    "domain": "marketscreener.com",
+    "country": "GB",
+    "lang": "en",
+    "published_at": "2026-12-16T14:06:15+00:00",
+    "first_seen_at": "2026-12-16T15:24:48+00:00",
+    "route": "googlenews",
+    "query": "(\"PayPal\" OR \"Pfizer\" OR \"Unilever\")",
+    "tier_hint": null,
+    "summary": "Morgan Stanley Adjusts Pfizer Price Target to $24 From $26, Maintains Equalweight Rating marketscreener.com",
+    "alias": "Pfizer",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "rating"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "rating"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Pfizer"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "latest": "2026-12-16T14:06:15+00:00"
+  },
+  {
+   "name_id": "pfizer",
+   "name": "Pfizer",
+   "cluster_id": 201258,
+   "primary": {
+    "id": 279817,
+    "title": "Pfizer Inc. : Goldman Sachs reiterates its Neutral rating",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ2JiMUNXbElOUEFMWWktTnBkTjhvdEJ5TkZway1qU19yblIxNTBPWkpfUkpWVDdKYU90WjVyVldXOGUwNHA5eHRFdnFfQ296Qi11US1LT3NsV1U0eDhIQTUyUmVwcWUyNmxLOG9BTVVkVTBIS2JYMndkZzA5X3c5Zkh2Q05FVDExTnZIQXk5V3pROTBveGE4bEg3cG5IcE1hUGIzZGVlTmJzVlk",
+    "raw_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ2JiMUNXbElOUEFMWWktTnBkTjhvdEJ5TkZway1qU19yblIxNTBPWkpfUkpWVDdKYU90WjVyVldXOGUwNHA5eHRFdnFfQ296Qi11US1LT3NsV1U0eDhIQTUyUmVwcWUyNmxLOG9BTVVkVTBIS2JYMndkZzA5X3c5Zkh2Q05FVDExTnZIQXk5V3pROTBveGE4bEg3cG5IcE1hUGIzZGVlTmJzVlk?oc=5",
+    "source": "marketscreener.com",
+    "domain": "marketscreener.com",
+    "country": "GB",
+    "lang": "en",
+    "published_at": "2026-12-16T13:36:40+00:00",
+    "first_seen_at": "2026-12-16T15:24:48+00:00",
+    "route": "googlenews",
+    "query": "(\"PayPal\" OR \"Pfizer\" OR \"Unilever\")",
+    "tier_hint": null,
+    "summary": "Pfizer Inc. : Goldman Sachs reiterates its Neutral rating marketscreener.com",
+    "alias": "Pfizer",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "rating"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "rating"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Pfizer"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "latest": "2026-12-16T13:36:40+00:00"
+  },
+  {
+   "name_id": "pfizer",
+   "name": "Pfizer",
+   "cluster_id": 201264,
+   "primary": {
+    "id": 279824,
+    "title": "RBC Capital Reaffirms Their Hold Rating on Pfizer (PFE)",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZmVac05ZTXI0LUlvOC1nM1kwN01jUWZhQzdGb3hqTURDMXkyLW9SYnlaQmZRZEZNaktZemxxdlZuZTctU0dVcy1uWVpadTdDZ1NyZXRvZ0w4RkpId29zUTVMclJ1RWxVRTdQcXlLQWQxalZRWmFLTmVEUVFMZGRUUEdING1CVjVIZ2pHQ3lwaFZSNGNyZmUzVXdfblczYndVZ2pMYmhZVmtaLWhfRGN3UUxVekVlUjltbTdqRnVBSDlSUWtRaVRDeVotSU9Fdk5xaTFN",
+    "raw_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZmVac05ZTXI0LUlvOC1nM1kwN01jUWZhQzdGb3hqTURDMXkyLW9SYnlaQmZRZEZNaktZemxxdlZuZTctU0dVcy1uWVpadTdDZ1NyZXRvZ0w4RkpId29zUTVMclJ1RWxVRTdQcXlLQWQxalZRWmFLTmVEUVFMZGRUUEdING1CVjVIZ2pHQ3lwaFZSNGNyZmUzVXdfblczYndVZ2pMYmhZVmtaLWhfRGN3UUxVekVlUjltbTdqRnVBSDlSUWtRaVRDeVotSU9Fdk5xaTFN?oc=5",
+    "source": "The Globe and Mail",
+    "domain": "theglobeandmail.com",
+    "country": "GB",
+    "lang": "en",
+    "published_at": "2026-12-16T12:07:38+00:00",
+    "first_seen_at": "2026-12-16T15:24:48+00:00",
+    "route": "googlenews",
+    "query": "(\"PayPal\" OR \"Pfizer\" OR \"Unilever\")",
+    "tier_hint": null,
+    "summary": "RBC Capital Reaffirms Their Hold Rating on Pfizer (PFE) The Globe and Mail",
+    "alias": "Pfizer",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "rating"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "rating"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Pfizer"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "latest": "2026-12-16T12:07:38+00:00"
+  },
+  {
+   "name_id": "pfizer",
+   "name": "Pfizer",
+   "cluster_id": 201274,
+   "primary": {
+    "id": 279836,
+    "title": "EU approves Pfizer's Talzenna combo for earlier prostate cancer",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzlFaXFvQUQyaFprSWpZbWxxWlBmckRkSG1IVGpKTXdLbk5IWDhVNXZ0bnBKX25qOTQ3cGZEWU93THpwak5KNWxCc0lzdHo2VU5zN3QydC1YSDlVQzlNaW55NnUtamw5NGJMNmJNLTk0V2FTWEZWRmVUeGV1TlpjQTAyQXprV1dIYXJFN0h1QTlEUkRIeHl3M3hYWUdaM2xsRWNXNk5EUURpSnJlb0lGaG1zT3BIS0FJNHhTOGNn",
+    "raw_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzlFaXFvQUQyaFprSWpZbWxxWlBmckRkSG1IVGpKTXdLbk5IWDhVNXZ0bnBKX25qOTQ3cGZEWU93THpwak5KNWxCc0lzdHo2VU5zN3QydC1YSDlVQzlNaW55NnUtamw5NGJMNmJNLTk0V2FTWEZWRmVUeGV1TlpjQTAyQXprV1dIYXJFN0h1QTlEUkRIeHl3M3hYWUdaM2xsRWNXNk5EUURpSnJlb0lGaG1zT3BIS0FJNHhTOGNn?oc=5",
+    "source": "StreetInsider",
+    "domain": "streetinsider.com",
+    "country": "GB",
+    "lang": "en",
+    "published_at": "2026-12-16T11:58:22+00:00",
+    "first_seen_at": "2026-12-16T15:24:48+00:00",
+    "route": "googlenews",
+    "query": "(\"PayPal\" OR \"Pfizer\" OR \"Unilever\")",
+    "tier_hint": null,
+    "summary": "EU approves Pfizer's Talzenna combo for earlier prostate cancer StreetInsider",
+    "alias": "Pfizer",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "m_and_a"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "m_and_a"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Pfizer"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "latest": "2026-12-16T11:58:22+00:00"
   },
   {
    "name_id": "pfizer",
@@ -7258,9 +7406,36 @@
      "status": "candidate",
      "screen_reason": "",
      "url_unresolved": true
+    },
+    {
+     "id": 279923,
+     "title": "Raízen (RAIZ55) adia início da negociação de units ligadas ao aumento de capital",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeDA0c0N2dk1LUU9INDBkWXVibmxYMnhwdWJQNW41dWRSUFlDaUp6ZlZOaUhYcURTWjVpT3pucGRkNFV2N1NwMFRVd2owc003VGFzd1FrVG0zNm9IY012Zm1UTV9xSEFMWDJsT0E1dGMxc0pjWTd6SU1wS2FSdW01bVRTQURHVXFFb0txRTlGWXk2YUVfWHU5cWU5LXB3dHNZOEl4c19SR3Y4T3N1azQxTFFWSW1WRDRJTlNWa1FtaXXSAcYBQVVfeXFMTjhEVkQ0XzZRVHhDbld4RkNRQ29NcWE5bGlFN0hVZnZYT24xbGhtRXBraWh5N3dOLVRRVVBTLTBVSXY2cWhycUlSREp5V1lUZUo0T0hHak91a3dVY3BMWkFtTmd3OXB3OENkUVFHZlZvUERfczRmV0V3V3NjeDd0TVVqSy1ublltRjZHQVhwQ3EzampEQkRJeXZjWmwtb2lnclo0bzVKeS1jbUxERTlYRGxNZG1YMFowRkxJX1haVzQ2YkJQMmxB",
+     "raw_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeDA0c0N2dk1LUU9INDBkWXVibmxYMnhwdWJQNW41dWRSUFlDaUp6ZlZOaUhYcURTWjVpT3pucGRkNFV2N1NwMFRVd2owc003VGFzd1FrVG0zNm9IY012Zm1UTV9xSEFMWDJsT0E1dGMxc0pjWTd6SU1wS2FSdW01bVRTQURHVXFFb0txRTlGWXk2YUVfWHU5cWU5LXB3dHNZOEl4c19SR3Y4T3N1azQxTFFWSW1WRDRJTlNWa1FtaXXSAcYBQVVfeXFMTjhEVkQ0XzZRVHhDbld4RkNRQ29NcWE5bGlFN0hVZnZYT24xbGhtRXBraWh5N3dOLVRRVVBTLTBVSXY2cWhycUlSREp5V1lUZUo0T0hHak91a3dVY3BMWkFtTmd3OXB3OENkUVFHZlZvUERfczRmV0V3V3NjeDd0TVVqSy1ublltRjZHQVhwQ3EzampEQkRJeXZjWmwtb2lnclo0bzVKeS1jbUxERTlYRGxNZG1YMFowRkxJX1haVzQ2YkJQMmxB?oc=5",
+     "source": "Investidor10",
+     "domain": "investidor10.com.br",
+     "country": "BR",
+     "lang": "pt",
+     "published_at": "2026-12-16T13:57:19+00:00",
+     "first_seen_at": "2026-12-16T15:24:48+00:00",
+     "route": "googlenews",
+     "query": "(\"Raízen\")",
+     "tier_hint": null,
+     "summary": "Raízen (RAIZ55) adia início da negociação de units ligadas ao aumento de capital Investidor10",
+     "alias": "Raízen",
+     "alias_where": "title",
+     "confidence": 1.0,
+     "also_routes": [],
+     "alert_categories": [
+      "capital_markets"
+     ],
+     "alert_candidate": true,
+     "status": "candidate",
+     "screen_reason": "",
+     "url_unresolved": true
     }
    ],
-   "sources": 2,
+   "sources": 3,
    "alert_candidate": true,
    "alert_categories": [
     "capital_markets"
@@ -7275,7 +7450,7 @@
    "countries": [
     "BR"
    ],
-   "latest": "2026-12-16T13:35:47+00:00"
+   "latest": "2026-12-16T13:57:19+00:00"
   },
   {
    "name_id": "raizen",
@@ -7486,7 +7661,9 @@
      "alias": "Ryanair",
      "alias_where": "title",
      "confidence": 1.0,
-     "also_routes": [],
+     "also_routes": [
+      "googlenews:(\"Ryanair\" OR \"Sainsbury's\" OR \"Sandoz\" OR \"Sandro\" OR \"Savencia\" OR \"antibiotic shortage\")"
+     ],
      "alert_categories": [
       "rating"
      ],
@@ -7535,7 +7712,9 @@
     "alias": "Ryanair",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"Ryanair\" OR \"Sainsbury's\" OR \"Sandoz\" OR \"Sandro\" OR \"Savencia\" OR \"antibiotic shortage\")"
+    ],
     "alert_categories": [
      "workforce"
     ],
@@ -7617,7 +7796,8 @@
     "confidence": 1.0,
     "also_routes": [
      "googlenews:(\"Applegreen\" OR \"Primark\" OR \"Ryanair\")",
-     "googlenews:\"Ryanair\""
+     "googlenews:\"Ryanair\"",
+     "googlenews:(\"Ryanair\" OR \"Sainsbury's\" OR \"Sandoz\" OR \"Sandro\" OR \"Savencia\" OR \"antibiotic shortage\")"
     ],
     "alert_categories": [
      "workforce"
@@ -8072,6 +8252,55 @@
     "IE"
    ],
    "latest": "2026-12-15T10:00:43+00:00"
+  },
+  {
+   "name_id": "sainsburys",
+   "name": "Sainsbury's",
+   "cluster_id": 201326,
+   "primary": {
+    "id": 279926,
+    "title": "Kingfisher Chair Claudia Arney to become chair of Sainsbury's in July",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaXJieU9uSGtEbzdhWGh3Z0VpYk9iS1dwR3ZxXzl0N1JBRUNwNkNYS0lEZ01sNDlXMkxjYm1FMm9COVJKWWpzcU5XRWVBeWxyUVNVWFMyWU4zV25jREgzMlZraVNuYnNsdXpWSHpDSG5ob2dQeUZCLTVrU2ZrMnNpeUNkdWFpN2o1aklkcER0T1lMMTZLTUMwT25oaU8yVFJ0a2JTUDFzbV84eGNrVjVyU1NzVWhRdVE",
+    "raw_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaXJieU9uSGtEbzdhWGh3Z0VpYk9iS1dwR3ZxXzl0N1JBRUNwNkNYS0lEZ01sNDlXMkxjYm1FMm9COVJKWWpzcU5XRWVBeWxyUVNVWFMyWU4zV25jREgzMlZraVNuYnNsdXpWSHpDSG5ob2dQeUZCLTVrU2ZrMnNpeUNkdWFpN2o1aklkcER0T1lMMTZLTUMwT25oaU8yVFJ0a2JTUDFzbV84eGNrVjVyU1NzVWhRdVE?oc=5",
+    "source": "London South East",
+    "domain": "lse.co.uk",
+    "country": "GB",
+    "lang": "en",
+    "published_at": "2026-12-16T14:23:00+00:00",
+    "first_seen_at": "2026-12-16T15:24:48+00:00",
+    "route": "googlenews",
+    "query": "(\"Ryanair\" OR \"Sainsbury's\" OR \"Sandoz\" OR \"Sandro\" OR \"Savencia\" OR \"antibiotic shortage\")",
+    "tier_hint": null,
+    "summary": "Kingfisher Chair Claudia Arney to become chair of Sainsbury's in July London South East",
+    "alias": "Sainsbury's",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "management"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "management"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Sainsbury's"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "latest": "2026-12-16T14:23:00+00:00"
   },
   {
    "name_id": "sbb",
@@ -9216,6 +9445,55 @@
   {
    "name_id": "tesco",
    "name": "Tesco",
+   "cluster_id": 201320,
+   "primary": {
+    "id": 279918,
+    "title": "Tesco completes share buyback programme: Can TSCO regain momentum?",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYjhkRURmWFhXeWJsa192bW12a181V3JaNVI1dVcwRTVFM0xIcUZ3TVRDVl91aWFJbmFocFREc2RteERNdnMtRDk5dVdJU3RBNm0tWDZkY2J5UnRiX2pDbXNlUTdVem5hdG16UVdheWZJUHZnSUJQREVna3h2WUtCYnZ1Tk04SFJNelBN",
+    "raw_link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYjhkRURmWFhXeWJsa192bW12a181V3JaNVI1dVcwRTVFM0xIcUZ3TVRDVl91aWFJbmFocFREc2RteERNdnMtRDk5dVdJU3RBNm0tWDZkY2J5UnRiX2pDbXNlUTdVem5hdG16UVdheWZJUHZnSUJQREVna3h2WUtCYnZ1Tk04SFJNelBN?oc=5",
+    "source": "Traders Union",
+    "domain": "tradersunion.com",
+    "country": "GB",
+    "lang": "en",
+    "published_at": "2026-12-16T10:31:38+00:00",
+    "first_seen_at": "2026-12-16T15:24:48+00:00",
+    "route": "googlenews",
+    "query": "(\"Takeda\" OR \"Taylor Wimpey\" OR \"Tesco\" OR \"Teya\" OR \"Thermoplan\" OR \"Third Space\")",
+    "tier_hint": null,
+    "summary": "Tesco completes share buyback programme: Can TSCO regain momentum? Traders Union",
+    "alias": "Tesco",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "capital_markets"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "capital_markets"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Tesco"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "latest": "2026-12-16T10:31:38+00:00"
+  },
+  {
+   "name_id": "tesco",
+   "name": "Tesco",
    "cluster_id": 198973,
    "primary": {
     "id": 276720,
@@ -9437,7 +9715,9 @@
     "alias": "Unilever",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"PayPal\" OR \"Pfizer\" OR \"Unilever\")"
+    ],
     "alert_categories": [
      "m_and_a"
     ],
