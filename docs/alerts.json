@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:17:52+00:00",
+ "generated_at": "2026-12-23T19:33:21+00:00",
  "alerts": [
   {
    "name_id": "airbaltic",
@@ -674,7 +674,9 @@
     "alias": "Bayer",
     "alias_where": "title",
     "confidence": 0.95,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"Adidas\" OR \"Bayer\")"
+    ],
     "alert_categories": [
      "litigation"
     ],
@@ -1066,55 +1068,6 @@
     "DE"
    ],
    "latest": "2026-12-22T10:16:00+00:00"
-  },
-  {
-   "name_id": "branicks",
-   "name": "Branicks Group",
-   "cluster_id": 213581,
-   "primary": {
-    "id": 296392,
-    "title": "Branicks finalise la restructuration de ses dettes financières pour environ 580 millions d’euros",
-    "url": "https://zonebourse.com/actualite-bourse/branicks-finalise-la-restructuration-de-ses-dettes-financieres-pour-environ-580-millions-da-euros-ce7959dad988f226",
-    "raw_link": "https://www.zonebourse.com/actualite-bourse/branicks-finalise-la-restructuration-de-ses-dettes-financieres-pour-environ-580-millions-da-euros-ce7959dad988f226",
-    "source": "Zonebourse",
-    "domain": "zonebourse.com",
-    "country": "GB",
-    "lang": "en",
-    "published_at": "2026-12-22T09:26:00+00:00",
-    "first_seen_at": "2026-12-22T19:27:44+00:00",
-    "route": "bingnews",
-    "query": "\"Branicks\"",
-    "tier_hint": null,
-    "summary": "Branicks Group AG a finalisé la restructuration de ses dettes financières pour environ 580 millions d’euros. Les créanciers ont largement approuvé la réorganisation du financement, dont les échéances.",
-    "alias": "Branicks",
-    "alias_where": "title",
-    "confidence": 1.0,
-    "also_routes": [],
-    "alert_categories": [
-     "restructuring"
-    ],
-    "alert_candidate": true,
-    "status": "candidate",
-    "screen_reason": "",
-    "url_unresolved": false
-   },
-   "also": [],
-   "sources": 1,
-   "alert_candidate": true,
-   "alert_categories": [
-    "restructuring"
-   ],
-   "max_confidence": 1.0,
-   "aliases": [
-    "Branicks"
-   ],
-   "languages": [
-    "en"
-   ],
-   "countries": [
-    "GB"
-   ],
-   "latest": "2026-12-22T09:26:00+00:00"
   },
   {
    "name_id": "carnival",
@@ -1798,7 +1751,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:\"Fiserv\""
+     "googlenews:\"Fiserv\"",
+     "googlenews:(\"Endo International\" OR \"Fiserv\" OR \"Worldpay\" OR \"Haworth\" OR \"Hertz\" OR \"Labcorp\")"
     ],
     "alert_categories": [
      "rating"
@@ -1878,7 +1832,9 @@
      "alias": "Grifols",
      "alias_where": "title",
      "confidence": 1.0,
-     "also_routes": [],
+     "also_routes": [
+      "googlenews:(\"Froneri\" OR \"Grifols\" OR \"Grünenthal\" OR \"Intrum\" OR \"Kiloutou\" OR \"Loxam\")"
+     ],
      "alert_categories": [
       "price_move"
      ],
@@ -1957,6 +1913,55 @@
   {
    "name_id": "gsk",
    "name": "GSK",
+   "cluster_id": 215302,
+   "primary": {
+    "id": 298671,
+    "title": "GSK's Martinez-Davis Acquires 9.993 Notional ADS on Dec 21",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaG9DWEkxTkk3U3F5d0NMZnRTNEZZOG1teE00ZWhaQlZQNzFUbFpHVEZia2xLMU1PdDBxWFl0cE5TeWlfRS1jZjhsTm5McjQ4T1dlUEthMlhvb3g4ZnZ2b1lYLUxFM2QwRmsyQlhsRmwtNnVzZkZvMDJ5LWdHNFFKM21YcmdlUnRMWHFYTHZsMTg5RGZKMzB4dmVhSQ",
+    "raw_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaG9DWEkxTkk3U3F5d0NMZnRTNEZZOG1teE00ZWhaQlZQNzFUbFpHVEZia2xLMU1PdDBxWFl0cE5TeWlfRS1jZjhsTm5McjQ4T1dlUEthMlhvb3g4ZnZ2b1lYLUxFM2QwRmsyQlhsRmwtNnVzZkZvMDJ5LWdHNFFKM21YcmdlUnRMWHFYTHZsMTg5RGZKMzB4dmVhSQ?oc=5",
+    "source": "kalkine.com",
+    "domain": "kalkine.com",
+    "country": "GB",
+    "lang": "en",
+    "published_at": "2026-12-23T16:31:01+00:00",
+    "first_seen_at": "2026-12-23T19:25:18+00:00",
+    "route": "googlenews",
+    "query": "\"GSK\"",
+    "tier_hint": null,
+    "summary": "GSK's Martinez-Davis Acquires 9.993 Notional ADS on Dec 21 kalkine.com",
+    "alias": "GSK",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "m_and_a"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "m_and_a"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "GSK"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "latest": "2026-12-23T16:31:01+00:00"
+  },
+  {
+   "name_id": "gsk",
+   "name": "GSK",
    "cluster_id": 215134,
    "primary": {
     "id": 298463,
@@ -1976,7 +1981,9 @@
     "alias": "GSK",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:\"GSK\""
+    ],
     "alert_categories": [
      "m_and_a"
     ],
@@ -2025,7 +2032,9 @@
     "alias": "GSK",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:\"GSK\""
+    ],
     "alert_categories": [
      "m_and_a"
     ],
@@ -2208,6 +2217,55 @@
   {
    "name_id": "jet2",
    "name": "Jet2",
+   "cluster_id": 215301,
+   "primary": {
+    "id": 298669,
+    "title": "Heartbroken brother of murdered PC Nicola Hughes in court following 'appalling' incident on Jet2 flight as he's tormented by tragedy 14 years on.",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN0xtWnVkTDlwZXlETGpnMW10NlJkS0wyaWxzYjJfdzNZYm9LNUMtTDNWbDAwbmhJVnljcU5JU3JWanVlelBzSU9VVzUwWkkyQmVoZVlQQXNJZHprN2ZXUlhVMzVYSmhnUTJPeTlGd0wzSW92VXhBVnI2WmdPUDZUeDFEZmY5OG9GaVFULVVfYmpUMlZrOG9XM2xWQ3NNaVdsLVV1NjVZS2lLck5SQ3pNdUhOb2xSZW5GaHhLZ2x4cHlWQm5ObDIydjVaRllnRkRhZ1gtVkVJX2dOWkZmRVJPLXByMmt4UQ",
+    "raw_link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN0xtWnVkTDlwZXlETGpnMW10NlJkS0wyaWxzYjJfdzNZYm9LNUMtTDNWbDAwbmhJVnljcU5JU3JWanVlelBzSU9VVzUwWkkyQmVoZVlQQXNJZHprN2ZXUlhVMzVYSmhnUTJPeTlGd0wzSW92VXhBVnI2WmdPUDZUeDFEZmY5OG9GaVFULVVfYmpUMlZrOG9XM2xWQ3NNaVdsLVV1NjVZS2lLck5SQ3pNdUhOb2xSZW5GaHhLZ2x4cHlWQm5ObDIydjVaRllnRkRhZ1gtVkVJX2dOWkZmRVJPLXByMmt4UQ?oc=5",
+    "source": "Facebook",
+    "domain": "facebook.com",
+    "country": "GB",
+    "lang": "en",
+    "published_at": "2026-12-23T18:45:49+00:00",
+    "first_seen_at": "2026-12-23T19:25:18+00:00",
+    "route": "googlenews",
+    "query": "\"Jet2\"",
+    "tier_hint": null,
+    "summary": "Heartbroken brother of murdered PC Nicola Hughes in court following 'appalling' incident on Jet2 flight as he's tormented by tragedy 14 years on. Facebook",
+    "alias": "Jet2",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "litigation"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "litigation"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Jet2"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "latest": "2026-12-23T18:45:49+00:00"
+  },
+  {
+   "name_id": "jet2",
+   "name": "Jet2",
    "cluster_id": 215132,
    "primary": {
     "id": 298461,
@@ -2227,7 +2285,9 @@
     "alias": "Jet2",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:\"Jet2\""
+    ],
     "alert_categories": [
      "litigation"
     ],
@@ -2277,7 +2337,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:\"Lufthansa\""
+     "googlenews:\"Lufthansa\"",
+     "googlenews:(\"LEG Immobilien\" OR \"Lufthansa\" OR \"Marley Spoon\" OR \"MEDIAN Kliniken\" OR \"Motel One\" OR \"Nexi\")"
     ],
     "alert_categories": [
      "workforce"
@@ -2656,7 +2717,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:(\"PayPal\" OR \"Pfizer\" OR \"Unilever\")"
+     "googlenews:(\"PayPal\" OR \"Pfizer\" OR \"Unilever\")",
+     "googlenews:(\"PayPal\" OR \"Pfizer\")"
     ],
     "alert_categories": [
      "m_and_a"
@@ -2706,7 +2768,9 @@
     "alias": "Pfizer",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"PayPal\" OR \"Pfizer\")"
+    ],
     "alert_categories": [
      "m_and_a"
     ],
@@ -3458,6 +3522,55 @@
    "latest": "2026-12-23T13:02:00+00:00"
   },
   {
+   "name_id": "sector_jet_fuel",
+   "name": "Jet fuel and kerosene (sector)",
+   "cluster_id": 215309,
+   "primary": {
+    "id": 298681,
+    "title": "Jet fuel falls 22.6% in a month, but Latin America now pays the highest price in the world",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONTMtNXhMd250TGxzTVVEWDd2Ny0xTzZqbU5zNGh0Uk5DaHVvUUZ6QmpScm9KV1E4SUFycmxfc2VyQXRrRGVUdFI1aTZCT1R4ZERKbmtXYjJGRllVWVVhZVZndnZoZUc2QjZiRWNoUjNXZ1hJVGNvWlM4cjFtc0VtRFNFeENvZS1ySEx6UGMteFBwMFNUQUpKbkpBR3JEaVBUSkZIWXU1Q1lINmNjcXJrRTl6SS1XX1RCR3AtS0V1M1FuX1JEUzJtV3diS181WFZiQkxnYkI4d0VEUjJNTjhtaVVsUGNRYTNGR3ZYUDZXa2pfQk1DMlhJQ0JUNENKRUptRnc",
+    "raw_link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONTMtNXhMd250TGxzTVVEWDd2Ny0xTzZqbU5zNGh0Uk5DaHVvUUZ6QmpScm9KV1E4SUFycmxfc2VyQXRrRGVUdFI1aTZCT1R4ZERKbmtXYjJGRllVWVVhZVZndnZoZUc2QjZiRWNoUjNXZ1hJVGNvWlM4cjFtc0VtRFNFeENvZS1ySEx6UGMteFBwMFNUQUpKbkpBR3JEaVBUSkZIWXU1Q1lINmNjcXJrRTl6SS1XX1RCR3AtS0V1M1FuX1JEUzJtV3diS181WFZiQkxnYkI4d0VEUjJNTjhtaVVsUGNRYTNGR3ZYUDZXa2pfQk1DMlhJQ0JUNENKRUptRnc?oc=5",
+    "source": "Aviacionline",
+    "domain": "aviacionline.com",
+    "country": "GB",
+    "lang": "en",
+    "published_at": "2026-12-23T13:00:00+00:00",
+    "first_seen_at": "2026-12-23T19:25:18+00:00",
+    "route": "googlenews",
+    "query": "\"jet fuel\"",
+    "tier_hint": null,
+    "summary": "Jet fuel falls 22.6% in a month, but Latin America now pays the highest price in the world Aviacionline",
+    "alias": "jet fuel",
+    "alias_where": "title",
+    "confidence": 0.8,
+    "also_routes": [],
+    "alert_categories": [
+     "price_move"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "price_move"
+   ],
+   "max_confidence": 0.8,
+   "aliases": [
+    "jet fuel"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "latest": "2026-12-23T13:00:00+00:00"
+  },
+  {
    "name_id": "sector_property_credit",
    "name": "Property credit, Nordic and German (sector)",
    "cluster_id": 214470,
@@ -4155,7 +4268,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:\"Viatris\""
+     "googlenews:\"Viatris\"",
+     "googlenews:(\"Ventas\" OR \"Viatris\" OR \"Walgreens\" OR \"Welltower\" OR \"Xerox\")"
     ],
     "alert_categories": [
      "m_and_a"
@@ -4339,6 +4453,132 @@
   {
    "name_id": "xerox",
    "name": "Xerox",
+   "cluster_id": 215321,
+   "primary": {
+    "id": 298697,
+    "title": "Xerox shares rose 127% in four sessions amid re...",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmtVZ3lXc0FBc2V4NVNJdng4OHV0OUJyLWllZFk3MGN6T3ZLZjNaNmFhd3VxUnFFZFN5UzVmc3Jrbmp0RzRxNGxQWVZhN2NJbGI0ak1KUzFFNmJ6bnFaenhQUXZpa25QNmZSS0VYRDJoWG4tLWpmVzdfNGtaQlE2Mmg3clRCRkdNTGQxR1Job2xudS12T2U4c3FfbjRxTmVTT0ZDLVh3",
+    "raw_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmtVZ3lXc0FBc2V4NVNJdng4OHV0OUJyLWllZFk3MGN6T3ZLZjNaNmFhd3VxUnFFZFN5UzVmc3Jrbmp0RzRxNGxQWVZhN2NJbGI0ak1KUzFFNmJ6bnFaenhQUXZpa25QNmZSS0VYRDJoWG4tLWpmVzdfNGtaQlE2Mmg3clRCRkdNTGQxR1Job2xudS12T2U4c3FfbjRxTmVTT0ZDLVh3?oc=5",
+    "source": "Pluang",
+    "domain": "pluang.com",
+    "country": "US",
+    "lang": "en",
+    "published_at": "2026-12-23T19:02:23+00:00",
+    "first_seen_at": "2026-12-23T19:25:18+00:00",
+    "route": "googlenews",
+    "query": "(\"Ventas\" OR \"Viatris\" OR \"Walgreens\" OR \"Welltower\" OR \"Xerox\")",
+    "tier_hint": null,
+    "summary": "Xerox shares rose 127% in four sessions amid re... Pluang",
+    "alias": "Xerox",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "price_move"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "price_move"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Xerox"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "US"
+   ],
+   "latest": "2026-12-23T19:02:23+00:00"
+  },
+  {
+   "name_id": "xerox",
+   "name": "Xerox",
+   "cluster_id": 215314,
+   "primary": {
+    "id": 298687,
+    "title": "Xerox Stock Is Up 127% in 4 Days as AI Hackers Make Paper Cool Again",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaHNDSUwwa01IQS1fVnl5ZVVyOGZpajNyM3QtYTdoOGpWU01tWEdubXZON1hmSW9NWHNhb3dsM3pWUG1ud0toN1pNX3QtRGRnT2ZEUTJNbGZYZ0dSLTFxMi1ndnIxQXd2VEZnb0R0U0lpR1hISWphQ21SWGFCTTd3aHh0MjlrUW9kSTMzczhXRlcwclRpZHZmN0JlOEx0OGFzd0VLMGJ2Um12WmhCdTRfUQ",
+    "raw_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaHNDSUwwa01IQS1fVnl5ZVVyOGZpajNyM3QtYTdoOGpWU01tWEdubXZON1hmSW9NWHNhb3dsM3pWUG1ud0toN1pNX3QtRGRnT2ZEUTJNbGZYZ0dSLTFxMi1ndnIxQXd2VEZnb0R0U0lpR1hISWphQ21SWGFCTTd3aHh0MjlrUW9kSTMzczhXRlcwclRpZHZmN0JlOEx0OGFzd0VLMGJ2Um12WmhCdTRfUQ?oc=5",
+    "source": "24/7 Wall St.",
+    "domain": "247wallst.com",
+    "country": "US",
+    "lang": "en",
+    "published_at": "2026-12-23T18:32:00+00:00",
+    "first_seen_at": "2026-12-23T19:25:18+00:00",
+    "route": "googlenews",
+    "query": "(\"Ventas\" OR \"Viatris\" OR \"Walgreens\" OR \"Welltower\" OR \"Xerox\")",
+    "tier_hint": null,
+    "summary": "Xerox Stock Is Up 127% in 4 Days as AI Hackers Make Paper Cool Again 24/7 Wall St.",
+    "alias": "Xerox",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [],
+    "alert_categories": [
+     "price_move"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
+   "also": [
+    {
+     "id": 298690,
+     "title": "Xerox Stock Is Up 127% in 4 Days as AI Hackers Make Paper Cool Again",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQR3JMMnN6aXlnR0Q4YmlobEVGdDFWRFZCTmE0YUU1bmtENjlQa09qLWhvYzFicnBZemxFRzV4VWpHRnAxYUFrRlBBUjVkM2lLOEZMZTEyVVEtUlhxWW52QnNlNWk0eVQ5YWZnZDdjbXhuNzlnMmhZVHd1TkdSZE91TnFNNzVPc00yQnRCNjhVWU9NU1RneUVFUjN5THdUdnIxWnk4R2xpQUZSRmZWMVhFeElVR2pHSXI1TVFMRmVfTVNqMngwaWFWalR4LUs5eFZTMWVvZlIzNXcwZEZONkNwelFBVHFJTEU",
+     "raw_link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQR3JMMnN6aXlnR0Q4YmlobEVGdDFWRFZCTmE0YUU1bmtENjlQa09qLWhvYzFicnBZemxFRzV4VWpHRnAxYUFrRlBBUjVkM2lLOEZMZTEyVVEtUlhxWW52QnNlNWk0eVQ5YWZnZDdjbXhuNzlnMmhZVHd1TkdSZE91TnFNNzVPc00yQnRCNjhVWU9NU1RneUVFUjN5THdUdnIxWnk4R2xpQUZSRmZWMVhFeElVR2pHSXI1TVFMRmVfTVNqMngwaWFWalR4LUs5eFZTMWVvZlIzNXcwZEZONkNwelFBVHFJTEU?oc=5",
+     "source": "The Globe and Mail",
+     "domain": "theglobeandmail.com",
+     "country": "US",
+     "lang": "en",
+     "published_at": "2026-12-23T19:02:12+00:00",
+     "first_seen_at": "2026-12-23T19:25:18+00:00",
+     "route": "googlenews",
+     "query": "(\"Ventas\" OR \"Viatris\" OR \"Walgreens\" OR \"Welltower\" OR \"Xerox\")",
+     "tier_hint": null,
+     "summary": "Xerox Stock Is Up 127% in 4 Days as AI Hackers Make Paper Cool Again The Globe and Mail",
+     "alias": "Xerox",
+     "alias_where": "title",
+     "confidence": 1.0,
+     "also_routes": [],
+     "alert_categories": [
+      "price_move"
+     ],
+     "alert_candidate": true,
+     "status": "candidate",
+     "screen_reason": "",
+     "url_unresolved": true
+    }
+   ],
+   "sources": 2,
+   "alert_candidate": true,
+   "alert_categories": [
+    "price_move"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Xerox"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "US"
+   ],
+   "latest": "2026-12-23T19:02:12+00:00"
+  },
+  {
+   "name_id": "xerox",
+   "name": "Xerox",
    "cluster_id": 215144,
    "primary": {
     "id": 298478,
@@ -4358,7 +4598,9 @@
     "alias": "Xerox",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"Ventas\" OR \"Viatris\" OR \"Walgreens\" OR \"Welltower\" OR \"Xerox\")"
+    ],
     "alert_categories": [
      "price_move"
     ],
@@ -4565,7 +4807,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:\"Xerox\""
+     "googlenews:\"Xerox\"",
+     "googlenews:(\"Ventas\" OR \"Viatris\" OR \"Walgreens\" OR \"Welltower\" OR \"Xerox\")"
     ],
     "alert_categories": [
      "price_move"
