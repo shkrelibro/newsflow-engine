@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:16:23+00:00",
+ "generated_at": "2026-12-28T10:30:25+00:00",
  "alerts": [
   {
    "name_id": "airbaltic",
@@ -24,7 +24,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:\"airBaltic\""
+     "googlenews:\"airBaltic\"",
+     "googlenews:(\"Adler Group\" OR \"Advanz Pharma\" OR \"airBaltic\" OR \"Arrow Global\" OR \"Avis Budget\" OR \"Axactor\")"
     ],
     "alert_categories": [
      "restructuring"
@@ -102,6 +103,56 @@
     "GB"
    ],
    "latest": "2026-12-27T09:23:24+00:00"
+  },
+  {
+   "name_id": "branicks",
+   "name": "Branicks Group",
+   "cluster_id": 220248,
+   "primary": {
+    "id": 305303,
+    "title": "Notice to Noteholders regarding the implementation of the Second Noteholder Resolution, issuance of the Subordinated Notes, outstanding principal amounts and Material Group Members",
+    "url": "https://branicks.com/wp-content/uploads/2026/12/Notice-Amendment-Date-Principal-Amounts-and-MGM-28-December-2026.pdf",
+    "raw_link": "https://branicks.com/wp-content/uploads/2026/12/Notice-Amendment-Date-Principal-Amounts-and-MGM-28-December-2026.pdf",
+    "source": "Branicks bondholder vote page",
+    "domain": "branicks.com",
+    "country": "DE",
+    "lang": "en",
+    "published_at": null,
+    "first_seen_at": "2026-12-28T10:20:10+00:00",
+    "route": "page",
+    "query": "https://www.branicks.com/en/investor-relations/bondholder-vote-october-2026/",
+    "tier_hint": 0,
+    "summary": "",
+    "alias": "(page)",
+    "alias_where": "none",
+    "confidence": 0.8,
+    "also_routes": [],
+    "alert_categories": [
+     "capital_markets"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": false,
+    "own_site": true
+   },
+   "also": [],
+   "sources": 1,
+   "alert_candidate": true,
+   "alert_categories": [
+    "capital_markets"
+   ],
+   "max_confidence": 0.8,
+   "aliases": [
+    "(page)"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "latest": "2026-12-28T10:20:10+00:00"
   },
   {
    "name_id": "cheplapharm",
@@ -609,7 +660,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:\"Grifols\""
+     "googlenews:\"Grifols\"",
+     "googlenews:(\"Froneri\" OR \"Grifols\" OR \"Grünenthal\" OR \"Intrum\" OR \"Kiloutou\" OR \"Loxam\")"
     ],
     "alert_categories": [
      "management"
@@ -879,55 +931,6 @@
   {
    "name_id": "mutares",
    "name": "Mutares",
-   "cluster_id": 220165,
-   "primary": {
-    "id": 305199,
-    "title": "GNG Group, Capri Global, Catalyst fund to acquire auto components maker SFC India from Mutares",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcW1UbFNQV3JLSWhUQVhzajJ1cUktZ2lYSWthSklBMnJ5TW1Za0NkMXFIYWpOLWVpYUQ1R1ZNVHJKelFyYnFYZWZhUkFUYmZRZktXbFhobnowV2s5cmFTY0lOUWRVb0poTWhvakdjSDRReW1qcGVQRWQ3cTFQemNzRDY4ZlRfNnpWNmhmR2lLWEpTa0hXT294WUFTZGlWcVZwd2d4Z3lDOHZIend5dDZFMkNHYmhlZXFyajJ0TjhPOVRWYklwWWlsb1E3OGZoTUJaUTYtTEd0TDJ3Z1A5UXhVYzc0Z9IB6AFBVV95cUxNdG5OaDdPaVJiaDNKbS1mUTl5TnBYWTFVdS1ZSl9jek56UVgwWEJJM0tNdHoyQ3FjME0zMFRHMzRiUE1wTHN4cU5GblFkODZBWXZ0ZFFMZHlveUs4NVdIWnRFcTVwVEwzZlhkbVRrd25DSnlqcmtuQWJ4dW9OZ0s0a1JBNnpIeWI4SkE3TkZNY1VBeC1LS25lU3ZwLUp0Qlp0OHlwZXU2RkstMW1BYjAtSGdtS283Z1NRTU02REo3cEN3Z0V4TDZBQmwtU1VmSmYyTW5jS09iTVpYNGZiYnVubjBOaHNHeDV2",
-    "raw_link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcW1UbFNQV3JLSWhUQVhzajJ1cUktZ2lYSWthSklBMnJ5TW1Za0NkMXFIYWpOLWVpYUQ1R1ZNVHJKelFyYnFYZWZhUkFUYmZRZktXbFhobnowV2s5cmFTY0lOUWRVb0poTWhvakdjSDRReW1qcGVQRWQ3cTFQemNzRDY4ZlRfNnpWNmhmR2lLWEpTa0hXT294WUFTZGlWcVZwd2d4Z3lDOHZIend5dDZFMkNHYmhlZXFyajJ0TjhPOVRWYklwWWlsb1E3OGZoTUJaUTYtTEd0TDJ3Z1A5UXhVYzc0Z9IB6AFBVV95cUxNdG5OaDdPaVJiaDNKbS1mUTl5TnBYWTFVdS1ZSl9jek56UVgwWEJJM0tNdHoyQ3FjME0zMFRHMzRiUE1wTHN4cU5GblFkODZBWXZ0ZFFMZHlveUs4NVdIWnRFcTVwVEwzZlhkbVRrd25DSnlqcmtuQWJ4dW9OZ0s0a1JBNnpIeWI4SkE3TkZNY1VBeC1LS25lU3ZwLUp0Qlp0OHlwZXU2RkstMW1BYjAtSGdtS283Z1NRTU02REo3cEN3Z0V4TDZBQmwtU1VmSmYyTW5jS09iTVpYNGZiYnVubjBOaHNHeDV2?oc=5",
-    "source": "Moneycontrol.com",
-    "domain": "moneycontrol.com",
-    "country": "GB",
-    "lang": "en",
-    "published_at": "2026-12-28T08:58:36+00:00",
-    "first_seen_at": "2026-12-28T09:20:10+00:00",
-    "route": "googlenews",
-    "query": "(\"Motor Fuel Group\" OR \"Medical Properties Trust\" OR \"Mutares\" OR \"Paragon Customer Communications\" OR \"PizzaExpress\" OR \"PRA Group\")",
-    "tier_hint": null,
-    "summary": "GNG Group, Capri Global, Catalyst fund to acquire auto components maker SFC India from Mutares Moneycontrol.com",
-    "alias": "Mutares",
-    "alias_where": "title",
-    "confidence": 1.0,
-    "also_routes": [],
-    "alert_categories": [
-     "m_and_a"
-    ],
-    "alert_candidate": true,
-    "status": "candidate",
-    "screen_reason": "",
-    "url_unresolved": true
-   },
-   "also": [],
-   "sources": 1,
-   "alert_candidate": true,
-   "alert_categories": [
-    "m_and_a"
-   ],
-   "max_confidence": 1.0,
-   "aliases": [
-    "Mutares"
-   ],
-   "languages": [
-    "en"
-   ],
-   "countries": [
-    "GB"
-   ],
-   "latest": "2026-12-28T08:58:36+00:00"
-  },
-  {
-   "name_id": "mutares",
-   "name": "Mutares",
    "cluster_id": 220062,
    "primary": {
     "id": 305069,
@@ -959,6 +962,88 @@
     "screen_reason": "",
     "url_unresolved": true
    },
+   "also": [
+    {
+     "id": 305311,
+     "title": "GNG Group-led consortium to acquire SFC India from Mutares",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNk55alhZajlMdUtudjdHWWY3LXJFOVIzem42bGE4S2NTZXRMc3NBak1odkRIRVNOZ2JKQ0JqN2JVNk9RSzAzWndQYUJZUWtpYy0wZUpmbnhva056OGQ5LVh0LXVVcURIVHJUQjJ1eVhIMGRGTTNXWk9hZVdveEhYeW5DdHNDT2J0ZlVqaTQzQWkwUEN3RTJ6QXhoV3d1Mk9vMERwVUJZNHE2UHRYMld0VW45MVlSXzBlZkhTSE83eWtDN1VaX05yY3pZeEhERG1sdVJuNzN2b1BHRXdfVGx2SC1XX1ZUS2s3Nzl2NDBGVFFVRldMVVVyeC0xajVwWnh0WFFjaEp2QU51QdIBxwFBVV95cUxNS3ZoYnlrRHlDYmdETVJFLW1rd09tY1IyRFVoRVFnZGgtYXdxVXdzY0VLUDMtU0hnek5Nay1YZ0lpQjZnWW1zUkhqaW9SQ2YwX2pnRmh3YmttLXlHcGRwWmhQTERPMlFSN0JSc09IN3JnV2NLOG9UWVJsaWRoT0kyUzZYLTA5enhjXy1DVXBNR216UTg4UnhIdEtVZWF2emk0dVVjZkE5MTVQeXREck96YkVRUURwMDBEMGgyRFV0dDhoekVDNndz",
+     "raw_link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNk55alhZajlMdUtudjdHWWY3LXJFOVIzem42bGE4S2NTZXRMc3NBak1odkRIRVNOZ2JKQ0JqN2JVNk9RSzAzWndQYUJZUWtpYy0wZUpmbnhva056OGQ5LVh0LXVVcURIVHJUQjJ1eVhIMGRGTTNXWk9hZVdveEhYeW5DdHNDT2J0ZlVqaTQzQWkwUEN3RTJ6QXhoV3d1Mk9vMERwVUJZNHE2UHRYMld0VW45MVlSXzBlZkhTSE83eWtDN1VaX05yY3pZeEhERG1sdVJuNzN2b1BHRXdfVGx2SC1XX1ZUS2s3Nzl2NDBGVFFVRldMVVVyeC0xajVwWnh0WFFjaEp2QU51QdIBxwFBVV95cUxNS3ZoYnlrRHlDYmdETVJFLW1rd09tY1IyRFVoRVFnZGgtYXdxVXdzY0VLUDMtU0hnek5Nay1YZ0lpQjZnWW1zUkhqaW9SQ2YwX2pnRmh3YmttLXlHcGRwWmhQTERPMlFSN0JSc09IN3JnV2NLOG9UWVJsaWRoT0kyUzZYLTA5enhjXy1DVXBNR216UTg4UnhIdEtVZWF2emk0dVVjZkE5MTVQeXREck96YkVRUURwMDBEMGgyRFV0dDhoekVDNndz?oc=5",
+     "source": "ET Auto",
+     "domain": "auto.economictimes.indiatimes.com",
+     "country": "GB",
+     "lang": "en",
+     "published_at": "2026-12-28T09:26:00+00:00",
+     "first_seen_at": "2026-12-28T10:20:10+00:00",
+     "route": "googlenews",
+     "query": "\"Mutares\"",
+     "tier_hint": null,
+     "summary": "GNG Group-led consortium to acquire SFC India from Mutares ET Auto",
+     "alias": "Mutares",
+     "alias_where": "title",
+     "confidence": 1.0,
+     "also_routes": [
+      "googlenews:(\"Motor Fuel Group\" OR \"Medical Properties Trust\" OR \"Mutares\" OR \"Paragon Customer Communications\" OR \"PizzaExpress\" OR \"PRA Group\")"
+     ],
+     "alert_categories": [
+      "m_and_a"
+     ],
+     "alert_candidate": true,
+     "status": "candidate",
+     "screen_reason": "",
+     "url_unresolved": true
+    }
+   ],
+   "sources": 2,
+   "alert_candidate": true,
+   "alert_categories": [
+    "m_and_a"
+   ],
+   "max_confidence": 1.0,
+   "aliases": [
+    "Mutares"
+   ],
+   "languages": [
+    "en"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "latest": "2026-12-28T09:26:00+00:00"
+  },
+  {
+   "name_id": "mutares",
+   "name": "Mutares",
+   "cluster_id": 220165,
+   "primary": {
+    "id": 305199,
+    "title": "GNG Group, Capri Global, Catalyst fund to acquire auto components maker SFC India from Mutares",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcW1UbFNQV3JLSWhUQVhzajJ1cUktZ2lYSWthSklBMnJ5TW1Za0NkMXFIYWpOLWVpYUQ1R1ZNVHJKelFyYnFYZWZhUkFUYmZRZktXbFhobnowV2s5cmFTY0lOUWRVb0poTWhvakdjSDRReW1qcGVQRWQ3cTFQemNzRDY4ZlRfNnpWNmhmR2lLWEpTa0hXT294WUFTZGlWcVZwd2d4Z3lDOHZIend5dDZFMkNHYmhlZXFyajJ0TjhPOVRWYklwWWlsb1E3OGZoTUJaUTYtTEd0TDJ3Z1A5UXhVYzc0Z9IB6AFBVV95cUxNdG5OaDdPaVJiaDNKbS1mUTl5TnBYWTFVdS1ZSl9jek56UVgwWEJJM0tNdHoyQ3FjME0zMFRHMzRiUE1wTHN4cU5GblFkODZBWXZ0ZFFMZHlveUs4NVdIWnRFcTVwVEwzZlhkbVRrd25DSnlqcmtuQWJ4dW9OZ0s0a1JBNnpIeWI4SkE3TkZNY1VBeC1LS25lU3ZwLUp0Qlp0OHlwZXU2RkstMW1BYjAtSGdtS283Z1NRTU02REo3cEN3Z0V4TDZBQmwtU1VmSmYyTW5jS09iTVpYNGZiYnVubjBOaHNHeDV2",
+    "raw_link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcW1UbFNQV3JLSWhUQVhzajJ1cUktZ2lYSWthSklBMnJ5TW1Za0NkMXFIYWpOLWVpYUQ1R1ZNVHJKelFyYnFYZWZhUkFUYmZRZktXbFhobnowV2s5cmFTY0lOUWRVb0poTWhvakdjSDRReW1qcGVQRWQ3cTFQemNzRDY4ZlRfNnpWNmhmR2lLWEpTa0hXT294WUFTZGlWcVZwd2d4Z3lDOHZIend5dDZFMkNHYmhlZXFyajJ0TjhPOVRWYklwWWlsb1E3OGZoTUJaUTYtTEd0TDJ3Z1A5UXhVYzc0Z9IB6AFBVV95cUxNdG5OaDdPaVJiaDNKbS1mUTl5TnBYWTFVdS1ZSl9jek56UVgwWEJJM0tNdHoyQ3FjME0zMFRHMzRiUE1wTHN4cU5GblFkODZBWXZ0ZFFMZHlveUs4NVdIWnRFcTVwVEwzZlhkbVRrd25DSnlqcmtuQWJ4dW9OZ0s0a1JBNnpIeWI4SkE3TkZNY1VBeC1LS25lU3ZwLUp0Qlp0OHlwZXU2RkstMW1BYjAtSGdtS283Z1NRTU02REo3cEN3Z0V4TDZBQmwtU1VmSmYyTW5jS09iTVpYNGZiYnVubjBOaHNHeDV2?oc=5",
+    "source": "Moneycontrol.com",
+    "domain": "moneycontrol.com",
+    "country": "GB",
+    "lang": "en",
+    "published_at": "2026-12-28T08:58:36+00:00",
+    "first_seen_at": "2026-12-28T09:20:10+00:00",
+    "route": "googlenews",
+    "query": "(\"Motor Fuel Group\" OR \"Medical Properties Trust\" OR \"Mutares\" OR \"Paragon Customer Communications\" OR \"PizzaExpress\" OR \"PRA Group\")",
+    "tier_hint": null,
+    "summary": "GNG Group, Capri Global, Catalyst fund to acquire auto components maker SFC India from Mutares Moneycontrol.com",
+    "alias": "Mutares",
+    "alias_where": "title",
+    "confidence": 1.0,
+    "also_routes": [
+     "googlenews:\"Mutares\"",
+     "googlenews:(\"Motor Fuel Group\" OR \"Medical Properties Trust\" OR \"Mutares\" OR \"Paragon Customer Communications\" OR \"PizzaExpress\" OR \"PRA Group\")"
+    ],
+    "alert_categories": [
+     "m_and_a"
+    ],
+    "alert_candidate": true,
+    "status": "candidate",
+    "screen_reason": "",
+    "url_unresolved": true
+   },
    "also": [],
    "sources": 1,
    "alert_candidate": true,
@@ -975,7 +1060,7 @@
    "countries": [
     "GB"
    ],
-   "latest": "2026-12-28T07:50:11+00:00"
+   "latest": "2026-12-28T08:58:36+00:00"
   },
   {
    "name_id": "organon",
@@ -1000,7 +1085,8 @@
     "alias_where": "title",
     "confidence": 1.0,
     "also_routes": [
-     "googlenews:(\"MillerKnoll\" OR \"Norwegian Cruise Line\" OR \"Omega Healthcare\" OR \"On Holding\" OR \"OpenGate Capital\" OR \"Organon\")"
+     "googlenews:(\"MillerKnoll\" OR \"Norwegian Cruise Line\" OR \"Omega Healthcare\" OR \"On Holding\" OR \"OpenGate Capital\" OR \"Organon\")",
+     "googlenews:(\"On Holding\" OR \"OpenGate Capital\" OR \"Organon\" OR \"Otto\" OR \"Pandora\" OR \"Parkland\")"
     ],
     "alert_categories": [
      "m_and_a"
@@ -1757,7 +1843,9 @@
     "alias": "Unilever",
     "alias_where": "title",
     "confidence": 1.0,
-    "also_routes": [],
+    "also_routes": [
+     "googlenews:(\"PayPal\" OR \"Pfizer\" OR \"Unilever\")"
+    ],
     "alert_categories": [
      "price_move"
     ],
